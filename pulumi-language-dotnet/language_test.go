@@ -173,6 +173,8 @@ var expectedFailures = map[string]string{
 
 	"l2-call-per-value-deps": "the .NET SDK does not support CALL_OUTPUT_VALUES: call results do not track dependencies per value, so g depends on {pa, pb} instead of {pa, c} (added in v3.270.0)", //nolint:lll
 
+	"l2-component-output-value-input-deps": "the .NET SDK sends a nested component input as one OutputValue instead of an object with per-leaf OutputValues: refs missing or not an object (added in v3.274.0)", //nolint:lll
+
 }
 
 // Add program overrides here for programs that can't yet be generated correctly due to programgen bugs.

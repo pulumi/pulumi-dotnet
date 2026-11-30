@@ -363,9 +363,28 @@ func generateProjectFile(program *pcl.Program, localDependencies map[string]stri
 
 	csproj.WriteString("	<ItemGroup>\n")
 
-	// Add local package references
+	// Collect the set of packages the program actually references. We only want to emit
+	// PackageReferences for these, not for every entry in localDependencies — test harnesses
+	// (and real projects) may provide packages for providers the program doesn't use, and
+	// listing unused packages in the csproj makes `dotnet list package` report them back to
+	// the engine as required plugins.
+	packages, err := program.CollectNestedPackageSnapshots()
+	if err != nil {
+		return nil, err
+	}
+	referencedPackageNames := map[string]bool{}
+	for _, p := range packages {
+		referencedPackageNames[p.Name] = true
+	}
+	// Pulumi itself is always referenced.
+	referencedPackageNames[pulumiPackage] = true
+
+	// Add local package references for packages the program actually references.
 	pkgs := slices.Sorted(maps.Keys(localDependencies))
 	for _, pkg := range pkgs {
+		if !referencedPackageNames[pkg] {
+			continue
+		}
 		isLocalNugetPackage := strings.HasSuffix(localDependencies[pkg], ".nupkg")
 		if !isLocalNugetPackage {
 			// only local nuget packages are referenced via a PackageReference
@@ -388,10 +407,6 @@ func generateProjectFile(program *pcl.Program, localDependencies map[string]stri
 	}
 
 	// For each package add a PackageReference line
-	packages, err := program.CollectNestedPackageSnapshots()
-	if err != nil {
-		return nil, err
-	}
 	for _, p := range packages {
 		if p.Name == pulumiPackage {
 			continue
@@ -560,8 +575,10 @@ type programUsings struct {
 }
 
 // setupNamespaceAlias sets up a namespace alias for the given package if it doesn't already exist.
-// It extracts CSharpPackageInfo, creates a safe alias using makeSafePulumiNamespace, stores it,
-// and adds the appropriate using statement to pulumiUsings.
+// It extracts CSharpPackageInfo, records the alias in g.namespaceAliases so later references can
+// use the short form, and adds the appropriate using statement to pulumiUsings. Names that would
+// collide with a type in `Pulumi` (e.g. `Output`, `AssetArchive`, `Config`) are handled upstream
+// in normalizePackageInfo, which rewrites the module namespace to `<Name>_`.
 func (g *generator) setupNamespaceAlias(
 	pkg string,
 	pkgRef schema.PackageReference,
@@ -612,16 +629,10 @@ func (g *generator) setupNamespaceAlias(
 		rootNamespace = "Pulumi"
 	}
 
-	var safeAlias string
-	if existingAlias, exists := g.namespaceAliases[pkgNamespace]; exists {
-		safeAlias = existingAlias
-	} else {
-		safeAlias = makeSafePulumiNamespace(pkgNamespace)
-		g.namespaceAliases[pkgNamespace] = safeAlias
-	}
+	g.namespaceAliases[pkgNamespace] = pkgNamespace
 
 	pkgFullNamespace := fmt.Sprintf("%s.%s", rootNamespace, pkgNamespace)
-	pulumiUsings.Add(fmt.Sprintf("%s = %s", safeAlias, pkgFullNamespace))
+	pulumiUsings.Add(fmt.Sprintf("%s = %s", pkgNamespace, pkgFullNamespace))
 }
 
 func (g *generator) usingStatements(program *pcl.Program) programUsings {
@@ -729,11 +740,49 @@ func componentInputElementType(pclType model.Type) string {
 			} else if len(pclType.ElementTypes) == 2 && pclType.ElementTypes[1] == model.NoneType {
 				return componentInputElementType(pclType.ElementTypes[0])
 			}
+			if len(pclType.ElementTypes) == 2 {
+				return fmt.Sprintf("Pulumi.Union<%s, %s>",
+					plainElementType(pclType.ElementTypes[0]),
+					plainElementType(pclType.ElementTypes[1]))
+			}
 			return dynamicType
 		default:
 			return dynamicType
 		}
 	}
+}
+
+// plainElementType returns the non-Input C# type name for a PCL type, as used
+// inside Union<T0, T1> where neither operand carries an Input wrapper.
+func plainElementType(pclType model.Type) string {
+	switch pclType {
+	case model.BoolType:
+		return "bool"
+	case model.IntType:
+		return "int"
+	case model.NumberType:
+		return "double"
+	case model.IDType, model.StringType:
+		return "string"
+	}
+	switch t := pclType.(type) {
+	case *model.ListType:
+		return fmt.Sprintf("System.Collections.Immutable.ImmutableArray<%s>", plainElementType(t.ElementType))
+	case *model.MapType:
+		return fmt.Sprintf("System.Collections.Immutable.ImmutableDictionary<string, %s>", plainElementType(t.ElementType))
+	case *model.UnionType:
+		if len(t.ElementTypes) == 2 && t.ElementTypes[0] == model.NoneType {
+			return plainElementType(t.ElementTypes[1])
+		} else if len(t.ElementTypes) == 2 && t.ElementTypes[1] == model.NoneType {
+			return plainElementType(t.ElementTypes[0])
+		}
+		if len(t.ElementTypes) == 2 {
+			return fmt.Sprintf("Pulumi.Union<%s, %s>",
+				plainElementType(t.ElementTypes[0]),
+				plainElementType(t.ElementTypes[1]))
+		}
+	}
+	return dynamicType
 }
 
 func componentInputType(pclType model.Type) string {
@@ -1602,6 +1651,52 @@ func (g *generator) genResourceOptions(
 			} else {
 				g.Fgenf(&result, "\n%s%s = %v,", g.Indent, name, g.lowerExpression(value, value.Type()))
 			}
+		case "Aliases":
+			// Aliases is a List<Input<Alias>>. PCL aliases are either a string URN or an object with
+			// optional { name, type, noParent, parent } fields. Emit each element as a `new Alias { ... }`
+			// so the elements have the right static type for the collection initializer.
+			if aliasList, isTuple := value.(*model.TupleConsExpression); isTuple {
+				g.Fgenf(&result, "\n%s%s =", g.Indent, name)
+				g.Fgenf(&result, "\n%s{", g.Indent)
+				g.Indented(func() {
+					for _, elem := range aliasList.Expressions {
+						if obj, isObj := elem.(*model.ObjectConsExpression); isObj {
+							g.Fgenf(&result, "\n%snew Alias", g.Indent)
+							g.Fgenf(&result, "\n%s{", g.Indent)
+							g.Indented(func() {
+								for _, item := range obj.Items {
+									var key string
+									if lit, ok := item.Key.(*model.LiteralValueExpression); ok && lit.Value.Type() == cty.String {
+										key = lit.Value.AsString()
+									} else {
+										continue
+									}
+									var propName string
+									switch key {
+									case "name":
+										propName = "Name"
+									case "type":
+										propName = "Type"
+									case "noParent":
+										propName = "NoParent"
+									case "parent":
+										propName = "Parent"
+									default:
+										continue
+									}
+									g.Fgenf(&result, "\n%s%s = %v,", g.Indent, propName, g.lowerExpression(item.Value, item.Value.Type()))
+								}
+							})
+							g.Fgenf(&result, "\n%s},", g.Indent)
+						} else {
+							g.Fgenf(&result, "\n%snew Alias { Urn = %v },", g.Indent, g.lowerExpression(elem, elem.Type()))
+						}
+					}
+				})
+				g.Fgenf(&result, "\n%s},", g.Indent)
+			} else {
+				g.Fgenf(&result, "\n%s%s = %v,", g.Indent, name, g.lowerExpression(value, value.Type()))
+			}
 		case "DependsOn", "Providers":
 			// The DependsOn and Providers resource options need to be special cased. Both want something List-y (e.g.
 			// InputList for DependsOn, List for Providers), but normal code generation will yield arrays e.g.:
@@ -1676,6 +1771,9 @@ func (g *generator) genResourceOptions(
 	if opts.IgnoreChanges != nil {
 		appendOption("IgnoreChanges", opts.IgnoreChanges)
 	}
+	if opts.Aliases != nil {
+		appendOption("Aliases", opts.Aliases)
+	}
 	if opts.DeletedWith != nil {
 		appendOption("DeletedWith", opts.DeletedWith)
 	}
@@ -1708,6 +1806,27 @@ func (g *generator) genResourceOptions(
 	}
 	if opts.EnvVarMappings != nil {
 		appendOption("EnvVarMappings", opts.EnvVarMappings)
+	}
+	if opts.CustomTimeouts != nil {
+		ensureOptionsHeader()
+		g.Fgenf(&result, "\n%sCustomTimeouts = CustomTimeouts.FromStrings(", g.Indent)
+		if obj, ok := opts.CustomTimeouts.(*model.ObjectConsExpression); ok {
+			first := true
+			for _, item := range obj.Items {
+				var key string
+				if lit, ok := item.Key.(*model.LiteralValueExpression); ok && lit.Value.Type() == cty.String {
+					key = lit.Value.AsString()
+				} else {
+					continue
+				}
+				if !first {
+					g.Fgenf(&result, ", ")
+				}
+				first = false
+				g.Fgenf(&result, "%s: %v", key, g.lowerExpression(item.Value, model.StringType))
+			}
+		}
+		g.Fgenf(&result, "),")
 	}
 	if len(hookVars) > 0 {
 		ensureOptionsHeader()

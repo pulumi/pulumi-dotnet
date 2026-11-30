@@ -108,22 +108,16 @@ var expectedFailures = map[string]string{
 		"result contains invalid type Dictionary: only ImmutableArray and ImmutableDictionary allowed",
 	"l2-invoke-scalars": "" +
 		"result contains invalid type Dictionary: only ImmutableArray and ImmutableDictionary allowed",
-	"l2-map-keys":                            "dotnet build failed: bare dict initializer emitted for nested stringMap",
-	"l2-resource-secret":                     "test hanging",
-	"l2-namespaced-provider":                 "error CS0117: 'ResourceArgs' does not contain a definition for 'ResourceRef'", //nolint:lll
-	"l2-union":                               "dotnet build failed",
-	"l2-resource-option-alias":               "aliases not recognized: expected 0 create operations but got 3",
-	"l2-resource-option-replacement-trigger": "dotnet build failed: Pulumi.Output namespace conflict",
-	"l1-config-types-object":                 "dotnet build failed: Cannot initialize type 'object' with a collection initializer", //nolint:lll
+	"l2-map-keys":            "dotnet build failed: bare dict initializer emitted for nested stringMap",
+	"l2-resource-secret":     "test hanging",
+	"l2-namespaced-provider": "error CS0117: 'ResourceArgs' does not contain a definition for 'ResourceRef'",       //nolint:lll
+	"l1-config-types-object": "dotnet build failed: Cannot initialize type 'object' with a collection initializer", //nolint:lll
 
 	// TODO: This is a codegen bug, we're translating {} to null
 	"l2-plain": "System.ArgumentNullException: [Input] Pulumi.Plain.Inputs.DataArgs._stringMap is required but was not given a value (Parameter '_stringMap')", //nolint:lll
 
-	"l1-builtin-object":          "Fail after updating to 3.224: KeyNotFoundException: The given key 'keyMissing' was not present in the dictionary. ", //nolint:lll
-	"l2-resource-elide-unknowns": "Fail after updating to 3.224: conflict in Output type name",                                                         //nolint:lll
-	"l2-secret-unknown":          "error CS0434: The namespace 'Pulumi.Output' conflicts with the type 'Output' in 'Pulumi' (added in v3.261.0)",       //nolint:lll
-	"l2-resource-name-type":      "Fail after updating to 3.224: TODO: call pulumiResourceName",                                                        //nolint:lll
-	"l2-builtin-object":          "Fail after updating to 3.224: Invalid expression term ')'",
+	"l1-builtin-object": "Fail after updating to 3.224: KeyNotFoundException: The given key 'keyMissing' was not present in the dictionary. ", //nolint:lll
+	"l2-builtin-object": "Fail after updating to 3.224: Invalid expression term ')'",
 
 	"l3-range":        "Fail after updating to 3.225",
 	"l3-for-resource": "Fail after updating to 3.226",
@@ -137,10 +131,8 @@ var expectedFailures = map[string]string{
 	"l3-rewrite-conversions": "dotnet build failed: multiple type conversion errors (int[] to InputList<double>, string to Input<bool>)", //nolint:lll
 	// l3-range-ref was split by range kind in pulumi/pulumi#23632 (v3.248.0); all three inherit the
 	// original "dotnet build failed: List<Target> missing K1/Name members" range-ref codegen bug.
-	"l3-range-map-ref":                   "Fail after updating to 3.248: dotnet build failed: List<Target> missing K1/Name members", //nolint:lll
-	"l3-range-bool-ref":                  "Fail after updating to 3.248: dotnet build failed: List<Target> missing K1/Name members", //nolint:lll
-	"l2-resource-option-custom-timeouts": "https://github.com/pulumi/pulumi-dotnet/issues/822",
-
+	"l3-range-map-ref":    "Fail after updating to 3.248: dotnet build failed: List<Target> missing K1/Name members",                                                 //nolint:lll
+	"l3-range-bool-ref":   "Fail after updating to 3.248: dotnet build failed: List<Target> missing K1/Name members",                                                 //nolint:lll
 	"l2-raw-string-bytes": "the .NET SDK does not set accepts_byte_string: strings containing non-UTF8 bytes cannot be received from the engine (added in v3.255.0)", //nolint:lll
 	"l3-component-invoke": "dotnet build failed: CS0029 cannot convert Output<string> to Output<dynamic> (added in v3.255.0)",                                        //nolint:lll
 	// Not a v3.255.0 regression: the runner ignored preview errors until pulumi/pulumi#24058. The .NET
@@ -153,9 +145,9 @@ var expectedFailures = map[string]string{
 
 	"l2-component-call-plain": "Fail after updating to 3.234: plain method call codegen not implemented",
 
-	"l2-primitive-ref-optional":     "Fail after updating to 3.246: dotnet build failed: Cannot implicitly convert type 'int[]' to 'Pulumi.InputList<double>'", //nolint:lll
-	"l2-resource-any":               "Fail after updating to 3.246: dotnet build failed: CS0826 no best type found for implicitly-typed array",                 //nolint:lll
-	"l2-resource-schema-secret":     "Fail after updating to 3.246: dotnet build failed: Pulumi.Output namespace conflict",                                     //nolint:lll
+	"l2-primitive-ref-optional":     "Fail after updating to 3.246: dotnet build failed: Cannot implicitly convert type 'int[]' to 'Pulumi.InputList<double>'",                                     //nolint:lll
+	"l2-resource-any":               "Fail after updating to 3.246: dotnet build failed: CS0826 no best type found for implicitly-typed array",                                                     //nolint:lll
+	"l2-resource-schema-secret":     "engine omits schema-secret resource outputs from the preview response, so the SDK sees a plain unknown instead of a secret unknown; fix belongs engine-side", //nolint:lll
 	"l2-provider-config-enum":       "Fail after updating to 3.246: run bailed",
 	"l2-config-default-from-invoke": "Fail after updating to 3.246: stack output \"result\" missing",
 
@@ -163,7 +155,6 @@ var expectedFailures = map[string]string{
 
 	"l2-recover-invoke": "Fail after updating to 3.252: CS0029: Cannot implicitly convert type 'string' to 'Pulumi.Input<bool>'", //nolint:lll
 
-	"l2-invoke-depends-on-component":    "the .NET SDK does not send dependsOn on invokes: the invoke result is not unknown while its dependencies are pending creation (added in v3.256.0)",                                                   //nolint:lll
 	"l2-invoke-per-value-deps":          "the .NET SDK does not support INVOKE_OUTPUT_VALUES: invoke results union the dependencies of all args instead of tracking them per value, so d depends on {a, b} instead of {b} (added in v3.268.0)", //nolint:lll
 	"l3-component-provider-inheritance": "the .NET SDK does not inherit the providers map into remote components: an extra default provider is created instead of the explicit one (added in v3.256.0)",                                        //nolint:lll
 
@@ -182,9 +173,6 @@ var expectedFailures = map[string]string{
 
 	"l2-call-per-value-deps": "the .NET SDK does not support CALL_OUTPUT_VALUES: call results do not track dependencies per value, so g depends on {pa, pb} instead of {pa, c} (added in v3.270.0)", //nolint:lll
 
-	"l2-failed-create-component-continue-on-error": "the .NET SDK does not set SupportsPartialValues on RegisterResource, so the engine strips the unknown output of a remote component with a failed child and the dependent resource is not skipped (added in v3.272.0)", //nolint:lll
-
-	"l2-resource-exists": "programgen does not implement the resourceExists built-in and emits a TODO string: outputs are \"TODO: call resourceExists\" instead of booleans (added in v3.273.0)", //nolint:lll
 }
 
 // Add program overrides here for programs that can't yet be generated correctly due to programgen bugs.

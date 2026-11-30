@@ -599,16 +599,13 @@ func (mod *modContext) docRefResolver(selfRef schema.DocRef) schema.PulumiRefRes
 	}
 }
 
-// interpretRefs resolves {{% ref %}} shortcodes in a doc comment, returning the original
-// comment unchanged if resolution fails.
+// interpretRefs resolves {{% ref %}} shortcodes in a doc comment. Refs that fail to bind
+// still render, so one bad ref does not leave the whole comment unresolved.
 func (mod *modContext) interpretRefs(comment string) string {
 	if comment == "" {
 		return comment
 	}
-	resolved, err := mod.pkg.InterpretPulumiRefs(comment, mod.docRefResolver(schema.DocRef{}))
-	if err != nil {
-		return comment
-	}
+	resolved, _ := mod.pkg.InterpretPulumiRefsWithDiagnostics(comment, mod.docRefResolver(schema.DocRef{}))
 	return resolved
 }
 

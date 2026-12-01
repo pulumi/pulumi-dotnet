@@ -104,10 +104,6 @@ var expectedFailures = map[string]string{
 	"l2-provider-grpc-config-secret":        "dotnet build failed",
 	"l2-provider-grpc-config-schema-secret": "dotnet build failed",
 	"l2-proxy-index":                        "dotnet build failed",
-	"l2-invoke-scalar": "" +
-		"result contains invalid type Dictionary: only ImmutableArray and ImmutableDictionary allowed",
-	"l2-invoke-scalars": "" +
-		"result contains invalid type Dictionary: only ImmutableArray and ImmutableDictionary allowed",
 	"l2-map-keys":            "dotnet build failed: bare dict initializer emitted for nested stringMap",
 	"l2-resource-secret":     "test hanging",
 	"l2-namespaced-provider": "error CS0117: 'ResourceArgs' does not contain a definition for 'ResourceRef'",       //nolint:lll

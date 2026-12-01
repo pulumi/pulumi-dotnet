@@ -863,10 +863,8 @@ func (g *generator) GenFunctionCallExpression(w io.Writer, expr *model.FunctionC
 			g.Fgenf(w, "%.20v.Length", expr.Args[0])
 		}
 	case "lookup":
-		g.Fgenf(w, "%v[%v]", expr.Args[0], expr.Args[1])
-		if len(expr.Args) == 3 {
-			g.Fgenf(w, " ?? %v", expr.Args[2])
-		}
+		contract.Assertf(len(expr.Args) == 3, "PCL should only ever call lookup with three args")
+		g.Fgenf(w, "%v.GetValueOrDefault(%v, %v)", expr.Args[0], expr.Args[1], expr.Args[2])
 	case "range":
 		g.genRange(w, expr, false)
 	case "readFile":

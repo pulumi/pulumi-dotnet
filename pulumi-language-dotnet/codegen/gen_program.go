@@ -2387,15 +2387,19 @@ func (g *generator) genConfigVariable(w io.Writer, v *pcl.ConfigVariable) {
 	name := makeValidIdentifier(v.Name())
 	if v.DefaultValue != nil && !model.IsOptionalType(v.Type()) {
 		typ := v.DefaultValue.Type()
+		expr := g.markUntypedObjectLiterals(g.lowerExpression(v.DefaultValue, v.DefaultValue.Type()))
 		if _, ok := typ.(*model.PromiseType); ok {
-			g.Fgenf(w, "%svar %s = Output.Create(config.%s%s%s(\"%s\"))",
-				g.Indent, name, getOrRequire, getType, typeParam, v.LogicalName())
+			// The default is a promise (e.g. an invoke result), so the fallback expression is
+			// Output<T>. config.Get* returns a nullable scalar, so `??` can't mix the two types;
+			// use a pattern match to produce Output<T> on both branches of a ternary.
+			tmp := name + "ConfigValue"
+			g.Fgenf(w, "%svar %s = config.%s%s%s(\"%s\") is {} %s ? Output.Create(%s) : %.v",
+				g.Indent, name, getOrRequire, getType, typeParam, v.LogicalName(), tmp, tmp, expr)
 		} else {
 			g.Fgenf(w, "%svar %s = config.%s%s%s(\"%s\")",
 				g.Indent, name, getOrRequire, getType, typeParam, v.LogicalName())
+			g.Fgenf(w, " ?? %.v", expr)
 		}
-		expr := g.markUntypedObjectLiterals(g.lowerExpression(v.DefaultValue, v.DefaultValue.Type()))
-		g.Fgenf(w, " ?? %.v", expr)
 	} else {
 		g.Fgenf(w, "%svar %s = config.%s%s%s(\"%s\")",
 			g.Indent, name, getOrRequire, getType, typeParam, v.LogicalName())

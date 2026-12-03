@@ -10,7 +10,7 @@ using Pulumi.Serialization;
 namespace Pulumi.Docs
 {
     /// <summary>
-    /// Resource is a basic resource configured by Provider using Provider.SomeConfig. See also the external Pulumi.Enum.Provider. Use Fun to set ResourceArgs.In using FunResult.Out.
+    /// Resource is a basic resource configured by Provider using Provider.SomeConfig. See also the external Pulumi.Enum.Provider. Use Fun to set ResourceArgs.In using FunResult.Out. Pass MultiWordArgs.In to MultiWord to read MultiWordResult.Out.
     /// </summary>
     [DocsResourceType("docs:index:Resource")]
     public partial class Resource : global::Pulumi.CustomResource

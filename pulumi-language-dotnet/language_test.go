@@ -170,6 +170,10 @@ var expectedFailures = map[string]string{
 
 	"l2-component-output-value-input-deps": "the .NET SDK sends a nested component input as one OutputValue instead of an object with per-leaf OutputValues: refs missing or not an object (added in v3.274.0)", //nolint:lll
 
+	"l2-failed-create-component-shutdown": "the .NET SDK ignores the pulumi-error-already-reported gRPC trailer and reports \"resource monitor shut down while waiting for construct to complete\" as an extra error (added in v3.279.0, pulumi/pulumi#25812)", //nolint:lll
+	"l2-resource-array-or-any-object":     "dotnet build failed: programgen emits a collection initializer for a list typed as a union with any: CS1922 cannot initialize InputUnion<ImmutableArray<ItemArgs>, object> (added in v3.279.0)",                    //nolint:lll
+	"l2-resource-array-or-any-primitive":  "dotnet build failed: programgen emits a collection initializer for a list typed as a union with any: CS1922 cannot initialize InputUnion<ImmutableArray<string>, object> (added in v3.279.0)",                      //nolint:lll
+
 }
 
 // Add program overrides here for programs that can't yet be generated correctly due to programgen bugs.

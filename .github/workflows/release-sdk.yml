@@ -32,12 +32,14 @@ env:
   AWS_REGION: us-west-2
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   ESC_ACTION_ENVIRONMENT: pulumi/github-secrets/pulumi-pulumi-dotnet
-  ESC_ACTION_EXPORT_ENVIRONMENT_VARIABLES: NUGET_PUBLISH_KEY,PULUMI_ACCESS_TOKEN=PULUMI_ACCESS_TOKEN_PRODUCTION
+  ESC_ACTION_EXPORT_ENVIRONMENT_VARIABLES: NUGET_USER,PULUMI_ACCESS_TOKEN=PULUMI_ACCESS_TOKEN_PRODUCTION
 
 jobs:
   publish-dotnet-sdk:
     name: Publish dotnet SDK
     runs-on: ubuntu-latest
+    # The nuget.org trusted publishing policy is restricted to this environment.
+    environment: publish-nuget
     steps:
       - name: Authenticate with Pulumi Cloud
         id: pulumi-auth
@@ -79,5 +81,14 @@ jobs:
         run: make test_sdk
       - name: Test Pulumi Automation SDK
         run: make test_sdk_automation
+      # Exchange the GitHub OIDC token for a short-lived (1h) nuget.org API key.
+      # The nuget.org policy matches the workflow file of this job (release-sdk.yml).
+      - name: NuGet login
+        id: nuget-login
+        uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0
+        with:
+          user: ${{ steps.esc-secrets.outputs.NUGET_USER }}
       - name: Publish Packages
         run: dotnet run publish-sdks
+        env:
+          NUGET_PUBLISH_KEY: ${{ steps.nuget-login.outputs.NUGET_API_KEY }}

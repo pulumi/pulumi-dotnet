@@ -1,0 +1,24 @@
+{
+  "name": "example",
+  "version": "0.0.1",
+  "resources": {
+    "example::Component": {
+      "isComponent": true,
+      "properties": {
+        "secretOutput": {
+          "type": "string",
+          "secret": true
+        },
+        "normalOutput": {
+          "type": "string"
+        }
+      },
+      "inputProperties": {
+        "value": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  }
+}

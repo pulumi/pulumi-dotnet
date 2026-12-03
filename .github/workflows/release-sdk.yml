@@ -81,8 +81,6 @@ jobs:
         run: make test_sdk
       - name: Test Pulumi Automation SDK
         run: make test_sdk_automation
-      # Exchange the GitHub OIDC token for a short-lived (1h) nuget.org API key.
-      # The nuget.org policy matches the workflow file of this job (release-sdk.yml).
       - name: NuGet login
         id: nuget-login
         uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0

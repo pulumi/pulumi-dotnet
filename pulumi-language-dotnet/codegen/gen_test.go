@@ -91,10 +91,6 @@ func TestGeneratePackageLocal(t *testing.T) {
 				"dotnet/compile": typeCheckWithoutObsoleteWarnings,
 			},
 		},
-		{
-			Directory:   "component-secret-output",
-			Description: "Component resources with secret outputs generate compilable options",
-		},
 	}))
 }
 

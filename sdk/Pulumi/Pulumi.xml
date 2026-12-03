@@ -16708,6 +16708,22 @@
             The position of the frame's program counter. Optional.
             </summary>
         </member>
+        <member name="F:Pulumirpc.StackFrame.ModuleFieldNumber">
+            <summary>Field number for the "module" field.</summary>
+        </member>
+        <member name="P:Pulumirpc.StackFrame.Module">
+            <summary>
+            The language-level namespace, such as a Python or Go module or a Node.js package.
+            </summary>
+        </member>
+        <member name="F:Pulumirpc.StackFrame.OriginFieldNumber">
+            <summary>Field number for the "origin" field.</summary>
+        </member>
+        <member name="P:Pulumirpc.StackFrame.Origin">
+            <summary>
+            Origin identifies a frame from Pulumi or the language runtime. An empty value means it is unclassified.
+            </summary>
+        </member>
         <member name="T:Pulumirpc.StackTrace">
             <summary>
             A StackTrace represents the frames on the stack at the point of an RPC call.

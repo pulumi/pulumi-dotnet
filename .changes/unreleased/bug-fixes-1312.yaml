@@ -1,0 +1,6 @@
+component: runtime
+kind: bug-fixes
+body: Program codegen now correctly falls back to the default expression when a config key with an invoke-result default is unset.
+time: 2026-12-01T15:07:23.986422Z
+custom:
+    PR: "1312"

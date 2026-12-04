@@ -1188,6 +1188,32 @@ func propertyNameOverrides(exprType model.Type) map[string]string {
 	return overrides
 }
 
+// plainListProperties returns the set of PCL property names on exprType whose
+// schema type is a plain list (so sdkgen emits `List<T>` for the field, not
+// `InputList<T>`). Callers switch to a target-typed `new() { ... }` initializer
+// when emitting values for these properties — `new[] { ... }` would produce a
+// `T[]` that cannot implicitly convert to `List<T>`.
+func plainListProperties(exprType model.Type) map[string]bool {
+	result := map[string]bool{}
+	schemaType, ok := pcl.GetSchemaForType(exprType)
+	if !ok {
+		return result
+	}
+	obj, ok := codegen.UnwrapType(schemaType).(*schema.ObjectType)
+	if !ok {
+		return result
+	}
+	for _, property := range obj.Properties {
+		if !property.Plain {
+			continue
+		}
+		if _, isArr := codegen.UnwrapType(property.Type).(*schema.ArrayType); isArr {
+			result[property.Name] = true
+		}
+	}
+	return result
+}
+
 func resolvePropertyName(property string, overrides map[string]string) string {
 	foundOverride, ok := overrides[property]
 	if ok {
@@ -1290,6 +1316,7 @@ func (g *generator) genObjectConsExpressionWithTypeName(
 		}
 
 		propertyNames := propertyNameOverrides(expr.Type())
+		plainListProperties := plainListProperties(expr.Type())
 		g.Fgenf(w, "\n%s{\n", g.Indent)
 		g.Indented(func() {
 			for _, item := range expr.Items {
@@ -1298,6 +1325,14 @@ func (g *generator) genObjectConsExpressionWithTypeName(
 				g.Fprint(w, resolvePropertyName(propertyKey, propertyNames))
 				if g.usingDefaultListInitializer() && isEmptyList(item.Value) {
 					g.Fgen(w, " = new() { },\n")
+				} else if plainListProperties[propertyKey] && g.usingDefaultListInitializer() {
+					// The target field was generated as `List<T>` (plain list); a
+					// typed `new[] { ... }` emits `T[]` which doesn't implicitly
+					// convert to `List<T>`. Use a target-typed `new() { ... }`.
+					prev := g.listInitializer
+					g.listInitializer = "new()"
+					g.Fgenf(w, " = %.v,\n", item.Value)
+					g.listInitializer = prev
 				} else {
 					g.Fgenf(w, " = %.v,\n", item.Value)
 				}

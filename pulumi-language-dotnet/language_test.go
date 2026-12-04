@@ -104,7 +104,6 @@ var expectedFailures = map[string]string{
 	"l2-provider-grpc-config-secret":        "dotnet build failed",
 	"l2-provider-grpc-config-schema-secret": "dotnet build failed",
 	"l2-proxy-index":                        "dotnet build failed",
-	"l2-map-keys":                           "dotnet build failed: bare dict initializer emitted for nested stringMap",
 	"l2-resource-secret":                    "test hanging",
 	"l2-namespaced-provider":                "error CS0117: 'ResourceArgs' does not contain a definition for 'ResourceRef'",       //nolint:lll
 	"l1-config-types-object":                "dotnet build failed: Cannot initialize type 'object' with a collection initializer", //nolint:lll

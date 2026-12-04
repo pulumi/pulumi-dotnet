@@ -1,0 +1,6 @@
+component: runtime
+kind: bug-fixes
+body: Program codegen now emits the correct args class name and plain List initializer for nested plain objects inside non-plain inputs, fixing the l2-map-keys conformance test.
+time: 2026-12-04T00:00:00Z
+custom:
+    PR: "XXXX"

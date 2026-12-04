@@ -100,7 +100,9 @@ namespace Pulumi
                 // object.  Allow the output field to deserialize the response.
                 foreach (var (fieldName, completionSource) in completionSources)
                 {
-                    if (fieldName == Constants.UrnPropertyName || fieldName == Constants.IdPropertyName)
+                    // A component has no engine-assigned ID, so its "id" output is an ordinary output.
+                    if (fieldName == Constants.UrnPropertyName ||
+                        (fieldName == Constants.IdPropertyName && resource is CustomResource))
                     {
                         // Already handled specially above.
                         continue;

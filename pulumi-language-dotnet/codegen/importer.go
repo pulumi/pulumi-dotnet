@@ -45,6 +45,10 @@ type CSharpPackageInfo struct {
 
 	// Allow the Pkg.Version field to filter down to emitted code.
 	RespectSchemaVersion bool `json:"respectSchemaVersion,omitempty"`
+
+	// The package's README. When set, it replaces the root README.md, which otherwise holds only the
+	// package description, and is packed into the NuGet package so nuget.org shows it.
+	Readme string `json:"readme,omitempty"`
 }
 
 // Returns the root namespace, or "Pulumi" if not provided.

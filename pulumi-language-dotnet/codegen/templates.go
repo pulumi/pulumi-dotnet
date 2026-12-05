@@ -159,6 +159,9 @@ const csharpProjectFileTemplateText = `<Project Sdk="Microsoft.NET.Sdk">
     <PackageProjectUrl>{{.Package.Homepage}}</PackageProjectUrl>
     <RepositoryUrl>{{.Package.Repository}}</RepositoryUrl>
     <PackageIcon>logo.png</PackageIcon>
+    {{- if .PackReadme }}
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    {{- end }}
     {{- if .Version }}
     <Version>{{.Version}}</Version>
     {{- end }}
@@ -218,6 +221,12 @@ const csharpProjectFileTemplateText = `<Project Sdk="Microsoft.NET.Sdk">
       <Pack>True</Pack>
       <PackagePath></PackagePath>
     </None>
+    {{- if .PackReadme }}
+    <None Include="README.md">
+      <Pack>True</Pack>
+      <PackagePath></PackagePath>
+    </None>
+    {{- end }}
   </ItemGroup>
 
 </Project>
@@ -241,4 +250,5 @@ type csharpProjectFileTemplateContext struct {
 	ProjectReferences []string
 	Version           string
 	RestoreSources    string
+	PackReadme        bool
 }

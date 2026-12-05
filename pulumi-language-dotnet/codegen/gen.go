@@ -2277,11 +2277,7 @@ func (mod *modContext) gen(fs codegen.Fs) error {
 	}
 
 	// Ensure that the target module directory contains a README.md file.
-	readme := mod.pkg.Description()
-	if readme != "" && readme[len(readme)-1] != '\n' {
-		readme += "\n"
-	}
-	fs.Add(filepath.Join(dir, "README.md"), []byte(readme))
+	fs.Add(filepath.Join(dir, "README.md"), []byte(ensureTrailingNewline(mod.pkg.Description())))
 
 	// Utilities, config
 	switch mod.mod {
@@ -2467,7 +2463,8 @@ func genPackageMetadata(pkg *schema.Package,
 		}
 	}
 
-	projectFile, err := genProjectFile(pkg, assemblyName, packageReferences, projectReferences, version, localPackages)
+	projectFile, err := genProjectFile(
+		pkg, assemblyName, packageReferences, projectReferences, version, localPackages, lang.Readme != "")
 	if err != nil {
 		return err
 	}
@@ -2520,6 +2517,7 @@ func genProjectFile(pkg *schema.Package,
 	projectReferences []string,
 	version string,
 	localDependencies map[string]string,
+	packReadme bool,
 ) ([]byte, error) {
 	if packageReferences == nil {
 		packageReferences = map[string]string{}
@@ -2576,6 +2574,7 @@ func genProjectFile(pkg *schema.Package,
 		ProjectReferences: projectReferences,
 		Version:           version,
 		RestoreSources:    strings.Join(restoreSources, ";"),
+		PackReadme:        packReadme,
 	})
 	if err != nil {
 		return nil, err
@@ -2882,6 +2881,10 @@ func GeneratePackage(
 			return nil, err
 		}
 	}
+	if info.Readme != "" {
+		// Assigned rather than added: the root module has already written its default README.md.
+		files["README.md"] = []byte(ensureTrailingNewline(info.Readme))
+	}
 
 	// Finally emit the package metadata.
 	if err := genPackageMetadata(pkg,
@@ -2893,6 +2896,13 @@ func GeneratePackage(
 		return nil, err
 	}
 	return files, nil
+}
+
+func ensureTrailingNewline(s string) string {
+	if s != "" && !strings.HasSuffix(s, "\n") {
+		return s + "\n"
+	}
+	return s
 }
 
 func genGitignoreFile() []byte {

@@ -208,7 +208,7 @@ func TestGenProjectFilePulumiVersion(t *testing.T) {
 	t.Parallel()
 
 	pulumiReference := func(pkg *schema.Package) string {
-		csproj, err := genProjectFile(pkg, "Pulumi.Test", nil, nil, "0.0.1", nil)
+		csproj, err := genProjectFile(pkg, "Pulumi.Test", nil, nil, "0.0.1", nil, false)
 		require.NoError(t, err)
 		re := regexp.MustCompile(`<PackageReference Include="Pulumi" Version="([^"]+)" />`)
 		match := re.FindStringSubmatch(string(csproj))
@@ -224,4 +224,44 @@ func TestGenProjectFilePulumiVersion(t *testing.T) {
 			Parameter:    []byte("param"),
 		},
 	}))
+}
+
+func TestGeneratePackageReadme(t *testing.T) {
+	t.Parallel()
+
+	generate := func(withReadme bool) map[string][]byte {
+		pkgSpec := schema.PackageSpec{
+			Name:        "test",
+			Version:     "0.0.1",
+			Description: "A test package.",
+			Language:    map[string]schema.RawMessage{},
+		}
+		if withReadme {
+			pkgSpec.Language["csharp"] = schema.RawMessage(`{"readme": "# Test\n\nUse it."}`)
+		}
+		pkg, err := schema.ImportSpec(
+			pkgSpec, map[string]schema.Language{"csharp": Importer}, schema.NewNullLoader(), schema.ValidationOptions{})
+		require.NoError(t, err)
+		files, err := GeneratePackage("test", pkg, nil, nil)
+		require.NoError(t, err)
+		return files
+	}
+
+	t.Run("readme set", func(t *testing.T) {
+		t.Parallel()
+		files := generate(true)
+		assert.Equal(t, "# Test\n\nUse it.\n", string(files["README.md"]))
+		csproj := string(files["Pulumi.Test.csproj"])
+		assert.Contains(t, csproj, "<PackageReadmeFile>README.md</PackageReadmeFile>")
+		assert.Contains(t, csproj, `<None Include="README.md">`)
+	})
+
+	t.Run("readme unset", func(t *testing.T) {
+		t.Parallel()
+		files := generate(false)
+		assert.Equal(t, "A test package.\n", string(files["README.md"]))
+		csproj := string(files["Pulumi.Test.csproj"])
+		assert.NotContains(t, csproj, "PackageReadmeFile", "a package without a readme should not pack README.md")
+		assert.NotContains(t, csproj, `<None Include="README.md">`)
+	})
 }

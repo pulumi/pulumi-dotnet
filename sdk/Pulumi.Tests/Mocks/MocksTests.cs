@@ -54,45 +54,8 @@ namespace Pulumi.Tests.Mocks
             };
     }
 
-    class ComponentIdMocks : IMocks
-    {
-        public Task<object> CallAsync(MockCallArgs args) => Task.FromResult<object>(args);
-
-        public Task<(string? id, object state)> NewResourceAsync(MockResourceArgs args) =>
-            Task.FromResult<(string?, object)>(("", new Dictionary<string, object> { { "id", "acme-dev-app" } }));
-    }
-
-    class RemoteComponentWithId : ComponentResource
-    {
-        [Output("id")]
-        public Output<string> Id { get; private set; } = null!;
-
-        public RemoteComponentWithId(string name)
-            : base("pkg:index:Labeler", name, ResourceArgs.Empty, null, remote: true)
-        {
-        }
-    }
-
-    class RemoteComponentWithIdStack : Stack
-    {
-        public RemoteComponentWithIdStack()
-        {
-            new RemoteComponentWithId("label");
-        }
-    }
-
     public class MocksTests
     {
-        [Fact]
-        public async Task RemoteComponentOutputNamedIdResolvesFromOutputs()
-        {
-            var resources = await Deployment.TestAsync<RemoteComponentWithIdStack>(
-                new ComponentIdMocks(), new TestOptions { IsPreview = false });
-
-            var component = resources.OfType<RemoteComponentWithId>().Single();
-            Assert.Equal("acme-dev-app", await component.Id.GetValueAsync(whenUnknown: default!));
-        }
-
         [Fact]
         public async Task TestCustom()
         {

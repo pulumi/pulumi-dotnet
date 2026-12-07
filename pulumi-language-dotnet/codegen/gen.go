@@ -168,6 +168,9 @@ type modContext struct {
 	rootNamespace             string
 	parameterization          *schema.Parameterization
 	extensionParameterization *schema.ExtensionParameterization
+
+	// The package's README from the schema. Only the root module sets it.
+	readme string
 }
 
 func (mod *modContext) RootNamespace() string {
@@ -2276,8 +2279,13 @@ func (mod *modContext) gen(fs codegen.Fs) error {
 		fs.Add(p, []byte(contents))
 	}
 
-	// Ensure that the target module directory contains a README.md file.
-	fs.Add(filepath.Join(dir, "README.md"), []byte(ensureTrailingNewline(mod.pkg.Description())))
+	// Ensure that the target module directory contains a README.md file. It falls back to the package
+	// description when the schema sets no README.
+	readme := mod.readme
+	if readme == "" {
+		readme = mod.pkg.Description()
+	}
+	fs.Add(filepath.Join(dir, "README.md"), []byte(ensureTrailingNewline(readme)))
 
 	// Utilities, config
 	switch mod.mod {
@@ -2707,6 +2715,9 @@ func generateModuleContextMap(tool string, pkg *schema.Package) (map[string]*mod
 				parameterization:             pkg.Parameterization,
 				extensionParameterization:    pkg.ExtensionParameterization,
 			}
+			if modName == "" {
+				mod.readme = info.Readme
+			}
 
 			if modName != "" {
 				parentName := path.Dir(modName)
@@ -2880,10 +2891,6 @@ func GeneratePackage(
 		if err := mod.gen(files); err != nil {
 			return nil, err
 		}
-	}
-	if info.Readme != "" {
-		// Assigned rather than added: the root module has already written its default README.md.
-		files["README.md"] = []byte(ensureTrailingNewline(info.Readme))
 	}
 
 	// Finally emit the package metadata.

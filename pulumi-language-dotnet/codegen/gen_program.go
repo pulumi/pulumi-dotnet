@@ -1536,7 +1536,31 @@ func (g *generator) argumentTypeNameWithSuffix(expr model.Expression, destType m
 
 	objType, ok := schemaType.(*schema.ObjectType)
 	if !ok {
-		return ""
+		// When a property's PCL type is a union over plain and input shapes of the same
+		// object (e.g. `plain:index:InnerData` nested inside a non-plain parent), PCL
+		// returns a schema.UnionType whose elements all unwrap to the same ObjectType.
+		// Collapse that back to the single object so we can emit the args class name.
+		if union, isUnion := schemaType.(*schema.UnionType); isUnion {
+			var found *schema.ObjectType
+			for _, elem := range union.ElementTypes {
+				obj, isObj := codegen.UnwrapType(elem).(*schema.ObjectType)
+				if !isObj {
+					found = nil
+					break
+				}
+				if found != nil && found.Token != obj.Token {
+					found = nil
+					break
+				}
+				found = obj
+			}
+			if found == nil {
+				return ""
+			}
+			objType = found
+		} else {
+			return ""
+		}
 	}
 
 	token := objType.Token

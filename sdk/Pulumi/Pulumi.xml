@@ -4912,6 +4912,14 @@
             A URL to more information about the policy.
             </summary>
         </member>
+        <member name="F:Pulumirpc.PolicyInfo.IdFieldNumber">
+            <summary>Field number for the "id" field.</summary>
+        </member>
+        <member name="P:Pulumirpc.PolicyInfo.Id">
+            <summary>
+            Identifies the same check across a publisher's policy packs.
+            </summary>
+        </member>
         <member name="T:Pulumirpc.PolicyConfigSchema">
             <summary>
             PolicyConfigSchema provides the schema for a policy's configuration.

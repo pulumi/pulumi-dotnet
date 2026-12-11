@@ -1,0 +1,6 @@
+component: runtime
+kind: Improvements
+body: Codegen packs the schema's `language.csharp.readme`, when set, into the NuGet package as its README
+time: 2026-12-05T19:55:26.000000Z
+custom:
+    PR: "1321"

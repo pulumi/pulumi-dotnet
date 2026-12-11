@@ -168,6 +168,9 @@ type modContext struct {
 	rootNamespace             string
 	parameterization          *schema.Parameterization
 	extensionParameterization *schema.ExtensionParameterization
+
+	// The package's README from the schema. Only the root module sets it.
+	readme string
 }
 
 func (mod *modContext) RootNamespace() string {
@@ -2276,12 +2279,13 @@ func (mod *modContext) gen(fs codegen.Fs) error {
 		fs.Add(p, []byte(contents))
 	}
 
-	// Ensure that the target module directory contains a README.md file.
-	readme := mod.pkg.Description()
-	if readme != "" && readme[len(readme)-1] != '\n' {
-		readme += "\n"
+	// Ensure that the target module directory contains a README.md file. It falls back to the package
+	// description when the schema sets no README.
+	readme := mod.readme
+	if readme == "" {
+		readme = mod.pkg.Description()
 	}
-	fs.Add(filepath.Join(dir, "README.md"), []byte(readme))
+	fs.Add(filepath.Join(dir, "README.md"), []byte(ensureTrailingNewline(readme)))
 
 	// Utilities, config
 	switch mod.mod {
@@ -2467,7 +2471,8 @@ func genPackageMetadata(pkg *schema.Package,
 		}
 	}
 
-	projectFile, err := genProjectFile(pkg, assemblyName, packageReferences, projectReferences, version, localPackages)
+	projectFile, err := genProjectFile(
+		pkg, assemblyName, packageReferences, projectReferences, version, localPackages, lang.Readme != "")
 	if err != nil {
 		return err
 	}
@@ -2520,6 +2525,7 @@ func genProjectFile(pkg *schema.Package,
 	projectReferences []string,
 	version string,
 	localDependencies map[string]string,
+	packReadme bool,
 ) ([]byte, error) {
 	if packageReferences == nil {
 		packageReferences = map[string]string{}
@@ -2576,6 +2582,7 @@ func genProjectFile(pkg *schema.Package,
 		ProjectReferences: projectReferences,
 		Version:           version,
 		RestoreSources:    strings.Join(restoreSources, ";"),
+		PackReadme:        packReadme,
 	})
 	if err != nil {
 		return nil, err
@@ -2707,6 +2714,9 @@ func generateModuleContextMap(tool string, pkg *schema.Package) (map[string]*mod
 				liftSingleValueMethodReturns: info.LiftSingleValueMethodReturns,
 				parameterization:             pkg.Parameterization,
 				extensionParameterization:    pkg.ExtensionParameterization,
+			}
+			if modName == "" {
+				mod.readme = info.Readme
 			}
 
 			if modName != "" {
@@ -2893,6 +2903,13 @@ func GeneratePackage(
 		return nil, err
 	}
 	return files, nil
+}
+
+func ensureTrailingNewline(s string) string {
+	if s != "" && !strings.HasSuffix(s, "\n") {
+		return s + "\n"
+	}
+	return s
 }
 
 func genGitignoreFile() []byte {

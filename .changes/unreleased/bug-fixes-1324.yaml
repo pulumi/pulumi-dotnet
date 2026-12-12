@@ -1,0 +1,6 @@
+component: runtime
+kind: bug-fixes
+body: Program codegen now emits a conditional block instead of an invalid `for (... < bool; ...)` loop when a resource `range` option is a boolean, fixing the l3-range conformance test.
+time: 2026-12-12T00:00:00Z
+custom:
+    PR: "1324"

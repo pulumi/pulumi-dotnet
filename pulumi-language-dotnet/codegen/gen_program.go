@@ -2064,7 +2064,13 @@ func (g *generator) genResource(w io.Writer, r *pcl.Resource) {
 
 		emitLoop := func(rangeExpr model.Expression) {
 			resKey := "Key"
-			if model.InputType(model.NumberType).ConversionFrom(rangeExpr.Type()) != model.NoConversion {
+			isBool := rangeExpr.Type() == model.BoolType
+			if isBool {
+				g.Fgenf(w, "%sif (%.v)\n", g.Indent, rangeExpr)
+				g.Fgenf(w, "%s{\n", g.Indent)
+				g.Fgenf(w, "%s    var range = new { Value = 0 };\n", g.Indent)
+				resKey = "Value"
+			} else if model.InputType(model.NumberType).ConversionFrom(rangeExpr.Type()) != model.NoConversion {
 				g.Fgenf(w, "%sfor (var rangeIndex = 0; rangeIndex < %.12o; rangeIndex++)\n", g.Indent, rangeExpr)
 				g.Fgenf(w, "%s{\n", g.Indent)
 				g.Fgenf(w, "%s    var range = new { Value = rangeIndex };\n", g.Indent)
@@ -2079,6 +2085,9 @@ func (g *generator) genResource(w io.Writer, r *pcl.Resource) {
 			}
 
 			resName := g.makeResourceName(name, "range."+resKey)
+			if isBool {
+				resName = g.makeResourceName(name, "")
+			}
 			g.Indented(func() {
 				g.Fgenf(w, "%s%s.Add(", g.Indent, variableName)
 				instantiate(resName)
@@ -2258,7 +2267,13 @@ func (g *generator) genComponent(w io.Writer, r *pcl.Component) {
 
 		emitLoop := func(rangeExpr model.Expression) {
 			resKey := "Key"
-			if model.InputType(model.NumberType).ConversionFrom(rangeExpr.Type()) != model.NoConversion {
+			isBool := rangeExpr.Type() == model.BoolType
+			if isBool {
+				g.Fgenf(w, "%sif (%.v)\n", g.Indent, rangeExpr)
+				g.Fgenf(w, "%s{\n", g.Indent)
+				g.Fgenf(w, "%s    var range = new { Value = 0 };\n", g.Indent)
+				resKey = "Value"
+			} else if model.InputType(model.NumberType).ConversionFrom(rangeExpr.Type()) != model.NoConversion {
 				g.Fgenf(w, "%sfor (var rangeIndex = 0; rangeIndex < %.12o; rangeIndex++)\n", g.Indent, rangeExpr)
 				g.Fgenf(w, "%s{\n", g.Indent)
 				g.Fgenf(w, "%s    var range = new { Value = rangeIndex };\n", g.Indent)
@@ -2273,6 +2288,9 @@ func (g *generator) genComponent(w io.Writer, r *pcl.Component) {
 			}
 
 			resName := g.makeResourceName(name, "range."+resKey)
+			if isBool {
+				resName = g.makeResourceName(name, "")
+			}
 			g.Indented(func() {
 				declareDeferredOutputVariables()
 				g.Fgenf(w, "%s%s.Add(", g.Indent, variableName)

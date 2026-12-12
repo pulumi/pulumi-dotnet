@@ -38,7 +38,6 @@ return await Deployment.RunAsync(() =>
     var boolResource = new List<Nestedobject.Target>();
     if (createBool)
     {
-        var range = new { Value = 0 };
         boolResource.Add(new Nestedobject.Target("boolResource", new()
         {
             Name = "bool-resource",

@@ -94,9 +94,10 @@ jobs:
         with:
           submodules: 'recursive'
       - name: Setup mise and install tools
-        uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3.6.3
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           version: ${{ env.PINNED_MISE_VERSION }}
+          export_path: false
       - name: Run `make format_check`
         run: make format_check
 
@@ -122,9 +123,10 @@ jobs:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - uses: actions/checkout@v6
       - name: Setup mise and install tools
-        uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3.6.3
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           version: ${{ env.PINNED_MISE_VERSION }}
+          export_path: false
       - name: Run `make lint_language_host`
         run: make lint_language_host GOLANGCI_LINT_ARGS=--output.text.path=stdout
       - name: Run `make lint_integration_tests`
@@ -150,9 +152,10 @@ jobs:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - uses: actions/checkout@v6
       - name: Setup mise and install tools
-        uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3.6.3
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           version: ${{ env.PINNED_MISE_VERSION }}
+          export_path: false
       - name: Check if folder is empty
         id: folder_check
         run: |
@@ -272,9 +275,10 @@ jobs:
         with:
           submodules: recursive
       - name: Setup mise and install tools
-        uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3.6.3
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           version: ${{ env.PINNED_MISE_VERSION }}
+          export_path: false
       - name: Set dotnet version from matrix
         run: mise use vfox:dotnet@${{ matrix.dotnet-version }}
       - name: Create global.json
@@ -315,9 +319,10 @@ jobs:
         with:
           submodules: recursive
       - name: Setup mise and install tools
-        uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3.6.3
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           version: ${{ env.PINNED_MISE_VERSION }}
+          export_path: false
       - name: Set dotnet version from matrix
         run: mise use vfox:dotnet@${{ matrix.dotnet-version }}
       - name: Install Pulumi CLI
@@ -360,9 +365,10 @@ jobs:
         with:
           submodules: recursive
       - name: Setup mise and install tools
-        uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3.6.3
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           version: ${{ env.PINNED_MISE_VERSION }}
+          export_path: false
       - name: Set dotnet version from matrix
         run: mise use vfox:dotnet@${{ matrix.dotnet-version }}
       - name: Install Pulumi CLI
@@ -399,9 +405,10 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v6
       - name: Setup mise and install tools
-        uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3.6.3
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           version: ${{ env.PINNED_MISE_VERSION }}
+          export_path: false
       - name: Get version info
         id: version
         run: |

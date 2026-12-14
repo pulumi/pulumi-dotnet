@@ -50,6 +50,7 @@ namespace Pulumi
                 await SerializeResourcePropertiesAsync(
                         label,
                         dictionary,
+                        custom,
                         keepResources,
                         keepOutputValues,
                         excludeResourceReferencesFromDependencies).ConfigureAwait(false);

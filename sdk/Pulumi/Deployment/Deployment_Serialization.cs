@@ -16,17 +16,17 @@ namespace Pulumi
 
         /// <summary>
         /// <see cref="SerializeResourcePropertiesAsync"/> walks the props object passed in,
-        /// awaiting all interior promises besides those for <see cref="Resource.Urn"/> and <see
-        /// cref="CustomResource.Id"/>, creating a reasonable POCO object that can be remoted over
-        /// to registerResource.
+        /// awaiting all interior promises besides those for <see cref="Resource.Urn"/> and, on custom
+        /// resources, <see cref="CustomResource.Id"/>, creating a reasonable POCO object that can be
+        /// remoted over to registerResource.
         /// </summary>
         private static Task<SerializationResult> SerializeResourcePropertiesAsync(
-            string label, IDictionary<string, object?> args, bool keepResources, bool keepOutputValues,
+            string label, IDictionary<string, object?> args, bool custom, bool keepResources, bool keepOutputValues,
             bool excludeResourceReferencesFromDependencies = false)
         {
             return SerializeFilteredPropertiesAsync(
                 label, args,
-                key => key != Constants.IdPropertyName && key != Constants.UrnPropertyName,
+                key => key != Constants.UrnPropertyName && (key != Constants.IdPropertyName || !custom),
                 keepResources, keepOutputValues, excludeResourceReferencesFromDependencies);
         }
 

@@ -1634,12 +1634,12 @@
             `Resources` vector in presence of deliberate errors.
             </summary>
         </member>
-        <member name="M:Pulumi.Deployment.SerializeResourcePropertiesAsync(System.String,System.Collections.Generic.IDictionary{System.String,System.Object},System.Boolean,System.Boolean,System.Boolean)">
+        <member name="M:Pulumi.Deployment.SerializeResourcePropertiesAsync(System.String,System.Collections.Generic.IDictionary{System.String,System.Object},System.Boolean,System.Boolean,System.Boolean,System.Boolean)">
             <summary>
-            <see cref="M:Pulumi.Deployment.SerializeResourcePropertiesAsync(System.String,System.Collections.Generic.IDictionary{System.String,System.Object},System.Boolean,System.Boolean,System.Boolean)"/> walks the props object passed in,
-            awaiting all interior promises besides those for <see cref="P:Pulumi.Resource.Urn"/> and <see
-            cref="P:Pulumi.CustomResource.Id"/>, creating a reasonable POCO object that can be remoted over
-            to registerResource.
+            <see cref="M:Pulumi.Deployment.SerializeResourcePropertiesAsync(System.String,System.Collections.Generic.IDictionary{System.String,System.Object},System.Boolean,System.Boolean,System.Boolean,System.Boolean)"/> walks the props object passed in,
+            awaiting all interior promises besides those for <see cref="P:Pulumi.Resource.Urn"/> and, on custom
+            resources, <see cref="P:Pulumi.CustomResource.Id"/>, creating a reasonable POCO object that can be
+            remoted over to registerResource.
             </summary>
         </member>
         <member name="M:Pulumi.Deployment.SerializeFilteredPropertiesAsync(System.String,System.Collections.Generic.IDictionary{System.String,System.Object},System.Predicate{System.String},System.Boolean,System.Boolean,System.Boolean)">

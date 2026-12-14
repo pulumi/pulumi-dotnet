@@ -172,6 +172,8 @@ var expectedFailures = map[string]string{
 	"l2-failed-create-component-shutdown": "the .NET SDK ignores the pulumi-error-already-reported gRPC trailer and reports \"resource monitor shut down while waiting for construct to complete\" as an extra error (added in v3.279.0, pulumi/pulumi#25812)", //nolint:lll
 	"l2-resource-array-or-any-object":     "dotnet build failed: programgen emits a collection initializer for a list typed as a union with any: CS1922 cannot initialize InputUnion<ImmutableArray<ItemArgs>, object> (added in v3.279.0)",                    //nolint:lll
 	"l2-resource-array-or-any-primitive":  "dotnet build failed: programgen emits a collection initializer for a list typed as a union with any: CS1922 cannot initialize InputUnion<ImmutableArray<string>, object> (added in v3.279.0)",                      //nolint:lll
+	"l2-quoted-names":                     "SDK build failed: codegen emits schema names with '-', '.' and '/' verbatim as C# identifiers: CS1001 Identifier expected (added in v3.280.0)",                                                                     //nolint:lll
+	"l2-resource-failure-source-context":  "the .NET SDK does not send a source position or stack trace with RegisterResource, so the failed-create diagnostic has no source context (added in v3.280.0)",                                                      //nolint:lll
 
 }
 

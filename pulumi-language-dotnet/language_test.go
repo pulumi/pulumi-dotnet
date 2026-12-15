@@ -114,7 +114,6 @@ var expectedFailures = map[string]string{
 	"l1-builtin-object": "Fail after updating to 3.224: KeyNotFoundException: The given key 'keyMissing' was not present in the dictionary. ", //nolint:lll
 	"l2-builtin-object": "Fail after updating to 3.224: Invalid expression term ')'",
 
-	"l3-range":        "Fail after updating to 3.225",
 	"l3-for-resource": "Fail after updating to 3.226",
 
 	"l2-resource-optional": "Fail after updating to 3.229: dotnet build failed: Cannot implicitly convert type 'int[]' to 'Pulumi.InputList<double>'", //nolint:lll

@@ -1,0 +1,6 @@
+component: sdk/auto
+kind: bug-fixes
+body: Fix the Automation API so Pulumi treats positional arguments beginning with a dash as values.
+time: 2026-12-15T12:12:26.935077+01:00
+custom:
+    PR: "1328"

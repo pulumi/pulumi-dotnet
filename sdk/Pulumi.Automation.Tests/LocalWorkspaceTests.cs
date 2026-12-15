@@ -2582,6 +2582,21 @@ namespace Pulumi.Automation.Tests
         }
 
         [Fact]
+        public async Task StateCommandsPutUrnAfterFlags()
+        {
+            var mockCommand = new PulumiCommandMock(new SemVersion(3, 130, 0), new CommandResult(0, "", ""));
+            var workspace = await LocalWorkspace.CreateAsync(new LocalWorkspaceOptions { PulumiCommand = mockCommand });
+            var stack = await WorkspaceStack.SelectAsync("dev", workspace);
+            const string urn = "urn:pulumi:dev::project::pkg:index:Resource::name";
+
+            await stack.State.DeleteAsync(urn, force: true);
+            Assert.Equal(new[] { "state", "delete", "--force", "--stack", "dev", "--", urn }, mockCommand.RecordedArgs);
+
+            await stack.State.UnprotectAsync(urn);
+            Assert.Equal(new[] { "state", "unprotect", "--stack", "dev", "--", urn }, mockCommand.RecordedArgs);
+        }
+
+        [Fact]
         public async Task InstallRequiresSupportedVersion()
         {
             var mockCommand = new PulumiCommandMock(new SemVersion(3, 0, 0), new CommandResult(0, "", ""));

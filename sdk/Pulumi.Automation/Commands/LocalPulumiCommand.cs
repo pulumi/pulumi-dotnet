@@ -391,31 +391,15 @@ namespace Pulumi.Automation.Commands
 
         internal static IList<string> PulumiArgs(IList<string> args, string? eventLogPath)
         {
-            var flags = new List<string>();
-
             // all commands should be run in non-interactive mode.
             // this causes commands to fail rather than prompting for input (and thus hanging indefinitely)
-            if (!args.Contains("--non-interactive"))
-            {
-                flags.Add("--non-interactive");
-            }
-
+            var result = new List<string> { "--non-interactive" };
             if (eventLogPath != null)
             {
-                flags.Add("--event-log");
-                flags.Add(eventLogPath);
+                result.Add($"--event-log={eventLogPath}");
             }
 
-            if (flags.Count == 0)
-            {
-                return args;
-            }
-
-            // Flags have to go before the `--` separator: everything after it is
-            // a positional argument as far as the CLI is concerned.
-            var separator = args.IndexOf("--");
-            var result = args.ToList();
-            result.InsertRange(separator < 0 ? result.Count : separator, flags);
+            result.AddRange(args);
             return result;
         }
 

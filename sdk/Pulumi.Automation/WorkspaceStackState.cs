@@ -33,13 +33,12 @@ namespace Pulumi.Automation
             {
                 "state",
                 "delete",
-                urn,
             };
 
             if (force)
                 args.Add("--force");
 
-            return this._workspaceStack.RunCommandAsync(args, null, null, null, cancellationToken);
+            return this._workspaceStack.RunCommandAsync(args, null, null, null, cancellationToken, new[] { urn });
         }
 
         /// <summary>
@@ -50,8 +49,8 @@ namespace Pulumi.Automation
         /// <param name="cancellationToken">A cancellation token.</param>
         public Task UnprotectAsync(string urn, CancellationToken cancellationToken = default)
         {
-            var args = new string[] { "state", "unprotect", urn }.ToList();
-            return this._workspaceStack.RunCommandAsync(args, null, null, null, cancellationToken);
+            var args = new string[] { "state", "unprotect" }.ToList();
+            return this._workspaceStack.RunCommandAsync(args, null, null, null, cancellationToken, new[] { urn });
         }
 
         /// <summary>

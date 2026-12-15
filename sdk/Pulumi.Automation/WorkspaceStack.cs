@@ -398,7 +398,7 @@ namespace Pulumi.Automation
                         options?.OnStandardOutput,
                         options?.OnStandardError,
                         options?.OnEvent,
-                        cancellationToken).ConfigureAwait(false);
+                        cancellationToken, GetRemotePositionals()).ConfigureAwait(false);
                 }
                 catch
                 {
@@ -533,7 +533,7 @@ namespace Pulumi.Automation
                         options?.OnStandardOutput,
                         options?.OnStandardError,
                         OnPreviewEvent,
-                        cancellationToken).ConfigureAwait(false);
+                        cancellationToken, GetRemotePositionals()).ConfigureAwait(false);
                 }
                 catch
                 {
@@ -642,7 +642,7 @@ namespace Pulumi.Automation
                     args.Add($"--client=127.0.0.1:{port}");
                 }
 
-                var result = await this.RunCommandAsync(args, options?.OnStandardOutput, options?.OnStandardError, options?.OnEvent, cancellationToken).ConfigureAwait(false);
+                var result = await this.RunCommandAsync(args, options?.OnStandardOutput, options?.OnStandardError, options?.OnEvent, cancellationToken, GetRemotePositionals()).ConfigureAwait(false);
                 // If it's a remote workspace, explicitly set showSecrets to false to prevent attempting to
                 // load the project file.
                 var showSecrets = Remote ? false : options?.ShowSecrets;
@@ -732,7 +732,7 @@ namespace Pulumi.Automation
                     args.Add($"--client=127.0.0.1:{port}");
                 }
 
-                var result = await this.RunCommandAsync(args, options?.OnStandardOutput, options?.OnStandardError, options?.OnEvent, cancellationToken).ConfigureAwait(false);
+                var result = await this.RunCommandAsync(args, options?.OnStandardOutput, options?.OnStandardError, options?.OnEvent, cancellationToken, GetRemotePositionals()).ConfigureAwait(false);
                 // If it's a remote workspace, explicitly set showSecrets to false to prevent attempting to
                 // load the project file.
                 var showSecrets = Remote ? false : options?.ShowSecrets;
@@ -815,6 +815,7 @@ namespace Pulumi.Automation
                     args.Add(generatedCodeOutputPath);
                 }
 
+                List<string>? converterArgs = null;
                 if (options.Converter != null)
                 {
                     // if the user specifies a converter, pass it to `--from <converter>` argument of import.
@@ -823,12 +824,11 @@ namespace Pulumi.Automation
                     if (options.ConverterArgs?.Any() == true)
                     {
                         // pass any additional arguments to the converter
-                        args.Add("--");
-                        args.AddRange(options.ConverterArgs);
+                        converterArgs = options.ConverterArgs;
                     }
                 }
 
-                var result = await this.RunCommandAsync(args, options.OnStandardOutput, options.OnStandardError, null, cancellationToken).ConfigureAwait(false);
+                var result = await this.RunCommandAsync(args, options.OnStandardOutput, options.OnStandardError, null, cancellationToken, converterArgs).ConfigureAwait(false);
                 var summary = await this.GetInfoAsync(options.ShowSecrets, cancellationToken).ConfigureAwait(false);
                 var generatedCode =
                     options.GenerateCode is not false
@@ -961,10 +961,11 @@ namespace Pulumi.Automation
             Action<string>? onStandardOutput,
             Action<string>? onStandardError,
             Action<EngineEvent>? onEngineEvent,
-            CancellationToken cancellationToken)
+            CancellationToken cancellationToken,
+            IEnumerable<string>? positionals = null)
         {
             args = args.Concat(new[] { "--stack", this.Name }).ToList();
-            return await this.Workspace.RunStackCommandAsync(this.Name, args, onStandardOutput, onStandardError, onEngineEvent, cancellationToken).ConfigureAwait(false);
+            return await this.Workspace.RunStackCommandAsync(this.Name, args, onStandardOutput, onStandardError, onEngineEvent, cancellationToken, positionals).ConfigureAwait(false);
         }
 
         public void Dispose()
@@ -1189,6 +1190,9 @@ namespace Pulumi.Automation
 
         private bool Remote
             => Workspace is LocalWorkspace localWorkspace && localWorkspace.Remote;
+
+        private IReadOnlyList<string>? GetRemotePositionals()
+            => Workspace is LocalWorkspace localWorkspace && localWorkspace.RemoteUrl is { Length: > 0 } url ? new[] { url } : null;
 
         private IReadOnlyList<string> GetRemoteArgs()
             => Workspace is LocalWorkspace localWorkspace ? localWorkspace.GetRemoteArgs() : Array.Empty<string>();

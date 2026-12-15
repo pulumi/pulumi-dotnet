@@ -526,7 +526,7 @@ namespace Pulumi.Automation
         public override async Task AddEnvironmentsAsync(string stackName, IEnumerable<string> environments, CancellationToken cancellationToken = default)
         {
             CheckSupportsEnvironmentsCommands();
-            var args = new List<string> { "config", "env", "add", "--stack", stackName, "--yes" };
+            var args = new List<string> { "config", "env", "add", "--stack", stackName, "--yes", "--" };
             args.AddRange(environments);
             await this.RunCommandAsync(args, cancellationToken).ConfigureAwait(false);
         }
@@ -535,26 +535,26 @@ namespace Pulumi.Automation
         public override async Task RemoveEnvironmentAsync(string stackName, string environment, CancellationToken cancellationToken = default)
         {
             CheckSupportsEnvironmentsCommands();
-            await this.RunCommandAsync(new[] { "config", "env", "rm", environment, "--stack", stackName, "--yes" }, cancellationToken).ConfigureAwait(false);
+            await this.RunCommandAsync(new[] { "config", "env", "rm", "--stack", stackName, "--yes", "--", environment }, cancellationToken).ConfigureAwait(false);
         }
 
         /// <inheritdoc/>
         public override async Task<string> GetTagAsync(string stackName, string key, CancellationToken cancellationToken = default)
         {
-            var result = await this.RunCommandAsync(new[] { "stack", "tag", "get", key, "--stack", stackName }, cancellationToken).ConfigureAwait(false);
+            var result = await this.RunCommandAsync(new[] { "stack", "tag", "get", "--stack", stackName, "--", key }, cancellationToken).ConfigureAwait(false);
             return result.StandardOutput.Trim();
         }
 
         /// <inheritdoc/>
         public override async Task SetTagAsync(string stackName, string key, string value, CancellationToken cancellationToken = default)
         {
-            await this.RunCommandAsync(new[] { "stack", "tag", "set", key, value, "--stack", stackName }, cancellationToken).ConfigureAwait(false);
+            await this.RunCommandAsync(new[] { "stack", "tag", "set", "--stack", stackName, "--", key, value }, cancellationToken).ConfigureAwait(false);
         }
 
         /// <inheritdoc/>
         public override async Task RemoveTagAsync(string stackName, string key, CancellationToken cancellationToken = default)
         {
-            await this.RunCommandAsync(new[] { "stack", "tag", "rm", key, "--stack", stackName }, cancellationToken).ConfigureAwait(false);
+            await this.RunCommandAsync(new[] { "stack", "tag", "rm", "--stack", stackName, "--", key }, cancellationToken).ConfigureAwait(false);
         }
 
         /// <inheritdoc/>
@@ -576,7 +576,7 @@ namespace Pulumi.Automation
             {
                 args.Add("--path");
             }
-            args.AddRange(new[] { key, "--json", "--stack", stackName });
+            args.AddRange(new[] { "--json", "--stack", stackName, "--", key });
             var result = await this.RunCommandAsync(args, cancellationToken).ConfigureAwait(false);
             return this._serializer.DeserializeJson<ConfigValue>(result.StandardOutput);
         }
@@ -605,7 +605,7 @@ namespace Pulumi.Automation
                 args.Add("--path");
             }
             var secretArg = value.IsSecret ? "--secret" : "--plaintext";
-            args.AddRange(new[] { key, secretArg, "--stack", stackName, "--non-interactive", "--", value.Value });
+            args.AddRange(new[] { secretArg, "--stack", stackName, "--non-interactive", "--", key, value.Value });
             await this.RunCommandAsync(args, cancellationToken).ConfigureAwait(false);
         }
 
@@ -637,11 +637,12 @@ namespace Pulumi.Automation
         /// <inheritdoc/>
         public override async Task RemoveConfigAsync(string stackName, string key, bool path, CancellationToken cancellationToken = default)
         {
-            var args = new List<string> { "config", "rm", key, "--stack", stackName };
+            var args = new List<string> { "config", "rm", "--stack", stackName };
             if (path)
             {
                 args.Add("--path");
             }
+            args.AddRange(new[] { "--", key });
             await this.RunCommandAsync(args, cancellationToken).ConfigureAwait(false);
         }
 
@@ -657,6 +658,7 @@ namespace Pulumi.Automation
             {
                 args.Add("--path");
             }
+            args.Add("--");
             args.AddRange(keys);
             await this.RunCommandAsync(args, cancellationToken).ConfigureAwait(false);
         }
@@ -693,7 +695,6 @@ namespace Pulumi.Automation
             {
                 "stack",
                 "init",
-                stackName,
             };
 
             if (!string.IsNullOrWhiteSpace(this.SecretsProvider))
@@ -702,6 +703,7 @@ namespace Pulumi.Automation
             if (Remote)
                 args.Add("--no-select");
 
+            args.AddRange(new[] { "--", stackName });
             return this.RunCommandAsync(args, cancellationToken);
         }
 
@@ -726,7 +728,7 @@ namespace Pulumi.Automation
 
         /// <inheritdoc/>
         public override Task RemoveStackAsync(string stackName, CancellationToken cancellationToken = default)
-            => this.RunCommandAsync(new[] { "stack", "rm", "--yes", stackName }, cancellationToken);
+            => this.RunCommandAsync(new[] { "stack", "rm", "--yes", "--", stackName }, cancellationToken);
 
         /// <inheritdoc/>
         public override async Task<ImmutableList<StackSummary>> ListStacksAsync(CancellationToken cancellationToken = default)
@@ -771,9 +773,6 @@ namespace Pulumi.Automation
             {
                 "plugin",
                 "install",
-                kind.ToString().ToLowerInvariant(),
-                name,
-                version
             };
 
             if (options != null)
@@ -788,6 +787,7 @@ namespace Pulumi.Automation
                 }
             }
 
+            args.AddRange(new[] { "--", kind.ToString().ToLowerInvariant(), name, version });
             return this.RunCommandAsync(args, cancellationToken);
         }
 
@@ -798,6 +798,8 @@ namespace Pulumi.Automation
             {
                 "plugin",
                 "rm",
+                "--yes",
+                "--",
                 kind.ToString().ToLowerInvariant(),
             };
 
@@ -807,7 +809,6 @@ namespace Pulumi.Automation
             if (!string.IsNullOrWhiteSpace(versionRange))
                 args.Add(versionRange);
 
-            args.Add("--yes");
             return this.RunCommandAsync(args, cancellationToken);
         }
 
@@ -846,7 +847,7 @@ namespace Pulumi.Automation
 
         public override Task ChangeSecretsProviderAsync(string stackName, string newSecretsProvider, SecretsProviderOptions? secretsProviderOptions, CancellationToken cancellationToken = default)
         {
-            var args = new[] { "stack", "change-secrets-provider", "--stack", stackName, newSecretsProvider };
+            var args = new[] { "stack", "change-secrets-provider", "--stack", stackName, "--", newSecretsProvider };
 
             if (newSecretsProvider == "passphrase")
             {
@@ -920,6 +921,8 @@ namespace Pulumi.Automation
             }
         }
 
+        internal string? RemoteUrl => Remote ? _remoteGitProgramArgs?.Url : null;
+
         internal IReadOnlyList<string> GetRemoteArgs()
         {
             if (!Remote)
@@ -934,10 +937,6 @@ namespace Pulumi.Automation
 
             if (_remoteGitProgramArgs != null)
             {
-                if (!string.IsNullOrEmpty(_remoteGitProgramArgs.Url))
-                {
-                    args.Add(_remoteGitProgramArgs.Url);
-                }
                 if (!string.IsNullOrEmpty(_remoteGitProgramArgs.ProjectPath))
                 {
                     args.Add("--remote-git-repo-dir");

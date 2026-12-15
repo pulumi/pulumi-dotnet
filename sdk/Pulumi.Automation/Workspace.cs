@@ -429,10 +429,16 @@ namespace Pulumi.Automation
             Action<string>? onStandardOutput,
             Action<string>? onStandardError,
             Action<EngineEvent>? onEngineEvent,
-            CancellationToken cancellationToken)
+            CancellationToken cancellationToken,
+            IEnumerable<string>? positionals = null)
         {
             var additionalArgs = await this.SerializeArgsForOpAsync(stackName, cancellationToken).ConfigureAwait(false);
             var completeArgs = args.Concat(additionalArgs).ToList();
+            if (positionals != null)
+            {
+                completeArgs.Add("--");
+                completeArgs.AddRange(positionals);
+            }
 
             var result = await this.RunCommandAsync(completeArgs, onStandardOutput, onStandardError, onEngineEvent, stdIn: null, cancellationToken).ConfigureAwait(false);
             await this.PostCommandCallbackAsync(stackName, cancellationToken).ConfigureAwait(false);

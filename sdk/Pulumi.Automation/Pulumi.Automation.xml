@@ -27,6 +27,96 @@
             Runs the <c>pulumi about env</c> command.
             </summary>
         </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentAsync(Pulumi.Automation.Commands.PulumiAgentOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentAutomationAsync(Pulumi.Automation.Commands.PulumiAgentAutomationOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent automation</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentAutomationEditAsync(System.String,Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent automation edit</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentAutomationGetAsync(System.String,Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent automation get</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentAutomationListAsync(Pulumi.Automation.Commands.PulumiAgentAutomationListOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent automation list</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentAutomationNewAsync(Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent automation new</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentAutomationRemoveAsync(System.String,Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent automation remove</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentEditAsync(System.String,Pulumi.Automation.Commands.PulumiAgentEditOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent edit</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentGetAsync(System.String,Pulumi.Automation.Commands.PulumiAgentGetOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent get</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentListAsync(Pulumi.Automation.Commands.PulumiAgentListOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent list</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentNewAsync(System.String,Pulumi.Automation.Commands.PulumiAgentNewOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent new</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentRemoveAsync(System.String,Pulumi.Automation.Commands.PulumiAgentRemoveOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent remove</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentTaskAsync(Pulumi.Automation.Commands.PulumiAgentTaskOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent task</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentTaskCancelAsync(System.String,Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent task cancel</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentTaskGetAsync(System.String,Pulumi.Automation.Commands.PulumiAgentTaskGetOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent task get</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentTaskListAsync(Pulumi.Automation.Commands.PulumiAgentTaskListOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent task list</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentTaskNewAsync(Pulumi.Automation.Commands.PulumiAgentTaskNewOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent task new</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.AgentTaskReplyAsync(System.String,Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi agent task reply</c> command.
+            </summary>
+        </member>
         <member name="M:Pulumi.Automation.Commands.API.ApiAsync(Pulumi.Automation.Commands.PulumiApiOptions,System.Threading.CancellationToken)">
             <summary>
             Runs the <c>pulumi api</c> command.
@@ -185,6 +275,56 @@
         <member name="M:Pulumi.Automation.Commands.API.DoShowResourcesAsync(Pulumi.Automation.Commands.PulumiDoShowResourcesOptions,System.Threading.CancellationToken)">
             <summary>
             Runs the <c>pulumi do show-resources</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalApplyAsync(Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval apply</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalApproveAsync(Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval approve</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalCloseAsync(Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval close</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalCommentAsync(Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval comment</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalDiffAsync(Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval diff</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalGetAsync(Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval get</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalListAsync(Pulumi.Automation.Commands.PulumiEnvApprovalListOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval list</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalLogAsync(Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval log</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalRebaseAsync(Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval rebase</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.EnvApprovalUnapproveAsync(Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi env approval unapprove</c> command.
             </summary>
         </member>
         <member name="M:Pulumi.Automation.Commands.API.EnvChangeRequestApplyAsync(Pulumi.Automation.Commands.PulumiEnvChangeRequestApplyOptions,System.Threading.CancellationToken)">
@@ -602,6 +742,11 @@
             Runs the <c>pulumi org get-default</c> command.
             </summary>
         </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgInviteAsync(System.Collections.Generic.IEnumerable{System.String},Pulumi.Automation.Commands.PulumiOrgInviteOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org invite</c> command.
+            </summary>
+        </member>
         <member name="M:Pulumi.Automation.Commands.API.OrgMemberAsync(Pulumi.Automation.Commands.PulumiOrgMemberOptions,System.Threading.CancellationToken)">
             <summary>
             Runs the <c>pulumi org member</c> command.
@@ -667,6 +812,11 @@
             Runs the <c>pulumi org set-default</c> command.
             </summary>
         </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgStartTrialAsync(Pulumi.Automation.Commands.PulumiOrgStartTrialOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org start-trial</c> command.
+            </summary>
+        </member>
         <member name="M:Pulumi.Automation.Commands.API.OrgUsageAsync(Pulumi.Automation.Commands.PulumiOrgUsageOptions,System.Threading.CancellationToken)">
             <summary>
             Runs the <c>pulumi org usage</c> command.
@@ -675,6 +825,46 @@
         <member name="M:Pulumi.Automation.Commands.API.OrgUsageGetAsync(Pulumi.Automation.Commands.PulumiOrgUsageGetOptions,System.Threading.CancellationToken)">
             <summary>
             Runs the <c>pulumi org usage get</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgWebhookAsync(Pulumi.Automation.Commands.PulumiOrgWebhookOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org webhook</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgWebhookDeliveryAsync(Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org webhook delivery</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgWebhookDeliveryListAsync(System.String,Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org webhook delivery list</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgWebhookEditAsync(System.String,Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org webhook edit</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgWebhookListAsync(Pulumi.Automation.Commands.PulumiOrgWebhookListOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org webhook list</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgWebhookNewAsync(Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org webhook new</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgWebhookPingAsync(System.String,Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org webhook ping</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.OrgWebhookRemoveAsync(System.String,Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi org webhook remove</c> command.
             </summary>
         </member>
         <member name="M:Pulumi.Automation.Commands.API.PreviewAsync(Pulumi.Automation.Commands.PulumiPreviewOptions,System.Threading.CancellationToken)">
@@ -700,6 +890,21 @@
         <member name="M:Pulumi.Automation.Commands.API.SchemaCheckAsync(System.String,System.Collections.Generic.IEnumerable{System.String},Pulumi.Automation.Commands.PulumiSchemaCheckOptions,System.Threading.CancellationToken)">
             <summary>
             Runs the <c>pulumi schema check</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.SkillGetAsync(System.String,Pulumi.Automation.Commands.PulumiSkillGetOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi skill get</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.SkillInstallAsync(System.Collections.Generic.IEnumerable{System.String},Pulumi.Automation.Commands.PulumiSkillInstallOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi skill install</c> command.
+            </summary>
+        </member>
+        <member name="M:Pulumi.Automation.Commands.API.SkillListAsync(Pulumi.Automation.Commands.PulumiSkillListOptions,System.Threading.CancellationToken)">
+            <summary>
+            Runs the <c>pulumi skill list</c> command.
             </summary>
         </member>
         <member name="M:Pulumi.Automation.Commands.API.StateEditAsync(Pulumi.Automation.Commands.PulumiStateEditOptions,System.Threading.CancellationToken)">
@@ -1006,6 +1211,1456 @@
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiAboutEnvOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentOptions">
+            <summary>
+            Options for the <c>pulumi agent</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentAutomationOptions">
+            <summary>
+            Options for the <c>pulumi agent automation</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions">
+            <summary>
+            Options for the <c>pulumi agent automation edit</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Agent">
+            <summary>
+            The name of the agent that runs the automation's tasks
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Name">
+            <summary>
+            A name for the automation
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Operation">
+            <summary>
+            A stack operation that starts a task when it finishes; may be repeated. One of: update, preview, refresh, destroy, import, rename, detect-drift, remediate-drift
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Org">
+            <summary>
+            The organization that owns the automation. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Prompt">
+            <summary>
+            What each task that the automation starts should do
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.QuietPeriod">
+            <summary>
+            For a webhook or stack operations, the seconds without a new event after which the next event starts a new task, from 1 to 3600
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Result">
+            <summary>
+            A result of the stack operation that starts a task; may be repeated. One of: succeeded, failed, canceled
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Schedule">
+            <summary>
+            Start a task on a schedule, given as a five-field cron expression in UTC
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Stack">
+            <summary>
+            The name of a stack whose operations start a task; may be repeated
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationEditOptions.Webhook">
+            <summary>
+            Start a task when a webhook receives an event from this kind of sender: generic, pagerduty, datadog, honeycomb, sentry
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions">
+            <summary>
+            Options for the <c>pulumi agent automation get</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.Org">
+            <summary>
+            The organization that owns the automation. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationGetOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions">
+            <summary>
+            Options for the <c>pulumi agent automation list</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Agent">
+            <summary>
+            Only list the automations of the agent with this name
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Org">
+            <summary>
+            The organization to list automations for. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationListOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions">
+            <summary>
+            Options for the <c>pulumi agent automation new</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Agent">
+            <summary>
+            The name of the agent that runs the automation's tasks
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Name">
+            <summary>
+            A name for the automation
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Operation">
+            <summary>
+            A stack operation that starts a task when it finishes; may be repeated. One of: update, preview, refresh, destroy, import, rename, detect-drift, remediate-drift
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Org">
+            <summary>
+            The organization that owns the automation. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Prompt">
+            <summary>
+            What each task that the automation starts should do
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.QuietPeriod">
+            <summary>
+            For a webhook or stack operations, the seconds without a new event after which the next event starts a new task, from 1 to 3600
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Result">
+            <summary>
+            A result of the stack operation that starts a task; may be repeated. One of: succeeded, failed, canceled
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Schedule">
+            <summary>
+            Start a task on a schedule, given as a five-field cron expression in UTC
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Stack">
+            <summary>
+            The name of a stack whose operations start a task; may be repeated
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.StackOperation">
+            <summary>
+            Start a task when an operation on a stack finishes; choose which with --stack, --operation, and --result
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationNewOptions.Webhook">
+            <summary>
+            Start a task when a webhook receives an event from this kind of sender: generic, pagerduty, datadog, honeycomb, sentry
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions">
+            <summary>
+            Options for the <c>pulumi agent automation remove</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.Org">
+            <summary>
+            The organization that owns the automation. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentAutomationRemoveOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentEditOptions">
+            <summary>
+            Options for the <c>pulumi agent edit</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.AllIntegrations">
+            <summary>
+            Let the agent use all of the organization's integrations
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.ApprovalMode">
+            <summary>
+            Which of the agent's actions wait for approval: manual, balanced, or auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Instructions">
+            <summary>
+            Instructions that shape how the agent works
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.InstructionsFile">
+            <summary>
+            Read the agent's instructions from this file (use - for stdin)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Integration">
+            <summary>
+            The ID of an integration that the agent can use; may be repeated. By default the agent can use all of the organization's integrations
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Name">
+            <summary>
+            The name shown for the agent in Pulumi Cloud
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.NoIntegrations">
+            <summary>
+            Don't let the agent use any integration
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Org">
+            <summary>
+            The organization that owns the agents. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Purpose">
+            <summary>
+            A one-line description of what the agent is for
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Role">
+            <summary>
+            The ID of the role that the agent's tasks assume; see the IDs with pulumi org role list. Without a role, Pulumi Cloud gives the agent the organization's default role
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentEditOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentGetOptions">
+            <summary>
+            Options for the <c>pulumi agent get</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.Org">
+            <summary>
+            The organization that owns the agents. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentGetOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentListOptions">
+            <summary>
+            Options for the <c>pulumi agent list</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.Org">
+            <summary>
+            The organization that owns the agents. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentListOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentNewOptions">
+            <summary>
+            Options for the <c>pulumi agent new</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.ApprovalMode">
+            <summary>
+            Which of the agent's actions wait for approval: manual, balanced, or auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Instructions">
+            <summary>
+            Instructions that shape how the agent works
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.InstructionsFile">
+            <summary>
+            Read the agent's instructions from this file (use - for stdin)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Integration">
+            <summary>
+            The ID of an integration that the agent can use; may be repeated. By default the agent can use all of the organization's integrations
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Name">
+            <summary>
+            The name shown for the agent in Pulumi Cloud
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.NoIntegrations">
+            <summary>
+            Don't let the agent use any integration
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Org">
+            <summary>
+            The organization that owns the agents. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Purpose">
+            <summary>
+            A one-line description of what the agent is for
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Role">
+            <summary>
+            The ID of the role that the agent's tasks assume; see the IDs with pulumi org role list. Without a role, Pulumi Cloud gives the agent the organization's default role
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentNewOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentRemoveOptions">
+            <summary>
+            Options for the <c>pulumi agent remove</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.Org">
+            <summary>
+            The organization that owns the agents. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentRemoveOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentTaskOptions">
+            <summary>
+            Options for the <c>pulumi agent task</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions">
+            <summary>
+            Options for the <c>pulumi agent task cancel</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.Org">
+            <summary>
+            The organization that owns the task. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskCancelOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions">
+            <summary>
+            Options for the <c>pulumi agent task get</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.Org">
+            <summary>
+            The organization that owns the task. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskGetOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentTaskListOptions">
+            <summary>
+            Options for the <c>pulumi agent task list</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Agent">
+            <summary>
+            Only list the tasks that ran as the agent with this name
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.All">
+            <summary>
+            Return all tasks; mutually exclusive with --count
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Count">
+            <summary>
+            Maximum number of tasks to return (default 100)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Org">
+            <summary>
+            The organization to list tasks for. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskListOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions">
+            <summary>
+            Options for the <c>pulumi agent task new</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Agent">
+            <summary>
+            The name of the agent to run the task as
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Org">
+            <summary>
+            The organization that owns the task. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Prompt">
+            <summary>
+            What the task should do
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Stack">
+            <summary>
+            The name of a stack to give the task as context
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskNewOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions">
+            <summary>
+            Options for the <c>pulumi agent task reply</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Message">
+            <summary>
+            The reply
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Org">
+            <summary>
+            The organization that owns the task. Defaults to the default organization
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiAgentTaskReplyOptions.Verbose">
             <summary>
             Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
             </summary>
@@ -4165,11 +5820,6 @@
             Allow P resource operations to run in parallel at once (1 for no parallelism).
             </summary>
         </member>
-        <member name="P:Pulumi.Automation.Commands.PulumiDestroyOptions.PreviewOnly">
-            <summary>
-            Only show a preview of the destroy, but don't perform the destroy itself
-            </summary>
-        </member>
         <member name="P:Pulumi.Automation.Commands.PulumiDestroyOptions.Profiling">
             <summary>
             Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -4436,6 +6086,761 @@
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiDoShowResourcesOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions">
+            <summary>
+            Options for the <c>pulumi env approval apply</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.DryRun">
+            <summary>
+            show the proposed change without applying it
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Output">
+            <summary>
+            output format: "text" (default) or "json"
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApplyOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions">
+            <summary>
+            Options for the <c>pulumi env approval approve</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.DryRun">
+            <summary>
+            show the proposed change without approving it
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Message">
+            <summary>
+            a comment to add with the approval
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalApproveOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions">
+            <summary>
+            Options for the <c>pulumi env approval close</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Message">
+            <summary>
+            a comment explaining why the change request was closed
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCloseOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions">
+            <summary>
+            Options for the <c>pulumi env approval comment</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Message">
+            <summary>
+            the comment
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalCommentOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions">
+            <summary>
+            Options for the <c>pulumi env approval diff</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalDiffOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions">
+            <summary>
+            Options for the <c>pulumi env approval get</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Output">
+            <summary>
+            output format: "text" (default) or "json"
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalGetOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions">
+            <summary>
+            Options for the <c>pulumi env approval list</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Output">
+            <summary>
+            output format: "text" (default) or "json"
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Status">
+            <summary>
+            only list change requests with this status: open (draft, pending, or ready), applied, closed, or all
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalListOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions">
+            <summary>
+            Options for the <c>pulumi env approval log</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Output">
+            <summary>
+            output format: "text" (default) or "json"
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalLogOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions">
+            <summary>
+            Options for the <c>pulumi env approval rebase</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Output">
+            <summary>
+            output format: "text" (default) or "json"
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalRebaseOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions">
+            <summary>
+            Options for the <c>pulumi env approval unapprove</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.Env">
+            <summary>
+            The name of the environment to operate on.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.Organization">
+            <summary>
+            the organization that owns the change request (defaults to your default organization)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvApprovalUnapproveOptions.Verbose">
             <summary>
             Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
             </summary>
@@ -5420,6 +7825,11 @@
             Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
             </summary>
         </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvEditOptions.Output">
+            <summary>
+            output format: "text" (default) or "json"
+            </summary>
+        </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvEditOptions.Profiling">
             <summary>
             Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -6300,6 +8710,11 @@
             Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
             </summary>
         </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvProviderGcpLoginOidcOptions.ProjectId">
+            <summary>
+            GCP project ID (e.g. my-project) to set GOOGLE_PROJECT to with --export-env-vars; defaults to the project number, which some Google APIs reject
+            </summary>
+        </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvProviderGcpLoginOidcOptions.ProviderId">
             <summary>
             GCP workload identity pool provider ID (required)
@@ -6418,6 +8833,11 @@
         <member name="P:Pulumi.Automation.Commands.PulumiEnvProviderGcpLoginStaticOptions.Profiling">
             <summary>
             Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvProviderGcpLoginStaticOptions.ProjectId">
+            <summary>
+            GCP project ID (e.g. my-project) to set GOOGLE_PROJECT to with --export-env-vars; defaults to the project number, which some Google APIs reject
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvProviderGcpLoginStaticOptions.Reason">
@@ -7255,6 +9675,11 @@
             Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
             </summary>
         </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvSetOptions.Output">
+            <summary>
+            output format: "text" (default) or "json"
+            </summary>
+        </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvSetOptions.Plaintext">
             <summary>
             true to leave the value in plaintext
@@ -7497,7 +9922,7 @@
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvSetupAwsOptions.Policy">
             <summary>
-            the policy attached to the OIDC role: AdministratorAccess (required for Deployments), ReadOnlyAccess (required for Discovery), or any other policy ARN; prompted for when omitted
+            the policy attached to the OIDC role: AdministratorAccess for Pulumi programs, ReadOnlyAccess for Pulumi Discovery, or any other policy ARN; prompted for when omitted
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvSetupAwsOptions.Profiling">
@@ -7612,7 +10037,7 @@
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvSetupAzureOptions.Policy">
             <summary>
-            the role assigned per subscription: Contributor (required for Deployments), Reader (required for Discovery), or any other role definition ID; prompted for when omitted
+            the role assigned per subscription: Contributor for Pulumi programs that don't manage IAM, Owner for programs that do, Reader for Pulumi Discovery, or any other role definition ID; prompted for when omitted
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvSetupAzureOptions.Profiling">
@@ -7707,7 +10132,7 @@
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvSetupGcpOptions.Policy">
             <summary>
-            the role granted to the service account: roles/editor (required for Deployments), roles/viewer (required for Discovery), or any other role; prompted for when omitted
+            the role granted to the service account: roles/editor for Pulumi programs that don't manage IAM, roles/owner for programs that do, roles/viewer for Pulumi Discovery, or any other role; prompted for when omitted
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvSetupGcpOptions.Profiling">
@@ -8383,6 +10808,11 @@
         <member name="P:Pulumi.Automation.Commands.PulumiEnvVersionRollbackOptions.OtelTraces">
             <summary>
             Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiEnvVersionRollbackOptions.Output">
+            <summary>
+            output format: "text" (default) or "json"
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiEnvVersionRollbackOptions.Profiling">
@@ -9313,11 +11743,6 @@
         <member name="P:Pulumi.Automation.Commands.PulumiImportOptions.Parent">
             <summary>
             The name and URN of the parent resource in the format name=urn, where name is the variable name of the parent resource
-            </summary>
-        </member>
-        <member name="P:Pulumi.Automation.Commands.PulumiImportOptions.PreviewOnly">
-            <summary>
-            Only show a preview of the import, but don't perform the import itself
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiImportOptions.Profiling">
@@ -11315,6 +13740,91 @@
             Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
             </summary>
         </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgInviteOptions">
+            <summary>
+            Options for the <c>pulumi org invite</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Link">
+            <summary>
+            Print an invitation link for each address instead of sending email
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.NoBrowser">
+            <summary>
+            Don't open a browser when the send needs confirmation; print the link only
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Org">
+            <summary>
+            The organization to invite people to (defaults to the current default org)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Role">
+            <summary>
+            The role to give invited people: member, admin or billing-manager, or reader, builder or maintainer in an organization with a default role
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgInviteOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
         <member name="T:Pulumi.Automation.Commands.PulumiOrgMemberOptions">
             <summary>
             Options for the <c>pulumi org member</c> command.
@@ -12288,6 +14798,76 @@
             Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
             </summary>
         </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions">
+            <summary>
+            Options for the <c>pulumi org start-trial</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.Org">
+            <summary>
+            Organization to start the trial for (defaults to the current default org)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.Output">
+            <summary>
+            Output format. Supported values are: default and json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgStartTrialOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
         <member name="T:Pulumi.Automation.Commands.PulumiOrgUsageOptions">
             <summary>
             Options for the <c>pulumi org usage</c> command.
@@ -12429,6 +15009,606 @@
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiOrgUsageGetOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgWebhookOptions">
+            <summary>
+            Options for the <c>pulumi org webhook</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions">
+            <summary>
+            Options for the <c>pulumi org webhook delivery</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions">
+            <summary>
+            Options for the <c>pulumi org webhook delivery list</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.Org">
+            <summary>
+            The organization that owns the webhook. Defaults to the current org.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookDeliveryListOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions">
+            <summary>
+            Options for the <c>pulumi org webhook edit</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Active">
+            <summary>
+            Whether the webhook is active
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.AddEvent">
+            <summary>
+            An event type to add (repeatable)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.AddGroup">
+            <summary>
+            An event group to add (repeatable)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.DisplayName">
+            <summary>
+            The webhook display name
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.HookFormat">
+            <summary>
+            The webhook format: raw, slack, or ms_teams
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Org">
+            <summary>
+            The organization that owns the webhook. Defaults to the current org.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.RemoveEvent">
+            <summary>
+            An event type to remove (repeatable)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.RemoveGroup">
+            <summary>
+            An event group to remove (repeatable)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Secret">
+            <summary>
+            The HMAC key for signature verification (empty string removes the secret)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Url">
+            <summary>
+            The webhook payload URL
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookEditOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions">
+            <summary>
+            Options for the <c>pulumi org webhook list</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.All">
+            <summary>
+            Show all results (mutually exclusive with --count)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.Count">
+            <summary>
+            Number of results to display
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.Org">
+            <summary>
+            The organization to list webhooks for. Defaults to the current org.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookListOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions">
+            <summary>
+            Options for the <c>pulumi org webhook new</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Active">
+            <summary>
+            Whether the webhook is active
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Event">
+            <summary>
+            An event type to subscribe to (repeatable)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Group">
+            <summary>
+            An event group to subscribe to (repeatable)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.HookFormat">
+            <summary>
+            The webhook format: raw, slack, or ms_teams
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Name">
+            <summary>
+            The webhook name (1-32 chars, alphanumeric/hyphens/underscores/dots)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Org">
+            <summary>
+            The organization to create the webhook in. Defaults to the current org.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Secret">
+            <summary>
+            The HMAC key for signature verification
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Url">
+            <summary>
+            The webhook payload URL, including protocol (e.g. https://example.com/hook)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookNewOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions">
+            <summary>
+            Options for the <c>pulumi org webhook ping</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.Org">
+            <summary>
+            The organization that owns the webhook. Defaults to the current org.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookPingOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions">
+            <summary>
+            Options for the <c>pulumi org webhook remove</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.Org">
+            <summary>
+            The organization that owns the webhook. Defaults to the current org.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiOrgWebhookRemoveOptions.Verbose">
             <summary>
             Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
             </summary>
@@ -13038,11 +16218,6 @@
             Allow P resource operations to run in parallel at once (1 for no parallelism).
             </summary>
         </member>
-        <member name="P:Pulumi.Automation.Commands.PulumiRefreshOptions.PreviewOnly">
-            <summary>
-            Only show a preview of the refresh, but don't perform the refresh itself
-            </summary>
-        </member>
         <member name="P:Pulumi.Automation.Commands.PulumiRefreshOptions.Profiling">
             <summary>
             Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13199,6 +16374,196 @@
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiSchemaCheckOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiSkillGetOptions">
+            <summary>
+            Options for the <c>pulumi skill get</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillGetOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiSkillInstallOptions">
+            <summary>
+            Options for the <c>pulumi skill install</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.Scope">
+            <summary>
+            Where to install the skills: global (for your user) or project (in the current Pulumi project)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillInstallOptions.Verbose">
+            <summary>
+            Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+            </summary>
+        </member>
+        <member name="T:Pulumi.Automation.Commands.PulumiSkillListOptions">
+            <summary>
+            Options for the <c>pulumi skill list</c> command.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.Color">
+            <summary>
+            Colorize output. Choices are: always, never, raw, auto
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.DisableIntegrityChecking">
+            <summary>
+            Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.FullyQualifyStackNames">
+            <summary>
+            Show fully-qualified stack names
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.Logflow">
+            <summary>
+            Flow log settings to child processes (like plugins)
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.Logtostderr">
+            <summary>
+            Log to stderr instead of to files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.Memprofilerate">
+            <summary>
+            Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.OtelTraces">
+            <summary>
+            Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.Output">
+            <summary>
+            The output format: default or json
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.Profiling">
+            <summary>
+            Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.Tracing">
+            <summary>
+            Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.TracingHeader">
+            <summary>
+            Include the tracing header with the given contents.
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiSkillListOptions.Verbose">
             <summary>
             Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
             </summary>
@@ -13361,6 +16726,16 @@
         <member name="P:Pulumi.Automation.Commands.PulumiStateMoveOptions.DisableIntegrityChecking">
             <summary>
             Disable integrity checking of checkpoint files
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiStateMoveOptions.Exclude">
+            <summary>
+            Specify a resource URN to leave in the source stack. Multiple resources can be specified using --exclude urn1 --exclude urn2. Wildcards (*, **) are also supported
+            </summary>
+        </member>
+        <member name="P:Pulumi.Automation.Commands.PulumiStateMoveOptions.Force">
+            <summary>
+            Use the existing provider in the destination stack for moved resources, even if its inputs differ from the provider in the source stack
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiStateMoveOptions.FullyQualifyStackNames">
@@ -13565,7 +16940,7 @@
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiStateRemoveOptions.All">
             <summary>
-            Delete all resources in the stack
+            Remove all resources from the stack's state
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiStateRemoveOptions.Color">
@@ -13580,7 +16955,7 @@
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiStateRemoveOptions.Force">
             <summary>
-            Force deletion of protected resources
+            Force removal of protected resources
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiStateRemoveOptions.FullyQualifyStackNames">
@@ -13620,7 +16995,7 @@
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiStateRemoveOptions.TargetDependents">
             <summary>
-            Delete the URN and all its dependents
+            Remove the URN and all its dependents
             </summary>
         </member>
         <member name="P:Pulumi.Automation.Commands.PulumiStateRemoveOptions.Tracing">

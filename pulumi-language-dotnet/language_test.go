@@ -174,6 +174,9 @@ var expectedFailures = map[string]string{
 	"l2-quoted-names":                     "SDK build failed: codegen emits schema names with '-', '.' and '/' verbatim as C# identifiers: CS1001 Identifier expected (added in v3.280.0)",                                                                     //nolint:lll
 	"l2-resource-failure-source-context":  "the .NET SDK does not send a source position or stack trace with RegisterResource, so the failed-create diagnostic has no source context (added in v3.280.0)",                                                      //nolint:lll
 
+	"l1-config-missing": "#1330 the .NET SDK missing-config message says 'Missing Required' and omits --secret and --stack from the hint (added in v3.281.0)",                                 //nolint:lll
+	"l3-splat":          "#1331 dotnet build failed: programgen emits .Select on a splat over a single value (CS1061) and `new() { }` for Input<DataArgs> (CS1729) (cases added in v3.281.0)", //nolint:lll
+
 }
 
 // Add program overrides here for programs that can't yet be generated correctly due to programgen bugs.

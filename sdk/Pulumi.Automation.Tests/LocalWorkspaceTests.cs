@@ -671,6 +671,7 @@ namespace Pulumi.Automation.Tests
                     ["exp_static"] = "foo",
                     ["exp_cfg"] = config.Get("bar"),
                     ["exp_secret"] = config.GetSecret("buzz"),
+                    ["exp_nested"] = new Dictionary<string, object?> { ["inner"] = config.GetSecret("buzz") },
                 };
             });
             Assert.IsType<PulumiFnInline>(program);
@@ -698,7 +699,12 @@ namespace Pulumi.Automation.Tests
                 var upResult = await stack.UpAsync();
                 Assert.Equal(UpdateKind.Update, upResult.Summary.Kind);
                 Assert.Equal(UpdateState.Succeeded, upResult.Summary.Result);
-                Assert.Equal(3, upResult.Outputs.Count);
+                Assert.Equal(4, upResult.Outputs.Count);
+
+                // exp_nested
+                Assert.True(upResult.Outputs.TryGetValue("exp_nested", out var expNestedValue));
+                Assert.Equal("secret", Assert.IsAssignableFrom<IDictionary<string, object>>(expNestedValue!.Value)["inner"]);
+                Assert.True(expNestedValue.IsSecret);
 
                 // exp_static
                 Assert.True(upResult.Outputs.TryGetValue("exp_static", out var expStaticValue));

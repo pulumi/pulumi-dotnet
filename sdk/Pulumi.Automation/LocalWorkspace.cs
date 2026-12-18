@@ -828,8 +828,8 @@ namespace Pulumi.Automation
             var plaintextResult = await this.RunCommandAsync(new[] { "stack", "output", "--json", "--show-secrets", "--stack", stackName }, cancellationToken).ConfigureAwait(false);
 
             var maskedOutput = string.IsNullOrWhiteSpace(maskedResult.StandardOutput)
-                ? new Dictionary<string, object>()
-                : _serializer.DeserializeJson<Dictionary<string, object>>(maskedResult.StandardOutput);
+                ? new Dictionary<string, System.Text.Json.JsonElement>()
+                : _serializer.DeserializeJson<Dictionary<string, System.Text.Json.JsonElement>>(maskedResult.StandardOutput);
 
             var plaintextOutput = string.IsNullOrWhiteSpace(plaintextResult.StandardOutput)
                 ? new Dictionary<string, object>()
@@ -838,7 +838,9 @@ namespace Pulumi.Automation
             var output = new Dictionary<string, OutputValue>();
             foreach (var (key, value) in plaintextOutput)
             {
-                var secret = maskedOutput[key] is string maskedValue && maskedValue == "[secret]";
+                // An output is secret if the sentinel appears anywhere in its masked value, including nested ones.
+                var secret = maskedOutput.TryGetValue(key, out var maskedValue)
+                    && maskedValue.GetRawText().Contains("[secret]", StringComparison.Ordinal);
                 output[key] = new OutputValue(value, secret);
             }
 

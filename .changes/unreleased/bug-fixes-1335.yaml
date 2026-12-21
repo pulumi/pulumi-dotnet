@@ -1,6 +1,0 @@
-component: sdk/auto
-kind: bug-fixes
-body: Mark stack outputs that contain nested secrets as secret
-time: 2026-12-18T17:05:20.363435+01:00
-custom:
-    PR: "1335"

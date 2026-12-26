@@ -62,7 +62,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - id: set-matrix
@@ -86,7 +86,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - name: Checkout code
@@ -118,7 +118,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - uses: actions/checkout@v6
@@ -147,7 +147,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - uses: actions/checkout@v6
@@ -197,7 +197,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - name: Checkout code
@@ -261,7 +261,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - name: Set TARGET_FRAMEWORK
@@ -309,7 +309,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - name: Set TARGET_FRAMEWORK
@@ -355,7 +355,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - name: Set TARGET_FRAMEWORK
@@ -399,7 +399,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - name: Checkout code
@@ -449,7 +449,7 @@ jobs:
       - name: Fetch secrets from ESC
         id: esc-secrets
         continue-on-error: true
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
         with:
           pulumi-access-token: ${{ steps.pulumi-auth.outputs.pulumi-access-token }}
       - name: Change detection failed

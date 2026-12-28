@@ -1,0 +1,4 @@
+component: sdk/auto
+kind: dependencies
+body: Update YamlDotNet to v18.1.2 (GHSA-r5w3-c3gf-w53h)
+time: 2026-12-28T16:00:00.000000000Z

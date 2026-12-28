@@ -214,8 +214,8 @@ namespace Pulumi
             return Output.CreateSecret(GetObjectImpl<T>(key)!);
         }
 
-        private string RequireImpl(string key, string? use = null, [CallerMemberName] string? insteadOf = null)
-            => GetImpl(key, use, insteadOf) ?? throw new ConfigMissingException(FullKey(key));
+        private string RequireImpl(string key, string? use = null, [CallerMemberName] string? insteadOf = null, bool secret = false)
+            => GetImpl(key, use, insteadOf) ?? throw new ConfigMissingException(FullKey(key), secret);
 
         /// <summary>
         /// Loads a configuration value by its given key.  If it doesn't exist, an error is thrown.
@@ -228,10 +228,10 @@ namespace Pulumi
         /// is thrown.
         /// </summary>
         public Output<string> RequireSecret(string key)
-            => MakeClassSecret(RequireImpl(key));
+            => MakeClassSecret(RequireImpl(key, secret: true));
 
-        private bool RequireBooleanImpl(string key, string? use = null, [CallerMemberName] string? insteadOf = null)
-            => GetBooleanImpl(key, use, insteadOf) ?? throw new ConfigMissingException(FullKey(key));
+        private bool RequireBooleanImpl(string key, string? use = null, [CallerMemberName] string? insteadOf = null, bool secret = false)
+            => GetBooleanImpl(key, use, insteadOf) ?? throw new ConfigMissingException(FullKey(key), secret);
 
         /// <summary>
         /// Loads a configuration value, as a boolean, by its given key.  If it doesn't exist, or the
@@ -245,10 +245,10 @@ namespace Pulumi
         /// If it doesn't exist, or the configuration value is not a legal boolean, an error is thrown.
         /// </summary>
         public Output<bool> RequireSecretBoolean(string key)
-            => MakeStructSecret(RequireBooleanImpl(key));
+            => MakeStructSecret(RequireBooleanImpl(key, secret: true));
 
-        private int RequireInt32Impl(string key, string? use = null, [CallerMemberName] string? insteadOf = null)
-            => GetInt32Impl(key, use, insteadOf) ?? throw new ConfigMissingException(FullKey(key));
+        private int RequireInt32Impl(string key, string? use = null, [CallerMemberName] string? insteadOf = null, bool secret = false)
+            => GetInt32Impl(key, use, insteadOf) ?? throw new ConfigMissingException(FullKey(key), secret);
 
         /// <summary>
         /// Loads a configuration value, as a number, by its given key.  If it doesn't exist, or the
@@ -262,10 +262,10 @@ namespace Pulumi
         /// If it doesn't exist, or the configuration value is not a legal number, an error is thrown.
         /// </summary>
         public Output<int> RequireSecretInt32(string key)
-            => MakeStructSecret(RequireInt32Impl(key));
+            => MakeStructSecret(RequireInt32Impl(key, secret: true));
 
-        private double RequireDoubleImpl(string key, string? use = null, [CallerMemberName] string? insteadOf = null)
-            => GetDoubleImpl(key, use, insteadOf) ?? throw new ConfigMissingException(FullKey(key));
+        private double RequireDoubleImpl(string key, string? use = null, [CallerMemberName] string? insteadOf = null, bool secret = false)
+            => GetDoubleImpl(key, use, insteadOf) ?? throw new ConfigMissingException(FullKey(key), secret);
 
         /// <summary>
         /// Loads a configuration value, as a number, by its given key.  If it doesn't exist, or the
@@ -279,13 +279,13 @@ namespace Pulumi
         /// If it doesn't exist, or the configuration value is not a legal number, an error is thrown.
         /// </summary>
         public Output<double> RequireSecretDouble(string key)
-            => MakeStructSecret(RequireDoubleImpl(key));
+            => MakeStructSecret(RequireDoubleImpl(key, secret: true));
 
-        private T RequireObjectImpl<T>(string key, string? use = null, [CallerMemberName] string? insteadOf = null, JsonSerializerOptions? options = null)
+        private T RequireObjectImpl<T>(string key, string? use = null, [CallerMemberName] string? insteadOf = null, JsonSerializerOptions? options = null, bool secret = false)
         {
             var v = GetImpl(key);
             if (v == null)
-                throw new ConfigMissingException(FullKey(key));
+                throw new ConfigMissingException(FullKey(key), secret);
 
             return GetObjectImpl<T>(key, use, insteadOf, options)!;
         }
@@ -315,7 +315,7 @@ namespace Pulumi
         /// an error is thrown.
         /// </summary>
         public Output<T> RequireSecretObject<T>(string key, JsonSerializerOptions options)
-            => Output.CreateSecret(RequireObjectImpl<T>(key, options: options));
+            => Output.CreateSecret(RequireObjectImpl<T>(key, options: options, secret: true));
 
         /// <summary>
         /// Loads a configuration value as a JSON string and deserializes the JSON into a JavaScript
@@ -324,7 +324,7 @@ namespace Pulumi
         /// an error is thrown.
         /// </summary>
         public Output<T> RequireSecretObject<T>(string key)
-            => Output.CreateSecret(RequireObjectImpl<T>(key));
+            => Output.CreateSecret(RequireObjectImpl<T>(key, secret: true));
 
         /// <summary>
         /// Turns a simple configuration key into a fully resolved one, by prepending the bag's name.

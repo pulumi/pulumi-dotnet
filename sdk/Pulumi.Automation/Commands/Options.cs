@@ -46,6 +46,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -120,6 +125,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -198,6 +208,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -257,6 +272,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -338,6 +358,11 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the automation. Defaults to the default organization
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -441,6 +466,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -515,6 +545,11 @@ namespace Pulumi.Automation.Commands
         /// The organization to list automations for. Defaults to the default organization
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -601,6 +636,11 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the automation. Defaults to the default organization
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -709,6 +749,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -815,6 +860,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -896,6 +946,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -965,6 +1020,11 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the agents. Defaults to the default organization
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -1068,6 +1128,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -1149,6 +1214,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -1215,6 +1285,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -1279,6 +1354,11 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the task. Defaults to the default organization
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -1350,6 +1430,11 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the task. Defaults to the default organization
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -1438,6 +1523,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -1512,6 +1602,11 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the task. Defaults to the default organization
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -1598,6 +1693,11 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the task. Defaults to the default organization
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -1709,6 +1809,11 @@ namespace Pulumi.Automation.Commands
         /// HTTP method (default GET, POST when body fields are present)
         /// </summary>
         public string? Method { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -1837,14 +1942,14 @@ namespace Pulumi.Automation.Commands
         public string? Method { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format: default is a human-readable schema render; `markdown` emits a markdown document (piping friendly, renders in IDEs/glow); `json` emits the stable agent envelope
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -1978,14 +2083,14 @@ namespace Pulumi.Automation.Commands
         public string? Method { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format: `table` (human-readable, default when interactive), `json` (stable agent envelope, default when non-interactive). Use --output=table to keep the table when redirecting.
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -2057,6 +2162,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -2135,6 +2245,11 @@ namespace Pulumi.Automation.Commands
         public bool? Open { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -2201,11 +2316,6 @@ namespace Pulumi.Automation.Commands
         public bool? FullyQualifyStackNames { get; set; }
 
         /// <summary>
-        /// Emit output as JSON
-        /// </summary>
-        public bool? Json { get; set; }
-
-        /// <summary>
         /// Flow log settings to child processes (like plugins)
         /// </summary>
         public bool? Logflow { get; set; }
@@ -2224,6 +2334,11 @@ namespace Pulumi.Automation.Commands
         /// Open and resolve any environments listed in the stack configuration. Defaults to true if --show-secrets is set, false otherwise
         /// </summary>
         public bool? Open { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -2292,11 +2407,6 @@ namespace Pulumi.Automation.Commands
         public bool? FullyQualifyStackNames { get; set; }
 
         /// <summary>
-        /// Emit output as JSON
-        /// </summary>
-        public bool? Json { get; set; }
-
-        /// <summary>
         /// Flow log settings to child processes (like plugins)
         /// </summary>
         public bool? Logflow { get; set; }
@@ -2315,6 +2425,11 @@ namespace Pulumi.Automation.Commands
         /// Open and resolve any environments listed in the stack configuration. Defaults to true if --show-secrets is set, false otherwise
         /// </summary>
         public bool? Open { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -2383,11 +2498,6 @@ namespace Pulumi.Automation.Commands
         public bool? FullyQualifyStackNames { get; set; }
 
         /// <summary>
-        /// Emit output as JSON
-        /// </summary>
-        public bool? Json { get; set; }
-
-        /// <summary>
         /// Do not remove configuration values from the stack after creating the environment
         /// </summary>
         public bool? KeepConfig { get; set; }
@@ -2411,6 +2521,11 @@ namespace Pulumi.Automation.Commands
         /// Open and resolve any environments listed in the stack configuration. Defaults to true if --show-secrets is set, false otherwise
         /// </summary>
         public bool? Open { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -2494,6 +2609,11 @@ namespace Pulumi.Automation.Commands
         public bool? Open { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -2555,11 +2675,6 @@ namespace Pulumi.Automation.Commands
         public bool? FullyQualifyStackNames { get; set; }
 
         /// <summary>
-        /// Emit output as JSON
-        /// </summary>
-        public bool? Json { get; set; }
-
-        /// <summary>
         /// Flow log settings to child processes (like plugins)
         /// </summary>
         public bool? Logflow { get; set; }
@@ -2578,6 +2693,11 @@ namespace Pulumi.Automation.Commands
         /// Open and resolve any environments listed in the stack configuration. Defaults to true if --show-secrets is set, false otherwise
         /// </summary>
         public bool? Open { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -2661,6 +2781,11 @@ namespace Pulumi.Automation.Commands
         public bool? Open { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -2727,11 +2852,6 @@ namespace Pulumi.Automation.Commands
         public bool? FullyQualifyStackNames { get; set; }
 
         /// <summary>
-        /// Emit output as JSON
-        /// </summary>
-        public bool? Json { get; set; }
-
-        /// <summary>
         /// Flow log settings to child processes (like plugins)
         /// </summary>
         public bool? Logflow { get; set; }
@@ -2750,6 +2870,11 @@ namespace Pulumi.Automation.Commands
         /// Open and resolve any environments listed in the stack configuration. Defaults to true if --show-secrets is set, false otherwise
         /// </summary>
         public bool? Open { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -2813,11 +2938,6 @@ namespace Pulumi.Automation.Commands
         public bool? FullyQualifyStackNames { get; set; }
 
         /// <summary>
-        /// Emit output as JSON
-        /// </summary>
-        public bool? Json { get; set; }
-
-        /// <summary>
         /// Flow log settings to child processes (like plugins)
         /// </summary>
         public bool? Logflow { get; set; }
@@ -2836,6 +2956,11 @@ namespace Pulumi.Automation.Commands
         /// Open and resolve any environments listed in the stack configuration. Defaults to true if --show-secrets is set, false otherwise
         /// </summary>
         public bool? Open { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -2904,11 +3029,6 @@ namespace Pulumi.Automation.Commands
         public bool? FullyQualifyStackNames { get; set; }
 
         /// <summary>
-        /// Emit output as JSON
-        /// </summary>
-        public bool? Json { get; set; }
-
-        /// <summary>
         /// Flow log settings to child processes (like plugins)
         /// </summary>
         public bool? Logflow { get; set; }
@@ -2927,6 +3047,11 @@ namespace Pulumi.Automation.Commands
         /// Open and resolve any environments listed in the stack configuration. Defaults to true if --show-secrets is set, false otherwise
         /// </summary>
         public bool? Open { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -2995,11 +3120,6 @@ namespace Pulumi.Automation.Commands
         public bool? FullyQualifyStackNames { get; set; }
 
         /// <summary>
-        /// Emit output as JSON
-        /// </summary>
-        public bool? Json { get; set; }
-
-        /// <summary>
         /// Flow log settings to child processes (like plugins)
         /// </summary>
         public bool? Logflow { get; set; }
@@ -3018,6 +3138,11 @@ namespace Pulumi.Automation.Commands
         /// Open and resolve any environments listed in the stack configuration. Defaults to true if --show-secrets is set, false otherwise
         /// </summary>
         public bool? Open { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -3131,6 +3256,11 @@ namespace Pulumi.Automation.Commands
         public bool? Open { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -3242,6 +3372,11 @@ namespace Pulumi.Automation.Commands
         public string? Name { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -3311,6 +3446,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -3428,11 +3568,6 @@ namespace Pulumi.Automation.Commands
         public bool? IgnoreProtect { get; set; }
 
         /// <summary>
-        /// Serialize the update diffs, operations, and overall output as JSON
-        /// </summary>
-        public bool? Json { get; set; }
-
-        /// <summary>
         /// Flow log settings to child processes (like plugins)
         /// </summary>
         public bool? Logflow { get; set; }
@@ -3463,14 +3598,14 @@ namespace Pulumi.Automation.Commands
         public bool? NeoTaskOnFailure { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// [EXPERIMENTAL] Override an imported environment for this run only, as &lt;env&gt;=&lt;replacement&gt;; repeatable
@@ -3483,7 +3618,7 @@ namespace Pulumi.Automation.Commands
         public int? Parallel { get; set; }
 
         /// <summary>
-        /// [EXPERIMENTAL] Path to a plan file to use for the update. The update will not perform operations that exceed its plan (e.g. replacements instead of updates, or updates insteadof sames).
+        /// [PREVIEW] Path to a plan file to use for the update. The update will not perform operations that exceed its plan (e.g. replacements instead of updates, or updates insteadof sames).
         /// </summary>
         public string? Plan { get; set; }
 
@@ -3674,6 +3809,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -3733,6 +3873,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -3799,6 +3944,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -3880,6 +4030,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -3971,6 +4126,11 @@ namespace Pulumi.Automation.Commands
         /// The offset within the step's logs (0 to leave unset)
         /// </summary>
         public int? Offset { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -4119,6 +4279,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -4205,6 +4370,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -4264,6 +4434,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -4493,6 +4668,11 @@ namespace Pulumi.Automation.Commands
         public string? OidcGcpWorkloadPoolId { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -4669,6 +4849,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -4807,6 +4992,11 @@ namespace Pulumi.Automation.Commands
         /// Enable Pulumi Neo's assistance for improved CLI experience and insights (can also be set with PULUMI_NEO environment variable)
         /// </summary>
         public bool? Neo { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -4970,14 +5160,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format for resource operation results (supported: default, json)
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// The package to load, in the form 'name@version' or a path to a plugin binary or folder. If the package supports parameterization, additional space-separated parameters can be included after the package name, e.g. --package "name@version param1 \"multi word param\""
@@ -5056,14 +5246,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format (supported: text, json)
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// The package to load, in the form 'name@version' or a path to a plugin binary or folder. If the package supports parameterization, additional space-separated parameters can be included after the package name, e.g. --package "name@version param1 \"multi word param\""
@@ -5152,14 +5342,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -5238,6 +5428,11 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -5312,6 +5507,11 @@ namespace Pulumi.Automation.Commands
         /// the organization that owns the change request (defaults to your default organization)
         /// </summary>
         public string? Organization { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -5390,6 +5590,11 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -5459,6 +5664,11 @@ namespace Pulumi.Automation.Commands
         /// the organization that owns the change request (defaults to your default organization)
         /// </summary>
         public string? Organization { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -5532,14 +5742,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -5608,14 +5818,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -5689,14 +5899,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -5765,14 +5975,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -5839,6 +6049,11 @@ namespace Pulumi.Automation.Commands
         /// the organization that owns the change request (defaults to your default organization)
         /// </summary>
         public string? Organization { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -5917,14 +6132,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -6003,6 +6218,11 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -6077,6 +6297,11 @@ namespace Pulumi.Automation.Commands
         /// the organization that owns the change request (defaults to your default organization)
         /// </summary>
         public string? Organization { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -6155,6 +6380,11 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -6224,6 +6454,11 @@ namespace Pulumi.Automation.Commands
         /// the organization that owns the change request (defaults to your default organization)
         /// </summary>
         public string? Organization { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -6297,14 +6532,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -6373,14 +6608,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -6454,14 +6689,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -6530,14 +6765,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -6606,6 +6841,11 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -6670,6 +6910,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -6763,6 +7008,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -6854,14 +7104,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -6938,6 +7188,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -7021,6 +7276,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -7092,14 +7352,14 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -7183,6 +7443,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -7259,14 +7524,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -7353,6 +7618,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -7456,6 +7726,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -7550,6 +7825,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -7648,6 +7928,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -7737,6 +8022,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -7865,6 +8155,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -7976,14 +8271,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -8045,6 +8340,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -8111,6 +8411,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -8194,6 +8499,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -8270,6 +8580,11 @@ namespace Pulumi.Automation.Commands
         public string? Once { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -8336,14 +8651,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -8417,14 +8732,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -8498,14 +8813,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -8584,6 +8899,11 @@ namespace Pulumi.Automation.Commands
         public string? Once { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -8648,6 +8968,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -8726,14 +9051,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// true to leave the value in plaintext
@@ -8817,14 +9142,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -8886,6 +9211,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -8972,6 +9302,11 @@ namespace Pulumi.Automation.Commands
         /// the Pulumi organization to configure OIDC for
         /// </summary>
         public string? Organization { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -9090,6 +9425,11 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -9186,6 +9526,11 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -9267,6 +9612,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -9338,14 +9688,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -9414,14 +9764,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// the command to use to page through the environment's version tags
@@ -9495,6 +9845,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -9564,6 +9919,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -9637,6 +9997,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -9708,14 +10073,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// the command to use to page through the environment's revisions
@@ -9787,6 +10152,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -9875,14 +10245,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -9956,6 +10326,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -10027,14 +10402,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// the command to use to page through the environment's version tags
@@ -10106,6 +10481,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -10184,14 +10564,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -10295,6 +10675,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -10386,14 +10771,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -10462,14 +10847,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// output format: "text" (default) or "json"
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -10553,6 +10938,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -10629,6 +11019,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -10693,6 +11088,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -10803,6 +11203,11 @@ namespace Pulumi.Automation.Commands
         /// Optional message to associate with the update operation
         /// </summary>
         public string? Message { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -10931,6 +11336,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -10990,6 +11400,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -11066,6 +11481,11 @@ namespace Pulumi.Automation.Commands
         /// Organization to list accounts for (defaults to the current default org)
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -11152,6 +11572,11 @@ namespace Pulumi.Automation.Commands
         /// Organization that will own the Insights account (defaults to the current default org)
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -11250,6 +11675,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -11339,6 +11769,11 @@ namespace Pulumi.Automation.Commands
         /// Organization that owns the Insights account (defaults to the current default org)
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -11440,6 +11875,11 @@ namespace Pulumi.Automation.Commands
         /// Organization that owns the Insights account (defaults to the current default org)
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -11548,6 +11988,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -11624,6 +12069,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -11693,6 +12143,11 @@ namespace Pulumi.Automation.Commands
         /// Organization that owns the Insights account (defaults to the current default org)
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -11774,6 +12229,11 @@ namespace Pulumi.Automation.Commands
         /// Organization to search within (defaults to the current default org)
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -11870,6 +12330,11 @@ namespace Pulumi.Automation.Commands
         /// Skip installing plugins
         /// </summary>
         public bool? NoPlugins { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -12003,6 +12468,97 @@ namespace Pulumi.Automation.Commands
         public string? OidcUser { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi logout</c> command.
+    /// </summary>
+    public sealed class PulumiLogoutOptions : BaseOptions
+    {
+        /// <summary>
+        /// Log out of all backends
+        /// </summary>
+        public bool? All { get; set; }
+
+        /// <summary>
+        /// A cloud URL to log out of (defaults to the current backend)
+        /// </summary>
+        public string? CloudUrl { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Also delete the key that encrypts stored credentials from the OS credential store. Encrypted credentials in every other PULUMI_HOME, PULUMI_CREDENTIALS_PATH and the agent credentials file become unreadable. Requires --all
+        /// </summary>
+        public bool? DeleteCredentialsKey { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Log out of local-only mode (an alias for `file://~`)
+        /// </summary>
+        public bool? Local { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -12067,6 +12623,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -12135,14 +12696,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -12214,6 +12775,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -12290,6 +12856,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -12413,6 +12984,11 @@ namespace Pulumi.Automation.Commands
         public bool? Offline { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -12458,6 +13034,11 @@ namespace Pulumi.Automation.Commands
         public string? TracingHeader { get; set; }
 
         /// <summary>
+        /// Allow the template to run local plugin executables it declares in Pulumi.yaml. Required when running a template with local plugins non-interactively
+        /// </summary>
+        public bool? TrustTemplatePlugins { get; set; }
+
+        /// <summary>
         /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
         /// </summary>
         public int? Verbose { get; set; }
@@ -12497,6 +13078,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -12558,6 +13144,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -12646,14 +13237,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -12747,14 +13338,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -12821,6 +13412,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -12899,14 +13495,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -12968,6 +13564,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -13046,14 +13647,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13132,14 +13733,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13203,14 +13804,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13267,6 +13868,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -13335,14 +13941,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13421,14 +14027,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13492,14 +14098,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13573,14 +14179,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13654,14 +14260,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13730,14 +14336,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default, json, yaml and csv
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13819,14 +14425,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default, json, yaml and csv
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -13895,6 +14501,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -13961,14 +14572,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -14025,6 +14636,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -14108,14 +14724,14 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -14172,6 +14788,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -14233,6 +14854,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -14299,6 +14925,11 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the webhook. Defaults to the current org.
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -14390,6 +15021,11 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the webhook. Defaults to the current org.
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -14488,6 +15124,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -14579,6 +15220,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -14655,6 +15301,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -14719,6 +15370,4002 @@ namespace Pulumi.Automation.Commands
         /// The organization that owns the webhook. Defaults to the current org.
         /// </summary>
         public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package add</c> command.
+    /// </summary>
+    public sealed class PulumiPackageAddOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Add an extension layered onto a base provider rather than a replacement. The value is the extension's provider-defined parameters as one shell-quoted string, e.g. --extension "key=value ..."
+        /// </summary>
+        public string? Extension { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Run outside a Pulumi project or plugin: [nodejs|python|go|dotnet|java]
+        /// </summary>
+        public string? Language { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// A URL to download the plugin from. When set, the provider argument is used as the plugin name directly and no package resolution is performed.
+        /// </summary>
+        public string? Server { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package gen-sdk</c> command.
+    /// </summary>
+    public sealed class PulumiPackageGenSdkOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Add an extension layered onto a base provider rather than a replacement. The value is the extension's provider-defined parameters as one shell-quoted string, e.g. --extension "key=value ..."
+        /// </summary>
+        public string? Extension { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// The SDK language to generate: [nodejs|python|go|dotnet|java|all]
+        /// </summary>
+        public string? Language { get; set; }
+
+        /// <summary>
+        /// Generate an SDK appropriate for local usage
+        /// </summary>
+        public bool? Local { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// The directory to write the SDK to
+        /// </summary>
+        public string? Out { get; set; }
+
+        /// <summary>
+        /// A folder of extra overlay files to copy to the generated SDK
+        /// </summary>
+        public string? Overlays { get; set; }
+
+        /// <summary>
+        /// [EXPERIMENTAL] A JSON file mapping platform and architecture (e.g. linux-amd64) to sha256:&lt;hex&gt; checksums
+        /// </summary>
+        public string? PluginChecksums { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// A URL to download the plugin from. When set, the provider argument is used as the plugin name directly and no package resolution is performed.
+        /// </summary>
+        public string? Server { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+
+        /// <summary>
+        /// The provider plugin version to generate the SDK for
+        /// </summary>
+        public string? Version { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package get-mapping</c> command.
+    /// </summary>
+    public sealed class PulumiPackageGetMappingOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// The file to write the mapping data to
+        /// </summary>
+        public string? Out { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// A URL to download the plugin from. When set, the provider argument is used as the plugin name directly and no package resolution is performed.
+        /// </summary>
+        public string? Server { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package get-schema</c> command.
+    /// </summary>
+    public sealed class PulumiPackageGetSchemaOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Add an extension layered onto a base provider rather than a replacement. The value is the extension's provider-defined parameters as one shell-quoted string, e.g. --extension "key=value ..."
+        /// </summary>
+        public string? Extension { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// A URL to download the plugin from. When set, the provider argument is used as the plugin name directly and no package resolution is performed.
+        /// </summary>
+        public string? Server { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package info</c> command.
+    /// </summary>
+    public sealed class PulumiPackageInfoOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Add an extension layered onto a base provider rather than a replacement. The value is the extension's provider-defined parameters as one shell-quoted string, e.g. --extension "key=value ..."
+        /// </summary>
+        public string? Extension { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Function name
+        /// </summary>
+        public string? Function { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Module name
+        /// </summary>
+        public string? Module { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Resource name
+        /// </summary>
+        public string? Resource { get; set; }
+
+        /// <summary>
+        /// A URL to download the plugin from. When set, the provider argument is used as the plugin name directly and no package resolution is performed.
+        /// </summary>
+        public string? Server { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package new</c> command.
+    /// </summary>
+    public sealed class PulumiPackageNewOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// The package description; if not specified, a prompt will request it
+        /// </summary>
+        public string? Description { get; set; }
+
+        /// <summary>
+        /// The location to place the generated package; if not specified, the current directory is used
+        /// </summary>
+        public string? Dir { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Forces content to be generated in a non-empty directory
+        /// </summary>
+        public bool? Force { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Generate the package only; do not install dependencies
+        /// </summary>
+        public bool? GenerateOnly { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The package name; if not specified, a prompt will request it
+        /// </summary>
+        public string? Name { get; set; }
+
+        /// <summary>
+        /// Use locally cached templates without making any network requests
+        /// </summary>
+        public bool? Offline { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package pack-sdk</c> command.
+    /// </summary>
+    public sealed class PulumiPackagePackSdkOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package publish</c> command.
+    /// </summary>
+    public sealed class PulumiPackagePublishOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Path to the installation configuration markdown file
+        /// </summary>
+        public string? InstallationConfiguration { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// The publisher of the package (e.g., 'pulumi'). Defaults to the publisher set in the package schema or the default organization in your pulumi config.
+        /// </summary>
+        public string? Publisher { get; set; }
+
+        /// <summary>
+        /// Path to the package readme/index markdown file
+        /// </summary>
+        public string? Readme { get; set; }
+
+        /// <summary>
+        /// A URL to download the plugin from. When set, the provider argument is used as the plugin name directly and no package resolution is performed.
+        /// </summary>
+        public string? Server { get; set; }
+
+        /// <summary>
+        /// The origin of the package (e.g., 'pulumi', 'private', 'opentofu'). Defaults to 'private'.
+        /// </summary>
+        public string? Source { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package publish-sdk</c> command.
+    /// </summary>
+    public sealed class PulumiPackagePublishSdkOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// The path to the root of your package.
+        /// 	Example: ./sdk/nodejs
+        ///
+        /// </summary>
+        public string? Path { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi package remove</c> command.
+    /// </summary>
+    public sealed class PulumiPackageRemoveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi plugin install</c> command.
+    /// </summary>
+    public sealed class PulumiPluginInstallOptions : BaseOptions
+    {
+        /// <summary>
+        /// The expected SHA256 checksum for the plugin archive
+        /// </summary>
+        public string? Checksum { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Force installation of an exact version match (usually &gt;= is accepted)
+        /// </summary>
+        public bool? Exact { get; set; }
+
+        /// <summary>
+        /// Install a plugin from a binary, folder or tarball, instead of downloading it
+        /// </summary>
+        public string? File { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// The max number of concurrent installs to perform. Parallelism of less than 1 implies unbounded parallelism
+        /// </summary>
+        public int? Parallel { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Reinstall a plugin even if it already exists
+        /// </summary>
+        public bool? Reinstall { get; set; }
+
+        /// <summary>
+        /// A URL to download plugins from
+        /// </summary>
+        public string? Server { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi plugin list</c> command.
+    /// </summary>
+    public sealed class PulumiPluginListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// List only the plugins used by the current project
+        /// </summary>
+        public bool? Project { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi plugin remove</c> command.
+    /// </summary>
+    public sealed class PulumiPluginRemoveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Remove all plugins
+        /// </summary>
+        public bool? All { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi plugin run</c> command.
+    /// </summary>
+    public sealed class PulumiPluginRunOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// The plugin kind
+        /// </summary>
+        public string? Kind { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy analyze</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyAnalyzeOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Display policy diagnostics as a rich diff instead of grouped progress output
+        /// </summary>
+        public bool? Diff { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Analyze a state file (as produced by `pulumi stack export`) instead of a live stack
+        /// </summary>
+        public string? File { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Serialize policy analysis events as JSON
+        /// </summary>
+        public bool? Json { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Path to a policy pack to run during analysis
+        /// </summary>
+        public List<string>? PolicyPack { get; set; }
+
+        /// <summary>
+        /// Path to a JSON config file for the corresponding --policy-pack
+        /// </summary>
+        public List<string>? PolicyPackConfig { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// The name of the stack to analyze. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy compliance</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyComplianceOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy compliance list</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyComplianceListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Maximum number of rows to display (default: all)
+        /// </summary>
+        public int? Count { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// How to group results: stack, account, or severity
+        /// </summary>
+        public string? GroupBy { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization to fetch compliance results for
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy disable</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyDisableOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// The Policy Group for which the Policy Pack will be disabled; if not specified, the default Policy Group is used
+        /// </summary>
+        public string? PolicyGroup { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+
+        /// <summary>
+        /// The version of the Policy Pack that will be disabled; if not specified, any enabled version of the Policy Pack will be disabled
+        /// </summary>
+        public string? Version { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy enable</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyEnableOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// The file path for the Policy Pack configuration file; ESC environments listed in its "environments" key are attached to the Policy Pack
+        /// </summary>
+        public string? Config { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// The Policy Group for which the Policy Pack will be enabled; if not specified, the default Policy Group is used
+        /// </summary>
+        public string? PolicyGroup { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception approval</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionApprovalOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception approval approve</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionApprovalApproveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show the request without approving it
+        /// </summary>
+        public bool? DryRun { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// A comment to add with the approval
+        /// </summary>
+        public string? Message { get; set; }
+
+        /// <summary>
+        /// The organization that owns the request
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception approval close</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionApprovalCloseOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Why the request is closed
+        /// </summary>
+        public string? Message { get; set; }
+
+        /// <summary>
+        /// The organization that owns the request
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception approval comment</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionApprovalCommentOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The comment
+        /// </summary>
+        public string? Message { get; set; }
+
+        /// <summary>
+        /// The organization that owns the request
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception approval get</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionApprovalGetOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the request
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception approval list</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionApprovalListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the request
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Only list requests with this status: open (draft, pending or ready), applied, closed, or all
+        /// </summary>
+        public string? Status { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception approval log</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionApprovalLogOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the request
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception approval unapprove</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionApprovalUnapproveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the request
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception get</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionGetOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the exception
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception list</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization to list policy exceptions for
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Only list exceptions that name this policy
+        /// </summary>
+        public string? Policy { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Only list exceptions with targets in this stack, as &lt;project&gt;/&lt;stack&gt;
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Only list exceptions with this status: active (default) or removed; may be repeated
+        /// </summary>
+        public List<string>? Status { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception new</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionNewOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Request the exception in a change request, even if the organization doesn't require approval
+        /// </summary>
+        public bool? Draft { get; set; }
+
+        /// <summary>
+        /// Show the violations and the exception, without creating it
+        /// </summary>
+        public bool? DryRun { get; set; }
+
+        /// <summary>
+        /// Expire the exception this long after it's created, in days (7d) or hours (12h); by default it never expires
+        /// </summary>
+        public string? ExpiresIn { get; set; }
+
+        /// <summary>
+        /// Read the exception from this JSON or YAML file, or from stdin with -; its policyPack is the default
+        /// </summary>
+        public string? File { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Only exempt violations of this enforcement level (mandatory, advisory, remediate or all); may be repeated
+        /// </summary>
+        public List<string>? Level { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Only exempt violations of this policy; may be repeated
+        /// </summary>
+        public List<string>? Policy { get; set; }
+
+        /// <summary>
+        /// Read the violations of a preview, as --preview=&lt;id&gt; (default: the latest)
+        /// </summary>
+        public string? Preview { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Why it's safe to exempt the violations
+        /// </summary>
+        public string? Reason { get; set; }
+
+        /// <summary>
+        /// The stack whose violations to read; may be repeated. Defaults to the current stack
+        /// </summary>
+        public List<string>? Stack { get; set; }
+
+        /// <summary>
+        /// Only exempt violations on this resource URN; may be repeated
+        /// </summary>
+        public List<string>? Target { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Read the violations of an update, as --update=&lt;version&gt; (default: the latest)
+        /// </summary>
+        public string? Update { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy exception remove</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyExceptionRemoveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the exception
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy get</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyGetOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy group edit</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyGroupEditOptions : BaseOptions
+    {
+        /// <summary>
+        /// Replace the Insights account match rule, in the same syntax as --stack-rule. Audit groups only. '' removes the rule
+        /// </summary>
+        public string? AccountRule { get; set; }
+
+        /// <summary>
+        /// Add an Insights account to the Policy Group (repeatable)
+        /// </summary>
+        public List<string>? AddInsightsAccount { get; set; }
+
+        /// <summary>
+        /// Add a Policy Pack to the Policy Group (repeatable). Format: 'name@version' or 'name'
+        /// </summary>
+        public List<string>? AddPolicyPack { get; set; }
+
+        /// <summary>
+        /// Add a stack to the Policy Group (repeatable). Format: 'project/stack' or 'stack'
+        /// </summary>
+        public List<string>? AddStack { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Rename the Policy Group
+        /// </summary>
+        public string? Name { get; set; }
+
+        /// <summary>
+        /// The organization that owns the Policy Group
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Remove an Insights account from the Policy Group (repeatable)
+        /// </summary>
+        public List<string>? RemoveInsightsAccount { get; set; }
+
+        /// <summary>
+        /// Remove a Policy Pack from the Policy Group (repeatable). Format: 'name@version' or 'name'
+        /// </summary>
+        public List<string>? RemovePolicyPack { get; set; }
+
+        /// <summary>
+        /// Remove a stack from the Policy Group (repeatable). Format: 'project/stack' or 'stack'
+        /// </summary>
+        public List<string>? RemoveStack { get; set; }
+
+        /// <summary>
+        /// Replace the stack match rule: tag conditions such as 'env=prod,team!=web OR owner', or a JSON expression. '' removes the rule
+        /// </summary>
+        public string? StackRule { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy group get</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyGroupGetOptions : BaseOptions
+    {
+        /// <summary>
+        /// List the Insights accounts in the group that you can read, added individually or matched by its match rule
+        /// </summary>
+        public bool? Accounts { get; set; }
+
+        /// <summary>
+        /// With --stacks or --accounts, return every member you can read; mutually exclusive with --count
+        /// </summary>
+        public bool? All { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// With --stacks or --accounts, the maximum number of members to return (default 100)
+        /// </summary>
+        public int? Count { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the Policy Group
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// List each policy pack's configured policies under the pack
+        /// </summary>
+        public bool? ShowConfig { get; set; }
+
+        /// <summary>
+        /// With --stacks or --accounts, list only members that were added individually (explicit) or matched by the match rule (rule)
+        /// </summary>
+        public string? Source { get; set; }
+
+        /// <summary>
+        /// List the stacks in the group that you can read, added individually or matched by its match rule
+        /// </summary>
+        public bool? Stacks { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy group list</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyGroupListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy group new</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyGroupNewOptions : BaseOptions
+    {
+        /// <summary>
+        /// Insights account match rule, in the same syntax as --stack-rule. Audit groups only
+        /// </summary>
+        public string? AccountRule { get; set; }
+
+        /// <summary>
+        /// Agent pool ID for policy evaluation (optional)
+        /// </summary>
+        public string? AgentPoolId { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// The type of entities: stacks or accounts
+        /// </summary>
+        public string? EntityType { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The enforcement mode: audit or preventative
+        /// </summary>
+        public string? Mode { get; set; }
+
+        /// <summary>
+        /// The organization to create the Policy Group in
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Stack match rule: tag conditions such as 'env=prod,team!=web OR owner', or a JSON expression
+        /// </summary>
+        public string? StackRule { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy group remove</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyGroupRemoveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the Policy Group
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy install</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyInstallOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy issue</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyIssueOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy issue edit</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyIssueEditOptions : BaseOptions
+    {
+        /// <summary>
+        /// Assign to the Pulumi login of an organization member
+        /// </summary>
+        public string? Assignee { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the issue
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Set the priority (p0, p1, p2, p3, p4)
+        /// </summary>
+        public string? Priority { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Set the status (open, in_progress, ignored)
+        /// </summary>
+        public string? Status { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Clear the assignee
+        /// </summary>
+        public bool? Unassign { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy issue export</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyIssueExportOptions : BaseOptions
+    {
+        /// <summary>
+        /// Filter by Insights account, as [&lt;project&gt;/]&lt;account&gt; (repeatable)
+        /// </summary>
+        public List<string>? Account { get; set; }
+
+        /// <summary>
+        /// Filter by assignee login (repeatable)
+        /// </summary>
+        public List<string>? AssignedTo { get; set; }
+
+        /// <summary>
+        /// Export closed issues instead of active ones
+        /// </summary>
+        public bool? Closed { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Write the CSV to this file instead of standard output
+        /// </summary>
+        public string? File { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Filter by policy group (repeatable)
+        /// </summary>
+        public List<string>? Group { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization to export policy issues for
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Filter by policy pack (repeatable)
+        /// </summary>
+        public List<string>? Pack { get; set; }
+
+        /// <summary>
+        /// Filter by policy name (repeatable)
+        /// </summary>
+        public List<string>? Policy { get; set; }
+
+        /// <summary>
+        /// Filter by priority (repeatable). One of: p0, p1, p2, p3, p4
+        /// </summary>
+        public List<string>? Priority { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Filter by resource type (repeatable)
+        /// </summary>
+        public List<string>? ResourceType { get; set; }
+
+        /// <summary>
+        /// Filter by severity (repeatable). One of: low, medium, high, critical
+        /// </summary>
+        public List<string>? Severity { get; set; }
+
+        /// <summary>
+        /// Sort by &lt;field&gt;[:asc|desc], default asc (repeatable). Fields: severity, priority, status, observedAt, lastModified, policyPack, policyName, policyGroupName, resourceType
+        /// </summary>
+        public List<string>? Sort { get; set; }
+
+        /// <summary>
+        /// Filter by stack, as &lt;project&gt;/&lt;stack&gt; (repeatable)
+        /// </summary>
+        public List<string>? Stack { get; set; }
+
+        /// <summary>
+        /// Filter by status (repeatable). One of: open, in_progress, by_design, fixed, ignored
+        /// </summary>
+        public List<string>? Status { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Filter by resource URN (repeatable)
+        /// </summary>
+        public List<string>? Urn { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy issue get</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyIssueGetOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization that owns the issue
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy issue list</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyIssueListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Filter by Insights account, as [&lt;project&gt;/]&lt;account&gt; (repeatable)
+        /// </summary>
+        public List<string>? Account { get; set; }
+
+        /// <summary>
+        /// Return all matching issues; mutually exclusive with --count
+        /// </summary>
+        public bool? All { get; set; }
+
+        /// <summary>
+        /// Filter by assignee login (repeatable)
+        /// </summary>
+        public List<string>? AssignedTo { get; set; }
+
+        /// <summary>
+        /// List closed issues instead of active ones
+        /// </summary>
+        public bool? Closed { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Maximum number of issues to return (default 100)
+        /// </summary>
+        public int? Count { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Filter by policy group (repeatable)
+        /// </summary>
+        public List<string>? Group { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The organization to list policy issues for
+        /// </summary>
+        public string? Org { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Filter by policy pack (repeatable)
+        /// </summary>
+        public List<string>? Pack { get; set; }
+
+        /// <summary>
+        /// Filter by policy name (repeatable)
+        /// </summary>
+        public List<string>? Policy { get; set; }
+
+        /// <summary>
+        /// Filter by priority (repeatable). One of: p0, p1, p2, p3, p4
+        /// </summary>
+        public List<string>? Priority { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Filter by resource type (repeatable)
+        /// </summary>
+        public List<string>? ResourceType { get; set; }
+
+        /// <summary>
+        /// Filter by severity (repeatable). One of: low, medium, high, critical
+        /// </summary>
+        public List<string>? Severity { get; set; }
+
+        /// <summary>
+        /// Sort by &lt;field&gt;[:asc|desc], default asc (repeatable). Fields: severity, priority, status, observedAt, lastModified, policyPack, policyName, policyGroupName, resourceType
+        /// </summary>
+        public List<string>? Sort { get; set; }
+
+        /// <summary>
+        /// Filter by stack, as &lt;project&gt;/&lt;stack&gt; (repeatable)
+        /// </summary>
+        public List<string>? Stack { get; set; }
+
+        /// <summary>
+        /// Filter by status (repeatable). One of: open, in_progress, by_design, fixed, ignored
+        /// </summary>
+        public List<string>? Status { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Filter by resource URN (repeatable)
+        /// </summary>
+        public List<string>? Urn { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy list</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy new</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyNewOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// The location to place the generated Policy Pack; if not specified, the current directory is used
+        /// </summary>
+        public string? Dir { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Forces content to be generated even if it would change existing files
+        /// </summary>
+        public bool? Force { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Generate the Policy Pack only; do not install dependencies
+        /// </summary>
+        public bool? GenerateOnly { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Use locally cached templates without making any network requests
+        /// </summary>
+        public bool? Offline { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Additional options for the language runtime (format: key1=value1,key2=value2)
+        /// </summary>
+        public List<string>? RuntimeOptions { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy publish</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyPublishOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy remove</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyRemoveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi policy validate-config</c> command.
+    /// </summary>
+    public sealed class PulumiPolicyValidateConfigOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// The file path for the Policy Pack configuration file
+        /// </summary>
+        public string? Config { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -14864,6 +19511,11 @@ namespace Pulumi.Automation.Commands
         /// Start a Neo task to help debug errors that occur during the operation
         /// </summary>
         public bool? NeoTaskOnFailure { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -15062,6 +19714,11 @@ namespace Pulumi.Automation.Commands
         public string? Organization { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -15178,6 +19835,11 @@ namespace Pulumi.Automation.Commands
         public bool? Offline { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -15221,6 +19883,11 @@ namespace Pulumi.Automation.Commands
         /// Include the tracing header with the given contents.
         /// </summary>
         public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Allow the template to run local plugin executables it declares in Pulumi.yaml. Required when running a template with local plugins non-interactively
+        /// </summary>
+        public bool? TrustTemplatePlugins { get; set; }
 
         /// <summary>
         /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
@@ -15341,6 +20008,11 @@ namespace Pulumi.Automation.Commands
         /// Enable Pulumi Neo's assistance for improved CLI experience and insights (can also be set with PULUMI_NEO environment variable)
         /// </summary>
         public bool? Neo { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -15494,6 +20166,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -15560,6 +20237,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -15619,6 +20301,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -15687,14 +20374,3982 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
 
         /// <summary>
-        /// The output format: default or json
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
         /// </summary>
-        public string? Output { get; set; }
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack</c> command.
+    /// </summary>
+    public sealed class PulumiStackOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack change-secrets-provider</c> command.
+    /// </summary>
+    public sealed class PulumiStackChangeSecretsProviderOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack drift</c> command.
+    /// </summary>
+    public sealed class PulumiStackDriftOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack drift list</c> command.
+    /// </summary>
+    public sealed class PulumiStackDriftListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Fetch all results (mutually exclusive with --count)
+        /// </summary>
+        public bool? All { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Number of results to display (fetches multiple pages if needed)
+        /// </summary>
+        public int? Count { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack drift status</c> command.
+    /// </summary>
+    public sealed class PulumiStackDriftStatusOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack export</c> command.
+    /// </summary>
+    public sealed class PulumiStackExportOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// A filename to write stack output to
+        /// </summary>
+        public string? File { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Emit secrets in plaintext in exported stack. Defaults to `false`
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+
+        /// <summary>
+        /// Previous stack version to export. (If unset, will export the latest.)
+        /// </summary>
+        public string? Version { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack get</c> command.
+    /// </summary>
+    public sealed class PulumiStackGetOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack graph</c> command.
+    /// </summary>
+    public sealed class PulumiStackGraphOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Sets the color of dependency edges in the graph
+        /// </summary>
+        public string? DependencyEdgeColor { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// An optional DOT fragment that will be inserted at the top of the digraph element. This can be used for styling the graph elements, setting graph properties etc.
+        /// </summary>
+        public string? DotFragment { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Ignores edges introduced by dependency resource relationships
+        /// </summary>
+        public bool? IgnoreDependencyEdges { get; set; }
+
+        /// <summary>
+        /// Ignores edges introduced by parent/child resource relationships
+        /// </summary>
+        public bool? IgnoreParentEdges { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Sets the color of parent edges in the graph
+        /// </summary>
+        public string? ParentEdgeColor { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Sets the resource name as the node label for each node of the graph
+        /// </summary>
+        public bool? ShortNodeName { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack history events</c> command.
+    /// </summary>
+    public sealed class PulumiStackHistoryEventsOptions : BaseOptions
+    {
+        /// <summary>
+        /// Return every event for the update
+        /// </summary>
+        public bool? All { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Return at least this many events, fetching additional pages as needed
+        /// </summary>
+        public int? Count { get; set; }
+
+        /// <summary>
+        /// Include per-property diffs in the summary; requires --summary
+        /// </summary>
+        public bool? Diff { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Filter by Pulumi Cloud engine event type code; numeric, repeatable
+        /// </summary>
+        public List<string>? EventType { get; set; }
+
+        /// <summary>
+        /// Show full dates, instead of relative dates
+        /// </summary>
+        public bool? FullDates { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Include events not yet marked as activated
+        /// </summary>
+        public bool? IncludeNonActivated { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Used with 'page-size' to paginate results
+        /// </summary>
+        public int? Page { get; set; }
+
+        /// <summary>
+        /// Used with 'page' to control number of results returned
+        /// </summary>
+        public int? PageSize { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Show secret values when listing config instead of displaying blinded values
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Reduce the update's events to a single summary document with error diagnostics; implies --all
+        /// </summary>
+        public bool? Summary { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Filter by resource URN
+        /// </summary>
+        public string? Urn { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack import</c> command.
+    /// </summary>
+    public sealed class PulumiStackImportOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// A filename to read stack input from
+        /// </summary>
+        public string? File { get; set; }
+
+        /// <summary>
+        /// Force the import to occur, even if apparent errors are discovered beforehand (not recommended)
+        /// </summary>
+        public bool? Force { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Replace encrypted secret values with null instead of decrypting them. Use this only when the deployment's secrets can no longer be decrypted. Secret outputs that `pulumi refresh` cannot read back from the provider are lost, and resources with secret inputs may be updated or replaced on the next `pulumi up`
+        /// </summary>
+        public bool? StripSecrets { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack list</c> command.
+    /// </summary>
+    public sealed class PulumiStackListOptions : BaseOptions
+    {
+        /// <summary>
+        /// List all stacks instead of just stacks for the current project
+        /// </summary>
+        public bool? All { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Filter returned stacks to those in a specific organization
+        /// </summary>
+        public string? Organization { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Filter returned stacks to those with a specific project name
+        /// </summary>
+        public string? Project { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Filter returned stacks to those in a specific tag (tag-name or tag-name=tag-value)
+        /// </summary>
+        public string? Tag { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack migrate</c> command.
+    /// </summary>
+    public sealed class PulumiStackMigrateOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Force the migration to proceed even if the source state fails integrity checks.
+        /// </summary>
+        public bool? Force { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// The type of the provider that should be used to encrypt and decrypt secrets
+        /// (possible choices: default, passphrase, awskms, azurekeyvault, gcpkms, hashivault)
+        /// </summary>
+        public string? SecretsProvider { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// The name of the stack to create in the target backend. Defaults to the source stack name. For Pulumi Cloud, may be qualified as `&lt;org&gt;/&lt;project&gt;/&lt;stack&gt;`
+        /// </summary>
+        public string? Target { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack new</c> command.
+    /// </summary>
+    public sealed class PulumiStackNewOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// The name of the stack to copy existing config from
+        /// </summary>
+        public string? CopyConfigFrom { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// [EXPERIMENTAL] Create an ESC environment, managed by the stack, that holds the stack's configuration. ESC encrypts secret config values; --secrets-provider applies only to secrets in the stack's state
+        /// </summary>
+        public bool? EscConfig { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Do not select the stack
+        /// </summary>
+        public bool? NoSelect { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Store stack configuration remotely
+        /// </summary>
+        public bool? RemoteConfig { get; set; }
+
+        /// <summary>
+        /// The type of the provider that should be used to encrypt and decrypt secrets
+        /// (possible choices: default, passphrase, awskms, azurekeyvault, gcpkms, hashivault)
+        /// </summary>
+        public string? SecretsProvider { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to create
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// A list of team names that should have permission to read and update this stack, once created
+        /// </summary>
+        public List<string>? Teams { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack policy</c> command.
+    /// </summary>
+    public sealed class PulumiStackPolicyOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack policy list</c> command.
+    /// </summary>
+    public sealed class PulumiStackPolicyListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack remove</c> command.
+    /// </summary>
+    public sealed class PulumiStackRemoveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Forces deletion of the stack, leaving behind any resources managed by the stack
+        /// </summary>
+        public bool? Force { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Do not delete the corresponding Pulumi.&lt;stack-name&gt;.yaml configuration file for the stack
+        /// </summary>
+        public bool? PreserveConfig { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Additionally remove backups of the stack, if using the DIY backend
+        /// </summary>
+        public bool? RemoveBackups { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack rename</c> command.
+    /// </summary>
+    public sealed class PulumiStackRenameOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack schedule</c> command.
+    /// </summary>
+    public sealed class PulumiStackScheduleOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack schedule edit</c> command.
+    /// </summary>
+    public sealed class PulumiStackScheduleEditOptions : BaseOptions
+    {
+        /// <summary>
+        /// (drift only) Automatically run a remediation update when drift is detected
+        /// </summary>
+        public bool? AutoRemediate { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Cron expression for recurring executions, evaluated in UTC (raw and drift)
+        /// </summary>
+        public string? Cron { get; set; }
+
+        /// <summary>
+        /// (ttl only) Delete the stack from Pulumi Cloud after successfully destroying its resources
+        /// </summary>
+        public bool? DeleteAfterDestroy { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// ISO 8601 timestamp for a one-time execution (raw and ttl)
+        /// </summary>
+        public string? Once { get; set; }
+
+        /// <summary>
+        /// (raw only) Pulumi operation to run. One of: update, preview, refresh, destroy
+        /// </summary>
+        public string? Operation { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack schedule get</c> command.
+    /// </summary>
+    public sealed class PulumiStackScheduleGetOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack schedule list</c> command.
+    /// </summary>
+    public sealed class PulumiStackScheduleListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Show only the first N schedules. 0 (the default) shows all
+        /// </summary>
+        public int? Count { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack schedule new</c> command.
+    /// </summary>
+    public sealed class PulumiStackScheduleNewOptions : BaseOptions
+    {
+        /// <summary>
+        /// (drift only) Automatically run a remediation update when drift is detected
+        /// </summary>
+        public bool? AutoRemediate { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Cron expression for recurring executions, evaluated in UTC (e.g. '0 */4 * * *')
+        /// </summary>
+        public string? Cron { get; set; }
+
+        /// <summary>
+        /// (ttl only) Delete the stack from Pulumi Cloud after successfully destroying its resources
+        /// </summary>
+        public bool? DeleteAfterDestroy { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Schedule kind (required). One of: raw, drift, ttl
+        /// </summary>
+        public string? Kind { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// ISO 8601 timestamp for a one-time execution (e.g. '2026-12-31T23:59:00Z')
+        /// </summary>
+        public string? Once { get; set; }
+
+        /// <summary>
+        /// (raw only) Pulumi operation to run. One of: update, preview, refresh, destroy
+        /// </summary>
+        public string? Operation { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack schedule remove</c> command.
+    /// </summary>
+    public sealed class PulumiStackScheduleRemoveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack select</c> command.
+    /// </summary>
+    public sealed class PulumiStackSelectOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// If selected stack does not exist, create it
+        /// </summary>
+        public bool? Create { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Use with --create flag, The type of the provider that should be used to encrypt and decrypt secrets
+        /// (possible choices: default, passphrase, awskms, azurekeyvault, gcpkms, hashivault)
+        /// </summary>
+        public string? SecretsProvider { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to select
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack tag get</c> command.
+    /// </summary>
+    public sealed class PulumiStackTagGetOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack tag list</c> command.
+    /// </summary>
+    public sealed class PulumiStackTagListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack tag remove</c> command.
+    /// </summary>
+    public sealed class PulumiStackTagRemoveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack tag set</c> command.
+    /// </summary>
+    public sealed class PulumiStackTagSetOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack unselect</c> command.
+    /// </summary>
+    public sealed class PulumiStackUnselectOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook delivery</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookDeliveryOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook delivery list</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookDeliveryListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Number of deliveries to display (default: all)
+        /// </summary>
+        public int? Count { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook delivery redeliver</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookDeliveryRedeliverOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook edit</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookEditOptions : BaseOptions
+    {
+        /// <summary>
+        /// Whether the webhook is active
+        /// </summary>
+        public bool? Active { get; set; }
+
+        /// <summary>
+        /// An event type to add (repeatable)
+        /// </summary>
+        public List<string>? AddEvent { get; set; }
+
+        /// <summary>
+        /// An event group to add (repeatable)
+        /// </summary>
+        public List<string>? AddGroup { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// The webhook display name
+        /// </summary>
+        public string? DisplayName { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// The webhook format: raw, slack, ms_teams, or pulumi_deployments
+        /// </summary>
+        public string? HookFormat { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// An event type to remove (repeatable)
+        /// </summary>
+        public List<string>? RemoveEvent { get; set; }
+
+        /// <summary>
+        /// An event group to remove (repeatable)
+        /// </summary>
+        public List<string>? RemoveGroup { get; set; }
+
+        /// <summary>
+        /// The HMAC key for signature verification (empty string removes the secret)
+        /// </summary>
+        public string? Secret { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// The webhook payload URL
+        /// </summary>
+        public string? Url { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook get</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookGetOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook list</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookListOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook new</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookNewOptions : BaseOptions
+    {
+        /// <summary>
+        /// Whether the webhook is active
+        /// </summary>
+        public bool? Active { get; set; }
+
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// An event type to subscribe to (repeatable)
+        /// </summary>
+        public List<string>? Event { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// An event group to subscribe to (repeatable)
+        /// </summary>
+        public List<string>? Group { get; set; }
+
+        /// <summary>
+        /// The webhook format: raw, slack, ms_teams, or pulumi_deployments
+        /// </summary>
+        public string? HookFormat { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// The webhook name (required)
+        /// </summary>
+        public string? Name { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// The HMAC key for signature verification
+        /// </summary>
+        public string? Secret { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// The webhook payload URL, including protocol (e.g. https://example.com/hook)
+        /// </summary>
+        public string? Url { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook ping</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookPingOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi stack webhook remove</c> command.
+    /// </summary>
+    public sealed class PulumiStackWebhookRemoveOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
+
+        /// <summary>
+        /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
+        /// </summary>
+        public string? Profiling { get; set; }
+
+        /// <summary>
+        /// Display each resource's provider-assigned unique ID
+        /// </summary>
+        public bool? ShowIds { get; set; }
+
+        /// <summary>
+        /// Display only the stack name
+        /// </summary>
+        public bool? ShowName { get; set; }
+
+        /// <summary>
+        /// Display stack outputs which are marked as secret in plaintext
+        /// </summary>
+        public bool? ShowSecrets { get; set; }
+
+        /// <summary>
+        /// Display each resource's Pulumi-assigned globally unique URN
+        /// </summary>
+        public bool? ShowUrns { get; set; }
+
+        /// <summary>
+        /// The name of the stack to operate on. Defaults to the current stack
+        /// </summary>
+        public string? Stack { get; set; }
+
+        /// <summary>
+        /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
+        /// </summary>
+        public string? Tracing { get; set; }
+
+        /// <summary>
+        /// Include the tracing header with the given contents.
+        /// </summary>
+        public string? TracingHeader { get; set; }
+
+        /// <summary>
+        /// Enable verbose logging (e.g., v=3); anything &gt;3 is very verbose
+        /// </summary>
+        public int? Verbose { get; set; }
+    }
+
+    /// <summary>
+    /// Options for the <c>pulumi state apply</c> command.
+    /// </summary>
+    public sealed class PulumiStateApplyOptions : BaseOptions
+    {
+        /// <summary>
+        /// Colorize output. Choices are: always, never, raw, auto
+        /// </summary>
+        public string? Color { get; set; }
+
+        /// <summary>
+        /// Disable integrity checking of checkpoint files
+        /// </summary>
+        public bool? DisableIntegrityChecking { get; set; }
+
+        /// <summary>
+        /// Show fully-qualified stack names
+        /// </summary>
+        public bool? FullyQualifyStackNames { get; set; }
+
+        /// <summary>
+        /// Flow log settings to child processes (like plugins)
+        /// </summary>
+        public bool? Logflow { get; set; }
+
+        /// <summary>
+        /// Log to stderr instead of to files
+        /// </summary>
+        public bool? Logtostderr { get; set; }
+
+        /// <summary>
+        /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
+        /// </summary>
+        public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
+        /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
+        /// </summary>
+        public string? OtelTraces { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -15751,6 +24406,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -15819,14 +24479,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively
@@ -15915,6 +24575,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -15933,6 +24598,11 @@ namespace Pulumi.Automation.Commands
         /// The name of the stack to move resources from
         /// </summary>
         public string? Source { get; set; }
+
+        /// <summary>
+        /// Append the move to the given `file` instead of performing it. Use 'pulumi state apply' to perform all staged operations
+        /// </summary>
+        public string? Stage { get; set; }
 
         /// <summary>
         /// Emit tracing to the specified endpoint. Use the `file:` scheme to write tracing data to a local file
@@ -15984,6 +24654,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -16055,6 +24730,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -16133,6 +24813,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -16204,6 +24889,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -16270,6 +24960,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -16334,6 +25029,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -16407,6 +25107,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -16478,6 +25183,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -16542,6 +25252,11 @@ namespace Pulumi.Automation.Commands
         /// Enable more precise (and expensive) memory allocation profiles by setting runtime.MemProfileRate
         /// </summary>
         public int? Memprofilerate { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -16615,6 +25330,11 @@ namespace Pulumi.Automation.Commands
         public string? Org { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -16684,6 +25404,11 @@ namespace Pulumi.Automation.Commands
         /// The name of the template (required)
         /// </summary>
         public string? Name { get; set; }
+
+        /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
 
         /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
@@ -16846,6 +25571,11 @@ namespace Pulumi.Automation.Commands
         public bool? NeoTaskOnFailure { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -16866,7 +25596,7 @@ namespace Pulumi.Automation.Commands
         public int? Parallel { get; set; }
 
         /// <summary>
-        /// [EXPERIMENTAL] Path to a plan file to use for the update. The update will not perform operations that exceed its plan (e.g. replacements instead of updates, or updates insteadof sames).
+        /// [PREVIEW] Path to a plan file to use for the update. The update will not perform operations that exceed its plan (e.g. replacements instead of updates, or updates insteadof sames).
         /// </summary>
         public string? Plan { get; set; }
 
@@ -17052,6 +25782,11 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
@@ -17113,14 +25848,14 @@ namespace Pulumi.Automation.Commands
         public int? Memprofilerate { get; set; }
 
         /// <summary>
+        /// Export CLI and descendant RSS as OpenTelemetry metrics (file:// for OTLP JSONL, grpc:// or https:// for collectors)
+        /// </summary>
+        public string? OtelMetrics { get; set; }
+
+        /// <summary>
         /// Export OpenTelemetry traces to the specified endpoint. Use file:// for local JSON files, grpc:// or https:// for remote collectors
         /// </summary>
         public string? OtelTraces { get; set; }
-
-        /// <summary>
-        /// Output format. Supported values are: default and json
-        /// </summary>
-        public string? Output { get; set; }
 
         /// <summary>
         /// Emit CPU and memory profiles and an execution trace to '[filename].[pid].{cpu,mem,trace}', respectively

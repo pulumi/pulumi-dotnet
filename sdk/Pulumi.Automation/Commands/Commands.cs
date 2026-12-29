@@ -67,6 +67,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -156,6 +162,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -249,6 +261,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -322,6 +340,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -425,6 +449,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -565,6 +595,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -665,6 +701,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -774,6 +816,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -912,6 +960,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -962,7 +1016,7 @@ namespace Pulumi.Automation.Commands
         /// <summary>
         /// Runs the <c>pulumi agent edit</c> command.
         /// </summary>
-        public Task<CommandResult> AgentEditAsync(string name, PulumiAgentEditOptions? options = null, CancellationToken cancellationToken = default)
+        public Task<CommandResult> AgentEditAsync(string id, PulumiAgentEditOptions? options = null, CancellationToken cancellationToken = default)
         {
             var __final = new List<string>
             {
@@ -1050,6 +1104,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -1099,7 +1159,7 @@ namespace Pulumi.Automation.Commands
             }
 
             var __arguments = new List<string>();
-            __arguments.Add(name);
+            __arguments.Add(id);
             if (__arguments.Count > 0)
             {
                 __final.Add("--");
@@ -1112,7 +1172,7 @@ namespace Pulumi.Automation.Commands
         /// <summary>
         /// Runs the <c>pulumi agent get</c> command.
         /// </summary>
-        public Task<CommandResult> AgentGetAsync(string name, PulumiAgentGetOptions? options = null, CancellationToken cancellationToken = default)
+        public Task<CommandResult> AgentGetAsync(string id, PulumiAgentGetOptions? options = null, CancellationToken cancellationToken = default)
         {
             var __final = new List<string>
             {
@@ -1157,6 +1217,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -1194,7 +1260,7 @@ namespace Pulumi.Automation.Commands
             }
 
             var __arguments = new List<string>();
-            __arguments.Add(name);
+            __arguments.Add(id);
             if (__arguments.Count > 0)
             {
                 __final.Add("--");
@@ -1252,6 +1318,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -1294,7 +1366,7 @@ namespace Pulumi.Automation.Commands
         /// <summary>
         /// Runs the <c>pulumi agent new</c> command.
         /// </summary>
-        public Task<CommandResult> AgentNewAsync(string name, PulumiAgentNewOptions? options = null, CancellationToken cancellationToken = default)
+        public Task<CommandResult> AgentNewAsync(string id, PulumiAgentNewOptions? options = null, CancellationToken cancellationToken = default)
         {
             var __final = new List<string>
             {
@@ -1377,6 +1449,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -1426,7 +1504,7 @@ namespace Pulumi.Automation.Commands
             }
 
             var __arguments = new List<string>();
-            __arguments.Add(name);
+            __arguments.Add(id);
             if (__arguments.Count > 0)
             {
                 __final.Add("--");
@@ -1439,7 +1517,7 @@ namespace Pulumi.Automation.Commands
         /// <summary>
         /// Runs the <c>pulumi agent remove</c> command.
         /// </summary>
-        public Task<CommandResult> AgentRemoveAsync(string name, PulumiAgentRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        public Task<CommandResult> AgentRemoveAsync(string id, PulumiAgentRemoveOptions? options = null, CancellationToken cancellationToken = default)
         {
             var __final = new List<string>
             {
@@ -1485,6 +1563,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -1522,7 +1606,7 @@ namespace Pulumi.Automation.Commands
             }
 
             var __arguments = new List<string>();
-            __arguments.Add(name);
+            __arguments.Add(id);
             if (__arguments.Count > 0)
             {
                 __final.Add("--");
@@ -1572,6 +1656,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -1654,6 +1744,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -1750,6 +1846,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -1865,6 +1967,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -1957,6 +2065,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -2063,6 +2177,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -2210,6 +2330,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMethod);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -2277,6 +2403,8 @@ namespace Pulumi.Automation.Commands
                 "api",
                 "describe"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.All is true)
             {
                 __final.Add("--all");
@@ -2366,16 +2494,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMethod);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -2441,6 +2569,8 @@ namespace Pulumi.Automation.Commands
                 "api",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.All is true)
             {
                 __final.Add("--all");
@@ -2546,16 +2676,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMethod);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -2643,6 +2773,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -2749,6 +2885,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--open");
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -2831,11 +2973,6 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--fully-qualify-stack-names");
             }
 
-            if (options?.Json is true)
-            {
-                __final.Add("--json");
-            }
-
             if (options?.Logflow is true)
             {
                 __final.Add("--logflow");
@@ -2855,6 +2992,12 @@ namespace Pulumi.Automation.Commands
             if (options?.Open is true)
             {
                 __final.Add("--open");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -2952,11 +3095,6 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--fully-qualify-stack-names");
             }
 
-            if (options?.Json is true)
-            {
-                __final.Add("--json");
-            }
-
             if (options?.Logflow is true)
             {
                 __final.Add("--logflow");
@@ -2976,6 +3114,12 @@ namespace Pulumi.Automation.Commands
             if (options?.Open is true)
             {
                 __final.Add("--open");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -3074,11 +3218,6 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--fully-qualify-stack-names");
             }
 
-            if (options?.Json is true)
-            {
-                __final.Add("--json");
-            }
-
             if (options?.KeepConfig is true)
             {
                 __final.Add("--keep-config");
@@ -3103,6 +3242,12 @@ namespace Pulumi.Automation.Commands
             if (options?.Open is true)
             {
                 __final.Add("--open");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -3205,6 +3350,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--open");
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -3283,11 +3434,6 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--fully-qualify-stack-names");
             }
 
-            if (options?.Json is true)
-            {
-                __final.Add("--json");
-            }
-
             if (options?.Logflow is true)
             {
                 __final.Add("--logflow");
@@ -3307,6 +3453,12 @@ namespace Pulumi.Automation.Commands
             if (options?.Open is true)
             {
                 __final.Add("--open");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -3415,6 +3567,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--open");
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -3505,11 +3663,6 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--fully-qualify-stack-names");
             }
 
-            if (options?.Json is true)
-            {
-                __final.Add("--json");
-            }
-
             if (options?.Logflow is true)
             {
                 __final.Add("--logflow");
@@ -3529,6 +3682,12 @@ namespace Pulumi.Automation.Commands
             if (options?.Open is true)
             {
                 __final.Add("--open");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -3607,11 +3766,6 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--fully-qualify-stack-names");
             }
 
-            if (options?.Json is true)
-            {
-                __final.Add("--json");
-            }
-
             if (options?.Logflow is true)
             {
                 __final.Add("--logflow");
@@ -3631,6 +3785,12 @@ namespace Pulumi.Automation.Commands
             if (options?.Open is true)
             {
                 __final.Add("--open");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -3722,11 +3882,6 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--fully-qualify-stack-names");
             }
 
-            if (options?.Json is true)
-            {
-                __final.Add("--json");
-            }
-
             if (options?.Logflow is true)
             {
                 __final.Add("--logflow");
@@ -3746,6 +3901,12 @@ namespace Pulumi.Automation.Commands
             if (options?.Open is true)
             {
                 __final.Add("--open");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -3841,11 +4002,6 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--fully-qualify-stack-names");
             }
 
-            if (options?.Json is true)
-            {
-                __final.Add("--json");
-            }
-
             if (options?.Logflow is true)
             {
                 __final.Add("--logflow");
@@ -3865,6 +4021,12 @@ namespace Pulumi.Automation.Commands
             if (options?.Open is true)
             {
                 __final.Add("--open");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -4009,6 +4171,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--open");
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -4149,6 +4317,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueName);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -4249,6 +4423,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -4292,6 +4472,8 @@ namespace Pulumi.Automation.Commands
                 "delivery",
                 "register"
             };
+            __final.Add("--output");
+            __final.Add("json");
             __final.Add("--yes");
             if (options?.AttachDebugger is { } __valueAttachDebugger)
             {
@@ -4400,11 +4582,6 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--ignore-protect");
             }
 
-            if (options?.Json is true)
-            {
-                __final.Add("--json");
-            }
-
             if (options?.Logflow is true)
             {
                 __final.Add("--logflow");
@@ -4437,16 +4614,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--neo-task-on-failure");
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.OverrideEnv is { } __valueOverrideEnv)
@@ -4692,6 +4869,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -4768,6 +4951,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -4859,6 +5048,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -4966,6 +5161,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -5078,6 +5279,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--offset");
                 __final.Add(__valueOffset.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -5270,6 +5477,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -5388,6 +5601,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -5463,6 +5682,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -5753,6 +5978,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOidcGcpWorkloadPoolId);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -5976,6 +6207,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -6151,6 +6388,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--neo");
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -6301,6 +6544,8 @@ namespace Pulumi.Automation.Commands
             {
                 "do"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -6338,16 +6583,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Package is { } __valuePackage)
@@ -6403,6 +6648,8 @@ namespace Pulumi.Automation.Commands
                 "do",
                 "show-resources"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -6440,16 +6687,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Package is { } __valuePackage)
@@ -6506,6 +6753,8 @@ namespace Pulumi.Automation.Commands
                 "approval",
                 "apply"
             };
+            __final.Add("--output");
+            __final.Add("json");
             __final.Add("--yes");
             if (options?.Color is { } __valueColor)
             {
@@ -6556,16 +6805,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -6662,6 +6911,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -6754,6 +7009,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--organization");
                 __final.Add(__valueOrganization);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -6850,6 +7111,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -6938,6 +7205,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -6982,6 +7255,8 @@ namespace Pulumi.Automation.Commands
                 "approval",
                 "get"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -7026,16 +7301,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -7076,6 +7351,8 @@ namespace Pulumi.Automation.Commands
                 "approval",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -7120,16 +7397,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -7176,6 +7453,8 @@ namespace Pulumi.Automation.Commands
                 "approval",
                 "log"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -7220,16 +7499,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -7270,6 +7549,8 @@ namespace Pulumi.Automation.Commands
                 "approval",
                 "rebase"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -7314,16 +7595,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -7408,6 +7689,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -7452,6 +7739,8 @@ namespace Pulumi.Automation.Commands
                 "change-request",
                 "apply"
             };
+            __final.Add("--output");
+            __final.Add("json");
             __final.Add("--yes");
             if (options?.Color is { } __valueColor)
             {
@@ -7502,16 +7791,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -7608,6 +7897,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -7700,6 +7995,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--organization");
                 __final.Add(__valueOrganization);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -7796,6 +8097,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -7884,6 +8191,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -7928,6 +8241,8 @@ namespace Pulumi.Automation.Commands
                 "change-request",
                 "get"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -7972,16 +8287,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -8022,6 +8337,8 @@ namespace Pulumi.Automation.Commands
                 "change-request",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -8066,16 +8383,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -8122,6 +8439,8 @@ namespace Pulumi.Automation.Commands
                 "change-request",
                 "log"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -8166,16 +8485,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -8216,6 +8535,8 @@ namespace Pulumi.Automation.Commands
                 "change-request",
                 "rebase"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -8260,16 +8581,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -8354,6 +8675,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -8433,6 +8760,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -8542,6 +8875,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -8596,6 +8935,8 @@ namespace Pulumi.Automation.Commands
                 "env",
                 "edit"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -8652,16 +8993,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -8753,6 +9094,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -8853,6 +9200,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -8896,6 +9249,8 @@ namespace Pulumi.Automation.Commands
                 "env",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -8940,16 +9295,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -9051,6 +9406,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -9094,6 +9455,8 @@ namespace Pulumi.Automation.Commands
                 "env",
                 "open-request"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.AccessDurationSeconds is { } __valueAccessDurationSeconds)
             {
                 __final.Add("--access-duration-seconds");
@@ -9144,16 +9507,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -9259,6 +9622,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -9390,6 +9759,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -9505,6 +9880,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -9627,6 +10008,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -9736,6 +10123,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -9894,6 +10287,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -9968,6 +10367,8 @@ namespace Pulumi.Automation.Commands
                 "referrer",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.All is true)
             {
                 __final.Add("--all");
@@ -10027,16 +10428,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -10113,6 +10514,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -10194,6 +10601,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -10294,6 +10707,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -10388,6 +10807,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOnce);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -10432,6 +10857,8 @@ namespace Pulumi.Automation.Commands
                 "schedule",
                 "get"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -10470,16 +10897,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -10525,6 +10952,8 @@ namespace Pulumi.Automation.Commands
                 "schedule",
                 "history"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -10569,16 +10998,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -10624,6 +11053,8 @@ namespace Pulumi.Automation.Commands
                 "schedule",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -10668,16 +11099,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -10773,6 +11204,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOnce);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -10856,6 +11293,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -10899,6 +11342,8 @@ namespace Pulumi.Automation.Commands
                 "env",
                 "set"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -10949,16 +11394,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Plaintext is true)
@@ -11020,6 +11465,8 @@ namespace Pulumi.Automation.Commands
                 "settings",
                 "get"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -11058,16 +11505,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -11144,6 +11591,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -11254,6 +11707,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--organization");
                 __final.Add(__valueOrganization);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -11397,6 +11856,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -11519,6 +11984,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -11621,6 +12092,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -11670,6 +12147,8 @@ namespace Pulumi.Automation.Commands
                 "tag",
                 "get"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -11708,16 +12187,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -11763,6 +12242,8 @@ namespace Pulumi.Automation.Commands
                 "tag",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -11801,16 +12282,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Pager is { } __valuePager)
@@ -11900,6 +12381,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -11985,6 +12472,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -12073,6 +12566,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -12122,6 +12621,8 @@ namespace Pulumi.Automation.Commands
                 "version",
                 "history"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -12160,16 +12661,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Pager is { } __valuePager)
@@ -12259,6 +12760,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -12320,6 +12827,8 @@ namespace Pulumi.Automation.Commands
                 "version",
                 "rollback"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -12364,16 +12873,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -12463,6 +12972,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -12513,6 +13028,8 @@ namespace Pulumi.Automation.Commands
                 "tag",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -12551,16 +13068,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Pager is { } __valuePager)
@@ -12651,6 +13168,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -12701,6 +13224,8 @@ namespace Pulumi.Automation.Commands
                 "delivery",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -12745,16 +13270,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -12891,6 +13416,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -12970,6 +13501,8 @@ namespace Pulumi.Automation.Commands
                 "webhook",
                 "get"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -13008,16 +13541,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -13058,6 +13591,8 @@ namespace Pulumi.Automation.Commands
                 "webhook",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -13102,16 +13637,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -13219,6 +13754,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -13313,6 +13854,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -13393,6 +13940,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -13531,6 +14084,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--message");
                 __final.Add(__valueMessage);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -13698,6 +14257,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -13771,6 +14336,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -13866,6 +14437,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -13975,6 +14552,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -14105,6 +14688,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -14218,6 +14807,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -14353,6 +14948,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -14495,6 +15096,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -14597,6 +15204,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -14685,6 +15298,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -14793,6 +15412,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -14909,6 +15534,12 @@ namespace Pulumi.Automation.Commands
             if (options?.NoPlugins is true)
             {
                 __final.Add("--no-plugins");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -15068,6 +15699,125 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOidcUser);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (url != null)
+            {
+                __arguments.Add(url);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi logout</c> command.
+        /// </summary>
+        public Task<CommandResult> LogoutAsync(string? url = null, PulumiLogoutOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "logout"
+            };
+            if (options?.All is true)
+            {
+                __final.Add("--all");
+            }
+
+            if (options?.CloudUrl is { } __valueCloudUrl)
+            {
+                __final.Add("--cloud-url");
+                __final.Add(__valueCloudUrl);
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DeleteCredentialsKey is true)
+            {
+                __final.Add("--delete-credentials-key");
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Local is true)
+            {
+                __final.Add("--local");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -15160,6 +15910,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -15209,6 +15965,8 @@ namespace Pulumi.Automation.Commands
                 "logs",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -15241,16 +15999,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -15338,6 +16096,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -15429,6 +16193,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -15588,6 +16358,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--offline");
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -15641,6 +16417,11 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--tracing-header");
                 __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.TrustTemplatePlugins is true)
+            {
+                __final.Add("--trust-template-plugins");
             }
 
             if (options?.Verbose is { } __valueVerbose)
@@ -15703,6 +16484,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -15780,6 +16567,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -15824,6 +16617,8 @@ namespace Pulumi.Automation.Commands
                 "audit-log",
                 "export"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -15886,16 +16681,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -15948,6 +16743,8 @@ namespace Pulumi.Automation.Commands
                 "audit-log",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.All is true)
             {
                 __final.Add("--all");
@@ -16009,16 +16806,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -16102,6 +16899,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -16145,6 +16948,8 @@ namespace Pulumi.Automation.Commands
                 "org",
                 "invite"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -16193,16 +16998,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -16292,6 +17097,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -16336,6 +17147,8 @@ namespace Pulumi.Automation.Commands
                 "member",
                 "edit"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -16386,16 +17199,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -16450,6 +17263,8 @@ namespace Pulumi.Automation.Commands
                 "member",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.All is true)
             {
                 __final.Add("--all");
@@ -16499,16 +17314,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -16549,6 +17364,8 @@ namespace Pulumi.Automation.Commands
                 "member",
                 "remove"
             };
+            __final.Add("--output");
+            __final.Add("json");
             __final.Add("--yes");
             if (options?.Color is { } __valueColor)
             {
@@ -16588,16 +17405,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -16677,6 +17494,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -16721,6 +17544,8 @@ namespace Pulumi.Automation.Commands
                 "role",
                 "assign"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -16759,16 +17584,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -16818,6 +17643,8 @@ namespace Pulumi.Automation.Commands
                 "role",
                 "edit"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -16874,16 +17701,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -16932,6 +17759,8 @@ namespace Pulumi.Automation.Commands
                 "role",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -16970,16 +17799,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -17026,6 +17855,8 @@ namespace Pulumi.Automation.Commands
                 "role",
                 "new"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -17070,16 +17901,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -17135,6 +17966,8 @@ namespace Pulumi.Automation.Commands
                 "role",
                 "remove"
             };
+            __final.Add("--output");
+            __final.Add("json");
             __final.Add("--yes");
             if (options?.Color is { } __valueColor)
             {
@@ -17179,16 +18012,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -17236,6 +18069,8 @@ namespace Pulumi.Automation.Commands
                 "org",
                 "search"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -17280,16 +18115,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -17344,6 +18179,8 @@ namespace Pulumi.Automation.Commands
                 "search",
                 "ai"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -17388,16 +18225,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -17480,6 +18317,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -17531,6 +18374,8 @@ namespace Pulumi.Automation.Commands
                 "org",
                 "start-trial"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -17569,16 +18414,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -17650,6 +18495,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -17694,6 +18545,8 @@ namespace Pulumi.Automation.Commands
                 "usage",
                 "get"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -17750,16 +18603,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -17829,6 +18682,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -17905,6 +18764,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -17990,6 +18855,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -18117,6 +18988,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--org");
                 __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -18252,6 +19129,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -18372,6 +19255,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -18468,6 +19357,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -18559,6 +19454,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -18591,6 +19492,5493 @@ namespace Pulumi.Automation.Commands
 
             var __arguments = new List<string>();
             __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package add</c> command.
+        /// </summary>
+        public Task<CommandResult> PackageAddAsync(string provider, IEnumerable<string>? providerParameter = null, PulumiPackageAddOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "add"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Extension is { } __valueExtension)
+            {
+                __final.Add("--extension");
+                __final.Add(__valueExtension);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Language is { } __valueLanguage)
+            {
+                __final.Add("--language");
+                __final.Add(__valueLanguage);
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Server is { } __valueServer)
+            {
+                __final.Add("--server");
+                __final.Add(__valueServer);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(provider);
+            if (providerParameter != null)
+            {
+                foreach (var __item in providerParameter)
+                {
+                    __arguments.Add(__item);
+                }
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package gen-sdk</c> command.
+        /// </summary>
+        public Task<CommandResult> PackageGenSdkAsync(string schemaSource, IEnumerable<string>? providerParameter = null, PulumiPackageGenSdkOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "gen-sdk"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Extension is { } __valueExtension)
+            {
+                __final.Add("--extension");
+                __final.Add(__valueExtension);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Language is { } __valueLanguage)
+            {
+                __final.Add("--language");
+                __final.Add(__valueLanguage);
+            }
+
+            if (options?.Local is true)
+            {
+                __final.Add("--local");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Out is { } __valueOut)
+            {
+                __final.Add("--out");
+                __final.Add(__valueOut);
+            }
+
+            if (options?.Overlays is { } __valueOverlays)
+            {
+                __final.Add("--overlays");
+                __final.Add(__valueOverlays);
+            }
+
+            if (options?.PluginChecksums is { } __valuePluginChecksums)
+            {
+                __final.Add("--plugin-checksums");
+                __final.Add(__valuePluginChecksums);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Server is { } __valueServer)
+            {
+                __final.Add("--server");
+                __final.Add(__valueServer);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Version is { } __valueVersion)
+            {
+                __final.Add("--version");
+                __final.Add(__valueVersion);
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(schemaSource);
+            if (providerParameter != null)
+            {
+                foreach (var __item in providerParameter)
+                {
+                    __arguments.Add(__item);
+                }
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package get-mapping</c> command.
+        /// </summary>
+        public Task<CommandResult> PackageGetMappingAsync(string key, string schemaSource, string? providerKey = null, IEnumerable<string>? providerParameter = null, PulumiPackageGetMappingOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "get-mapping"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Out is { } __valueOut)
+            {
+                __final.Add("--out");
+                __final.Add(__valueOut);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Server is { } __valueServer)
+            {
+                __final.Add("--server");
+                __final.Add(__valueServer);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(key);
+            __arguments.Add(schemaSource);
+            if (providerKey != null)
+            {
+                __arguments.Add(providerKey);
+            }
+
+            if (providerParameter != null)
+            {
+                foreach (var __item in providerParameter)
+                {
+                    __arguments.Add(__item);
+                }
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package get-schema</c> command.
+        /// </summary>
+        public Task<CommandResult> PackageGetSchemaAsync(string schemaSource, IEnumerable<string>? providerParameter = null, PulumiPackageGetSchemaOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "get-schema"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Extension is { } __valueExtension)
+            {
+                __final.Add("--extension");
+                __final.Add(__valueExtension);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Server is { } __valueServer)
+            {
+                __final.Add("--server");
+                __final.Add(__valueServer);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(schemaSource);
+            if (providerParameter != null)
+            {
+                foreach (var __item in providerParameter)
+                {
+                    __arguments.Add(__item);
+                }
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package info</c> command.
+        /// </summary>
+        public Task<CommandResult> PackageInfoAsync(string provider, IEnumerable<string>? providerParameter = null, PulumiPackageInfoOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "info"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Extension is { } __valueExtension)
+            {
+                __final.Add("--extension");
+                __final.Add(__valueExtension);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Function is { } __valueFunction)
+            {
+                __final.Add("--function");
+                __final.Add(__valueFunction);
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Module is { } __valueModule)
+            {
+                __final.Add("--module");
+                __final.Add(__valueModule);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Resource is { } __valueResource)
+            {
+                __final.Add("--resource");
+                __final.Add(__valueResource);
+            }
+
+            if (options?.Server is { } __valueServer)
+            {
+                __final.Add("--server");
+                __final.Add(__valueServer);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(provider);
+            if (providerParameter != null)
+            {
+                foreach (var __item in providerParameter)
+                {
+                    __arguments.Add(__item);
+                }
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package new</c> command.
+        /// </summary>
+        public Task<CommandResult> PackageNewAsync(string? template = null, PulumiPackageNewOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "new"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Description is { } __valueDescription)
+            {
+                __final.Add("--description");
+                __final.Add(__valueDescription);
+            }
+
+            if (options?.Dir is { } __valueDir)
+            {
+                __final.Add("--dir");
+                __final.Add(__valueDir);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Force is true)
+            {
+                __final.Add("--force");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.GenerateOnly is true)
+            {
+                __final.Add("--generate-only");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Name is { } __valueName)
+            {
+                __final.Add("--name");
+                __final.Add(__valueName);
+            }
+
+            if (options?.Offline is true)
+            {
+                __final.Add("--offline");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (template != null)
+            {
+                __arguments.Add(template);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package pack-sdk</c> command.
+        /// </summary>
+        public Task<CommandResult> PackagePackSdkAsync(string language, string path, PulumiPackagePackSdkOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "pack-sdk"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(language);
+            __arguments.Add(path);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package publish</c> command.
+        /// </summary>
+        public Task<CommandResult> PackagePublishAsync(string provider, IEnumerable<string>? providerParameter = null, PulumiPackagePublishOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "publish"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.InstallationConfiguration is { } __valueInstallationConfiguration)
+            {
+                __final.Add("--installation-configuration");
+                __final.Add(__valueInstallationConfiguration);
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Publisher is { } __valuePublisher)
+            {
+                __final.Add("--publisher");
+                __final.Add(__valuePublisher);
+            }
+
+            if (options?.Readme is { } __valueReadme)
+            {
+                __final.Add("--readme");
+                __final.Add(__valueReadme);
+            }
+
+            if (options?.Server is { } __valueServer)
+            {
+                __final.Add("--server");
+                __final.Add(__valueServer);
+            }
+
+            if (options?.Source is { } __valueSource)
+            {
+                __final.Add("--source");
+                __final.Add(__valueSource);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(provider);
+            if (providerParameter != null)
+            {
+                foreach (var __item in providerParameter)
+                {
+                    __arguments.Add(__item);
+                }
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package publish-sdk</c> command.
+        /// </summary>
+        public Task<CommandResult> PackagePublishSdkAsync(string? language = null, PulumiPackagePublishSdkOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "publish-sdk"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Path is { } __valuePath)
+            {
+                __final.Add("--path");
+                __final.Add(__valuePath);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (language != null)
+            {
+                __arguments.Add(language);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi package remove</c> command.
+        /// </summary>
+        public Task<CommandResult> PackageRemoveAsync(string package, PulumiPackageRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "package",
+                "remove"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(package);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi plugin install</c> command.
+        /// </summary>
+        public Task<CommandResult> PluginInstallAsync(string? kind = null, string? name = null, string? version = null, PulumiPluginInstallOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "plugin",
+                "install"
+            };
+            if (options?.Checksum is { } __valueChecksum)
+            {
+                __final.Add("--checksum");
+                __final.Add(__valueChecksum);
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Exact is true)
+            {
+                __final.Add("--exact");
+            }
+
+            if (options?.File is { } __valueFile)
+            {
+                __final.Add("--file");
+                __final.Add(__valueFile);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Parallel is { } __valueParallel)
+            {
+                __final.Add("--parallel");
+                __final.Add(__valueParallel.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Reinstall is true)
+            {
+                __final.Add("--reinstall");
+            }
+
+            if (options?.Server is { } __valueServer)
+            {
+                __final.Add("--server");
+                __final.Add(__valueServer);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (kind != null)
+            {
+                __arguments.Add(kind);
+            }
+
+            if (name != null)
+            {
+                __arguments.Add(name);
+            }
+
+            if (version != null)
+            {
+                __arguments.Add(version);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi plugin list</c> command.
+        /// </summary>
+        public Task<CommandResult> PluginListAsync(PulumiPluginListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "plugin",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Project is true)
+            {
+                __final.Add("--project");
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi plugin remove</c> command.
+        /// </summary>
+        public Task<CommandResult> PluginRemoveAsync(string? kind = null, string? name = null, string? version = null, PulumiPluginRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "plugin",
+                "remove"
+            };
+            __final.Add("--yes");
+            if (options?.All is true)
+            {
+                __final.Add("--all");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (kind != null)
+            {
+                __arguments.Add(kind);
+            }
+
+            if (name != null)
+            {
+                __arguments.Add(name);
+            }
+
+            if (version != null)
+            {
+                __arguments.Add(version);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi plugin run</c> command.
+        /// </summary>
+        public Task<CommandResult> PluginRunAsync(string nameOrPath, IEnumerable<string>? args = null, PulumiPluginRunOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "plugin",
+                "run"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Kind is { } __valueKind)
+            {
+                __final.Add("--kind");
+                __final.Add(__valueKind);
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(nameOrPath);
+            if (args != null)
+            {
+                foreach (var __item in args)
+                {
+                    __arguments.Add(__item);
+                }
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy analyze</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyAnalyzeAsync(PulumiPolicyAnalyzeOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "analyze"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Diff is true)
+            {
+                __final.Add("--diff");
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.File is { } __valueFile)
+            {
+                __final.Add("--file");
+                __final.Add(__valueFile);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Json is true)
+            {
+                __final.Add("--json");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.PolicyPack is { } __valuePolicyPack)
+            {
+                foreach (var __item in __valuePolicyPack)
+                {
+                    __final.Add("--policy-pack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.PolicyPackConfig is { } __valuePolicyPackConfig)
+            {
+                foreach (var __item in __valuePolicyPackConfig)
+                {
+                    __final.Add("--policy-pack-config");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy compliance</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyComplianceAsync(PulumiPolicyComplianceOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "compliance"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy compliance list</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyComplianceListAsync(PulumiPolicyComplianceListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "compliance",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Count is { } __valueCount)
+            {
+                __final.Add("--count");
+                __final.Add(__valueCount.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.GroupBy is { } __valueGroupBy)
+            {
+                __final.Add("--group-by");
+                __final.Add(__valueGroupBy);
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy disable</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyDisableAsync(string policyPack, PulumiPolicyDisableOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "disable"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.PolicyGroup is { } __valuePolicyGroup)
+            {
+                __final.Add("--policy-group");
+                __final.Add(__valuePolicyGroup);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Version is { } __valueVersion)
+            {
+                __final.Add("--version");
+                __final.Add(__valueVersion);
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(policyPack);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy enable</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyEnableAsync(string policyPack, string version, PulumiPolicyEnableOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "enable"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Config is { } __valueConfig)
+            {
+                __final.Add("--config");
+                __final.Add(__valueConfig);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.PolicyGroup is { } __valuePolicyGroup)
+            {
+                __final.Add("--policy-group");
+                __final.Add(__valuePolicyGroup);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(policyPack);
+            __arguments.Add(version);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionAsync(PulumiPolicyExceptionOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception approval</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionApprovalAsync(PulumiPolicyExceptionApprovalOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "approval"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception approval approve</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionApprovalApproveAsync(string id, PulumiPolicyExceptionApprovalApproveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "approval",
+                "approve"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.DryRun is true)
+            {
+                __final.Add("--dry-run");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Message is { } __valueMessage)
+            {
+                __final.Add("--message");
+                __final.Add(__valueMessage);
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception approval close</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionApprovalCloseAsync(string id, PulumiPolicyExceptionApprovalCloseOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "approval",
+                "close"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Message is { } __valueMessage)
+            {
+                __final.Add("--message");
+                __final.Add(__valueMessage);
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception approval comment</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionApprovalCommentAsync(string id, PulumiPolicyExceptionApprovalCommentOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "approval",
+                "comment"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Message is { } __valueMessage)
+            {
+                __final.Add("--message");
+                __final.Add(__valueMessage);
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception approval get</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionApprovalGetAsync(string id, PulumiPolicyExceptionApprovalGetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "approval",
+                "get"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception approval list</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionApprovalListAsync(PulumiPolicyExceptionApprovalListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "approval",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Status is { } __valueStatus)
+            {
+                __final.Add("--status");
+                __final.Add(__valueStatus);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception approval log</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionApprovalLogAsync(string id, PulumiPolicyExceptionApprovalLogOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "approval",
+                "log"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception approval unapprove</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionApprovalUnapproveAsync(string id, PulumiPolicyExceptionApprovalUnapproveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "approval",
+                "unapprove"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception get</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionGetAsync(string exceptionId, PulumiPolicyExceptionGetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "get"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(exceptionId);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception list</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionListAsync(string? policyPack = null, PulumiPolicyExceptionListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Policy is { } __valuePolicy)
+            {
+                __final.Add("--policy");
+                __final.Add(__valuePolicy);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Status is { } __valueStatus)
+            {
+                foreach (var __item in __valueStatus)
+                {
+                    __final.Add("--status");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (policyPack != null)
+            {
+                __arguments.Add(policyPack);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception new</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionNewAsync(string? policyPack = null, PulumiPolicyExceptionNewOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "new"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Draft is true)
+            {
+                __final.Add("--draft");
+            }
+
+            if (options?.DryRun is true)
+            {
+                __final.Add("--dry-run");
+            }
+
+            if (options?.ExpiresIn is { } __valueExpiresIn)
+            {
+                __final.Add("--expires-in");
+                __final.Add(__valueExpiresIn);
+            }
+
+            if (options?.File is { } __valueFile)
+            {
+                __final.Add("--file");
+                __final.Add(__valueFile);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Level is { } __valueLevel)
+            {
+                foreach (var __item in __valueLevel)
+                {
+                    __final.Add("--level");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Policy is { } __valuePolicy)
+            {
+                foreach (var __item in __valuePolicy)
+                {
+                    __final.Add("--policy");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Preview is { } __valuePreview)
+            {
+                __final.Add("--preview");
+                __final.Add(__valuePreview);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Reason is { } __valueReason)
+            {
+                __final.Add("--reason");
+                __final.Add(__valueReason);
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                foreach (var __item in __valueStack)
+                {
+                    __final.Add("--stack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Target is { } __valueTarget)
+            {
+                foreach (var __item in __valueTarget)
+                {
+                    __final.Add("--target");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Update is { } __valueUpdate)
+            {
+                __final.Add("--update");
+                __final.Add(__valueUpdate);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (policyPack != null)
+            {
+                __arguments.Add(policyPack);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy exception remove</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyExceptionRemoveAsync(string exceptionId, PulumiPolicyExceptionRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "exception",
+                "remove"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(exceptionId);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy get</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyGetAsync(string policyPack, string? version = null, PulumiPolicyGetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "get"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(policyPack);
+            if (version != null)
+            {
+                __arguments.Add(version);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy group edit</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyGroupEditAsync(string name, PulumiPolicyGroupEditOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "group",
+                "edit"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.AccountRule is { } __valueAccountRule)
+            {
+                __final.Add("--account-rule");
+                __final.Add(__valueAccountRule);
+            }
+
+            if (options?.AddInsightsAccount is { } __valueAddInsightsAccount)
+            {
+                foreach (var __item in __valueAddInsightsAccount)
+                {
+                    __final.Add("--add-insights-account");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.AddPolicyPack is { } __valueAddPolicyPack)
+            {
+                foreach (var __item in __valueAddPolicyPack)
+                {
+                    __final.Add("--add-policy-pack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.AddStack is { } __valueAddStack)
+            {
+                foreach (var __item in __valueAddStack)
+                {
+                    __final.Add("--add-stack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Name is { } __valueName)
+            {
+                __final.Add("--name");
+                __final.Add(__valueName);
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.RemoveInsightsAccount is { } __valueRemoveInsightsAccount)
+            {
+                foreach (var __item in __valueRemoveInsightsAccount)
+                {
+                    __final.Add("--remove-insights-account");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.RemovePolicyPack is { } __valueRemovePolicyPack)
+            {
+                foreach (var __item in __valueRemovePolicyPack)
+                {
+                    __final.Add("--remove-policy-pack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.RemoveStack is { } __valueRemoveStack)
+            {
+                foreach (var __item in __valueRemoveStack)
+                {
+                    __final.Add("--remove-stack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.StackRule is { } __valueStackRule)
+            {
+                __final.Add("--stack-rule");
+                __final.Add(__valueStackRule);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(name);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy group get</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyGroupGetAsync(string name, PulumiPolicyGroupGetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "group",
+                "get"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Accounts is true)
+            {
+                __final.Add("--accounts");
+            }
+
+            if (options?.All is true)
+            {
+                __final.Add("--all");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Count is { } __valueCount)
+            {
+                __final.Add("--count");
+                __final.Add(__valueCount.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowConfig is true)
+            {
+                __final.Add("--show-config");
+            }
+
+            if (options?.Source is { } __valueSource)
+            {
+                __final.Add("--source");
+                __final.Add(__valueSource);
+            }
+
+            if (options?.Stacks is true)
+            {
+                __final.Add("--stacks");
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(name);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy group list</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyGroupListAsync(string? orgName = null, PulumiPolicyGroupListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "group",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (orgName != null)
+            {
+                __arguments.Add(orgName);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy group new</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyGroupNewAsync(string name, PulumiPolicyGroupNewOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "group",
+                "new"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            __final.Add("--yes");
+            if (options?.AccountRule is { } __valueAccountRule)
+            {
+                __final.Add("--account-rule");
+                __final.Add(__valueAccountRule);
+            }
+
+            if (options?.AgentPoolId is { } __valueAgentPoolId)
+            {
+                __final.Add("--agent-pool-id");
+                __final.Add(__valueAgentPoolId);
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.EntityType is { } __valueEntityType)
+            {
+                __final.Add("--entity-type");
+                __final.Add(__valueEntityType);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Mode is { } __valueMode)
+            {
+                __final.Add("--mode");
+                __final.Add(__valueMode);
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.StackRule is { } __valueStackRule)
+            {
+                __final.Add("--stack-rule");
+                __final.Add(__valueStackRule);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(name);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy group remove</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyGroupRemoveAsync(string name, PulumiPolicyGroupRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "group",
+                "remove"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(name);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy install</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyInstallAsync(PulumiPolicyInstallOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "install"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy issue</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyIssueAsync(PulumiPolicyIssueOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "issue"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy issue edit</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyIssueEditAsync(string issueId, PulumiPolicyIssueEditOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "issue",
+                "edit"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Assignee is { } __valueAssignee)
+            {
+                __final.Add("--assignee");
+                __final.Add(__valueAssignee);
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Priority is { } __valuePriority)
+            {
+                __final.Add("--priority");
+                __final.Add(__valuePriority);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Status is { } __valueStatus)
+            {
+                __final.Add("--status");
+                __final.Add(__valueStatus);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Unassign is true)
+            {
+                __final.Add("--unassign");
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(issueId);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy issue export</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyIssueExportAsync(PulumiPolicyIssueExportOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "issue",
+                "export"
+            };
+            if (options?.Account is { } __valueAccount)
+            {
+                foreach (var __item in __valueAccount)
+                {
+                    __final.Add("--account");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.AssignedTo is { } __valueAssignedTo)
+            {
+                foreach (var __item in __valueAssignedTo)
+                {
+                    __final.Add("--assigned-to");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Closed is true)
+            {
+                __final.Add("--closed");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.File is { } __valueFile)
+            {
+                __final.Add("--file");
+                __final.Add(__valueFile);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Group is { } __valueGroup)
+            {
+                foreach (var __item in __valueGroup)
+                {
+                    __final.Add("--group");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Pack is { } __valuePack)
+            {
+                foreach (var __item in __valuePack)
+                {
+                    __final.Add("--pack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Policy is { } __valuePolicy)
+            {
+                foreach (var __item in __valuePolicy)
+                {
+                    __final.Add("--policy");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Priority is { } __valuePriority)
+            {
+                foreach (var __item in __valuePriority)
+                {
+                    __final.Add("--priority");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ResourceType is { } __valueResourceType)
+            {
+                foreach (var __item in __valueResourceType)
+                {
+                    __final.Add("--resource-type");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Severity is { } __valueSeverity)
+            {
+                foreach (var __item in __valueSeverity)
+                {
+                    __final.Add("--severity");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Sort is { } __valueSort)
+            {
+                foreach (var __item in __valueSort)
+                {
+                    __final.Add("--sort");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                foreach (var __item in __valueStack)
+                {
+                    __final.Add("--stack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Status is { } __valueStatus)
+            {
+                foreach (var __item in __valueStatus)
+                {
+                    __final.Add("--status");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Urn is { } __valueUrn)
+            {
+                foreach (var __item in __valueUrn)
+                {
+                    __final.Add("--urn");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy issue get</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyIssueGetAsync(string issueId, PulumiPolicyIssueGetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "issue",
+                "get"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(issueId);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy issue list</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyIssueListAsync(PulumiPolicyIssueListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "issue",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Account is { } __valueAccount)
+            {
+                foreach (var __item in __valueAccount)
+                {
+                    __final.Add("--account");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.All is true)
+            {
+                __final.Add("--all");
+            }
+
+            if (options?.AssignedTo is { } __valueAssignedTo)
+            {
+                foreach (var __item in __valueAssignedTo)
+                {
+                    __final.Add("--assigned-to");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Closed is true)
+            {
+                __final.Add("--closed");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Count is { } __valueCount)
+            {
+                __final.Add("--count");
+                __final.Add(__valueCount.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Group is { } __valueGroup)
+            {
+                foreach (var __item in __valueGroup)
+                {
+                    __final.Add("--group");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Org is { } __valueOrg)
+            {
+                __final.Add("--org");
+                __final.Add(__valueOrg);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Pack is { } __valuePack)
+            {
+                foreach (var __item in __valuePack)
+                {
+                    __final.Add("--pack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Policy is { } __valuePolicy)
+            {
+                foreach (var __item in __valuePolicy)
+                {
+                    __final.Add("--policy");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Priority is { } __valuePriority)
+            {
+                foreach (var __item in __valuePriority)
+                {
+                    __final.Add("--priority");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ResourceType is { } __valueResourceType)
+            {
+                foreach (var __item in __valueResourceType)
+                {
+                    __final.Add("--resource-type");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Severity is { } __valueSeverity)
+            {
+                foreach (var __item in __valueSeverity)
+                {
+                    __final.Add("--severity");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Sort is { } __valueSort)
+            {
+                foreach (var __item in __valueSort)
+                {
+                    __final.Add("--sort");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                foreach (var __item in __valueStack)
+                {
+                    __final.Add("--stack");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Status is { } __valueStatus)
+            {
+                foreach (var __item in __valueStatus)
+                {
+                    __final.Add("--status");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Urn is { } __valueUrn)
+            {
+                foreach (var __item in __valueUrn)
+                {
+                    __final.Add("--urn");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy list</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyListAsync(string? orgName = null, PulumiPolicyListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (orgName != null)
+            {
+                __arguments.Add(orgName);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy new</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyNewAsync(string? template = null, PulumiPolicyNewOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "new"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Dir is { } __valueDir)
+            {
+                __final.Add("--dir");
+                __final.Add(__valueDir);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Force is true)
+            {
+                __final.Add("--force");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.GenerateOnly is true)
+            {
+                __final.Add("--generate-only");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Offline is true)
+            {
+                __final.Add("--offline");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.RuntimeOptions is { } __valueRuntimeOptions)
+            {
+                foreach (var __item in __valueRuntimeOptions)
+                {
+                    __final.Add("--runtime-options");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (template != null)
+            {
+                __arguments.Add(template);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy publish</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyPublishAsync(string? orgName = null, PulumiPolicyPublishOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "publish"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (orgName != null)
+            {
+                __arguments.Add(orgName);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy remove</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyRemoveAsync(string policyPack, string version, PulumiPolicyRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "remove"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(policyPack);
+            __arguments.Add(version);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi policy validate-config</c> command.
+        /// </summary>
+        public Task<CommandResult> PolicyValidateConfigAsync(string policyPack, string version, PulumiPolicyValidateConfigOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "policy",
+                "validate-config"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Config is { } __valueConfig)
+            {
+                __final.Add("--config");
+                __final.Add(__valueConfig);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(policyPack);
+            __arguments.Add(version);
             if (__arguments.Count > 0)
             {
                 __final.Add("--");
@@ -18749,6 +25137,12 @@ namespace Pulumi.Automation.Commands
             if (options?.NeoTaskOnFailure is true)
             {
                 __final.Add("--neo-task-on-failure");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -18993,6 +25387,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrganization);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -19133,6 +25533,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add("--offline");
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -19186,6 +25592,11 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--tracing-header");
                 __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.TrustTemplatePlugins is true)
+            {
+                __final.Add("--trust-template-plugins");
             }
 
             if (options?.Verbose is { } __valueVerbose)
@@ -19352,6 +25763,12 @@ namespace Pulumi.Automation.Commands
             if (options?.Neo is true)
             {
                 __final.Add("--neo");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -19532,6 +25949,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -19629,6 +26052,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -19712,6 +26141,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -19776,6 +26211,8 @@ namespace Pulumi.Automation.Commands
                 "skill",
                 "list"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -19808,16 +26245,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -19842,6 +26279,4934 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--verbose");
                 __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack</c> command.
+        /// </summary>
+        public Task<CommandResult> StackAsync(PulumiStackOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack change-secrets-provider</c> command.
+        /// </summary>
+        public Task<CommandResult> StackChangeSecretsProviderAsync(string newSecretsProvider, PulumiStackChangeSecretsProviderOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "change-secrets-provider"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(newSecretsProvider);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack drift</c> command.
+        /// </summary>
+        public Task<CommandResult> StackDriftAsync(PulumiStackDriftOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "drift"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack drift list</c> command.
+        /// </summary>
+        public Task<CommandResult> StackDriftListAsync(PulumiStackDriftListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "drift",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.All is true)
+            {
+                __final.Add("--all");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Count is { } __valueCount)
+            {
+                __final.Add("--count");
+                __final.Add(__valueCount.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack drift status</c> command.
+        /// </summary>
+        public Task<CommandResult> StackDriftStatusAsync(PulumiStackDriftStatusOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "drift",
+                "status"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack export</c> command.
+        /// </summary>
+        public Task<CommandResult> StackExportAsync(PulumiStackExportOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "export"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.File is { } __valueFile)
+            {
+                __final.Add("--file");
+                __final.Add(__valueFile);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Version is { } __valueVersion)
+            {
+                __final.Add("--version");
+                __final.Add(__valueVersion);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack get</c> command.
+        /// </summary>
+        public Task<CommandResult> StackGetAsync(PulumiStackGetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "get"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack graph</c> command.
+        /// </summary>
+        public Task<CommandResult> StackGraphAsync(string filename, PulumiStackGraphOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "graph"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DependencyEdgeColor is { } __valueDependencyEdgeColor)
+            {
+                __final.Add("--dependency-edge-color");
+                __final.Add(__valueDependencyEdgeColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.DotFragment is { } __valueDotFragment)
+            {
+                __final.Add("--dot-fragment");
+                __final.Add(__valueDotFragment);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.IgnoreDependencyEdges is true)
+            {
+                __final.Add("--ignore-dependency-edges");
+            }
+
+            if (options?.IgnoreParentEdges is true)
+            {
+                __final.Add("--ignore-parent-edges");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.ParentEdgeColor is { } __valueParentEdgeColor)
+            {
+                __final.Add("--parent-edge-color");
+                __final.Add(__valueParentEdgeColor);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShortNodeName is true)
+            {
+                __final.Add("--short-node-name");
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(filename);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack history events</c> command.
+        /// </summary>
+        public Task<CommandResult> StackHistoryEventsAsync(string updateId, PulumiStackHistoryEventsOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "history",
+                "events"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.All is true)
+            {
+                __final.Add("--all");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Count is { } __valueCount)
+            {
+                __final.Add("--count");
+                __final.Add(__valueCount.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Diff is true)
+            {
+                __final.Add("--diff");
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.EventType is { } __valueEventType)
+            {
+                foreach (var __item in __valueEventType)
+                {
+                    __final.Add("--event-type");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.FullDates is true)
+            {
+                __final.Add("--full-dates");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.IncludeNonActivated is true)
+            {
+                __final.Add("--include-non-activated");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Page is { } __valuePage)
+            {
+                __final.Add("--page");
+                __final.Add(__valuePage.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.PageSize is { } __valuePageSize)
+            {
+                __final.Add("--page-size");
+                __final.Add(__valuePageSize.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Summary is true)
+            {
+                __final.Add("--summary");
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Urn is { } __valueUrn)
+            {
+                __final.Add("--urn");
+                __final.Add(__valueUrn);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(updateId);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack import</c> command.
+        /// </summary>
+        public Task<CommandResult> StackImportAsync(PulumiStackImportOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "import"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.File is { } __valueFile)
+            {
+                __final.Add("--file");
+                __final.Add(__valueFile);
+            }
+
+            if (options?.Force is true)
+            {
+                __final.Add("--force");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.StripSecrets is true)
+            {
+                __final.Add("--strip-secrets");
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack list</c> command.
+        /// </summary>
+        public Task<CommandResult> StackListAsync(PulumiStackListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.All is true)
+            {
+                __final.Add("--all");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Organization is { } __valueOrganization)
+            {
+                __final.Add("--organization");
+                __final.Add(__valueOrganization);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Project is { } __valueProject)
+            {
+                __final.Add("--project");
+                __final.Add(__valueProject);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tag is { } __valueTag)
+            {
+                __final.Add("--tag");
+                __final.Add(__valueTag);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack migrate</c> command.
+        /// </summary>
+        public Task<CommandResult> StackMigrateAsync(string url, string? stackName = null, PulumiStackMigrateOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "migrate"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Force is true)
+            {
+                __final.Add("--force");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.SecretsProvider is { } __valueSecretsProvider)
+            {
+                __final.Add("--secrets-provider");
+                __final.Add(__valueSecretsProvider);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Target is { } __valueTarget)
+            {
+                __final.Add("--target");
+                __final.Add(__valueTarget);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(url);
+            if (stackName != null)
+            {
+                __arguments.Add(stackName);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack new</c> command.
+        /// </summary>
+        public Task<CommandResult> StackNewAsync(string? stackName = null, PulumiStackNewOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "new"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.CopyConfigFrom is { } __valueCopyConfigFrom)
+            {
+                __final.Add("--copy-config-from");
+                __final.Add(__valueCopyConfigFrom);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.EscConfig is true)
+            {
+                __final.Add("--esc-config");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.NoSelect is true)
+            {
+                __final.Add("--no-select");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.RemoteConfig is true)
+            {
+                __final.Add("--remote-config");
+            }
+
+            if (options?.SecretsProvider is { } __valueSecretsProvider)
+            {
+                __final.Add("--secrets-provider");
+                __final.Add(__valueSecretsProvider);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Teams is { } __valueTeams)
+            {
+                foreach (var __item in __valueTeams)
+                {
+                    __final.Add("--teams");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (stackName != null)
+            {
+                __arguments.Add(stackName);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack policy</c> command.
+        /// </summary>
+        public Task<CommandResult> StackPolicyAsync(PulumiStackPolicyOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "policy"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack policy list</c> command.
+        /// </summary>
+        public Task<CommandResult> StackPolicyListAsync(PulumiStackPolicyListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "policy",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack remove</c> command.
+        /// </summary>
+        public Task<CommandResult> StackRemoveAsync(string? stackName = null, PulumiStackRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "remove"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Force is true)
+            {
+                __final.Add("--force");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.PreserveConfig is true)
+            {
+                __final.Add("--preserve-config");
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.RemoveBackups is true)
+            {
+                __final.Add("--remove-backups");
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (stackName != null)
+            {
+                __arguments.Add(stackName);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack rename</c> command.
+        /// </summary>
+        public Task<CommandResult> StackRenameAsync(string newStackName, PulumiStackRenameOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "rename"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(newStackName);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack schedule</c> command.
+        /// </summary>
+        public Task<CommandResult> StackScheduleAsync(PulumiStackScheduleOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "schedule"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack schedule edit</c> command.
+        /// </summary>
+        public Task<CommandResult> StackScheduleEditAsync(string scheduleId, PulumiStackScheduleEditOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "schedule",
+                "edit"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.AutoRemediate is true)
+            {
+                __final.Add("--auto-remediate");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Cron is { } __valueCron)
+            {
+                __final.Add("--cron");
+                __final.Add(__valueCron);
+            }
+
+            if (options?.DeleteAfterDestroy is true)
+            {
+                __final.Add("--delete-after-destroy");
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Once is { } __valueOnce)
+            {
+                __final.Add("--once");
+                __final.Add(__valueOnce);
+            }
+
+            if (options?.Operation is { } __valueOperation)
+            {
+                __final.Add("--operation");
+                __final.Add(__valueOperation);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(scheduleId);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack schedule get</c> command.
+        /// </summary>
+        public Task<CommandResult> StackScheduleGetAsync(string scheduleId, PulumiStackScheduleGetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "schedule",
+                "get"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(scheduleId);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack schedule list</c> command.
+        /// </summary>
+        public Task<CommandResult> StackScheduleListAsync(PulumiStackScheduleListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "schedule",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Count is { } __valueCount)
+            {
+                __final.Add("--count");
+                __final.Add(__valueCount.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack schedule new</c> command.
+        /// </summary>
+        public Task<CommandResult> StackScheduleNewAsync(PulumiStackScheduleNewOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "schedule",
+                "new"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            __final.Add("--yes");
+            if (options?.AutoRemediate is true)
+            {
+                __final.Add("--auto-remediate");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Cron is { } __valueCron)
+            {
+                __final.Add("--cron");
+                __final.Add(__valueCron);
+            }
+
+            if (options?.DeleteAfterDestroy is true)
+            {
+                __final.Add("--delete-after-destroy");
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Kind is { } __valueKind)
+            {
+                __final.Add("--kind");
+                __final.Add(__valueKind);
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Once is { } __valueOnce)
+            {
+                __final.Add("--once");
+                __final.Add(__valueOnce);
+            }
+
+            if (options?.Operation is { } __valueOperation)
+            {
+                __final.Add("--operation");
+                __final.Add(__valueOperation);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack schedule remove</c> command.
+        /// </summary>
+        public Task<CommandResult> StackScheduleRemoveAsync(string scheduleId, PulumiStackScheduleRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "schedule",
+                "remove"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(scheduleId);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack select</c> command.
+        /// </summary>
+        public Task<CommandResult> StackSelectAsync(string? stack = null, PulumiStackSelectOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "select"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Create is true)
+            {
+                __final.Add("--create");
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.SecretsProvider is { } __valueSecretsProvider)
+            {
+                __final.Add("--secrets-provider");
+                __final.Add(__valueSecretsProvider);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            if (stack != null)
+            {
+                __arguments.Add(stack);
+            }
+
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack tag get</c> command.
+        /// </summary>
+        public Task<CommandResult> StackTagGetAsync(string name, PulumiStackTagGetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "tag",
+                "get"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(name);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack tag list</c> command.
+        /// </summary>
+        public Task<CommandResult> StackTagListAsync(PulumiStackTagListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "tag",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack tag remove</c> command.
+        /// </summary>
+        public Task<CommandResult> StackTagRemoveAsync(string name, PulumiStackTagRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "tag",
+                "remove"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(name);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack tag set</c> command.
+        /// </summary>
+        public Task<CommandResult> StackTagSetAsync(string name, string value, PulumiStackTagSetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "tag",
+                "set"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(name);
+            __arguments.Add(value);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack unselect</c> command.
+        /// </summary>
+        public Task<CommandResult> StackUnselectAsync(PulumiStackUnselectOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "unselect"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookAsync(PulumiStackWebhookOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook delivery</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookDeliveryAsync(PulumiStackWebhookDeliveryOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook",
+                "delivery"
+            };
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook delivery list</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookDeliveryListAsync(string id, PulumiStackWebhookDeliveryListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook",
+                "delivery",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.Count is { } __valueCount)
+            {
+                __final.Add("--count");
+                __final.Add(__valueCount.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook delivery redeliver</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookDeliveryRedeliverAsync(string id, string eventId, PulumiStackWebhookDeliveryRedeliverOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook",
+                "delivery",
+                "redeliver"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            __arguments.Add(eventId);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook edit</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookEditAsync(string id, PulumiStackWebhookEditOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook",
+                "edit"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Active is true)
+            {
+                __final.Add("--active");
+            }
+
+            if (options?.AddEvent is { } __valueAddEvent)
+            {
+                foreach (var __item in __valueAddEvent)
+                {
+                    __final.Add("--add-event");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.AddGroup is { } __valueAddGroup)
+            {
+                foreach (var __item in __valueAddGroup)
+                {
+                    __final.Add("--add-group");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.DisplayName is { } __valueDisplayName)
+            {
+                __final.Add("--display-name");
+                __final.Add(__valueDisplayName);
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.HookFormat is { } __valueHookFormat)
+            {
+                __final.Add("--hook-format");
+                __final.Add(__valueHookFormat);
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.RemoveEvent is { } __valueRemoveEvent)
+            {
+                foreach (var __item in __valueRemoveEvent)
+                {
+                    __final.Add("--remove-event");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.RemoveGroup is { } __valueRemoveGroup)
+            {
+                foreach (var __item in __valueRemoveGroup)
+                {
+                    __final.Add("--remove-group");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.Secret is { } __valueSecret)
+            {
+                __final.Add("--secret");
+                __final.Add(__valueSecret);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Url is { } __valueUrl)
+            {
+                __final.Add("--url");
+                __final.Add(__valueUrl);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook get</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookGetAsync(string id, PulumiStackWebhookGetOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook",
+                "get"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook list</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookListAsync(PulumiStackWebhookListOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook",
+                "list"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook new</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookNewAsync(PulumiStackWebhookNewOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook",
+                "new"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            __final.Add("--yes");
+            if (options?.Active is true)
+            {
+                __final.Add("--active");
+            }
+
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.Event is { } __valueEvent)
+            {
+                foreach (var __item in __valueEvent)
+                {
+                    __final.Add("--event");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Group is { } __valueGroup)
+            {
+                foreach (var __item in __valueGroup)
+                {
+                    __final.Add("--group");
+                    __final.Add(__item);
+                }
+            }
+
+            if (options?.HookFormat is { } __valueHookFormat)
+            {
+                __final.Add("--hook-format");
+                __final.Add(__valueHookFormat);
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.Name is { } __valueName)
+            {
+                __final.Add("--name");
+                __final.Add(__valueName);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Secret is { } __valueSecret)
+            {
+                __final.Add("--secret");
+                __final.Add(__valueSecret);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Url is { } __valueUrl)
+            {
+                __final.Add("--url");
+                __final.Add(__valueUrl);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook ping</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookPingAsync(string id, PulumiStackWebhookPingOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook",
+                "ping"
+            };
+            __final.Add("--output");
+            __final.Add("json");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi stack webhook remove</c> command.
+        /// </summary>
+        public Task<CommandResult> StackWebhookRemoveAsync(string id, PulumiStackWebhookRemoveOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "stack",
+                "webhook",
+                "remove"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.ShowIds is true)
+            {
+                __final.Add("--show-ids");
+            }
+
+            if (options?.ShowName is true)
+            {
+                __final.Add("--show-name");
+            }
+
+            if (options?.ShowSecrets is true)
+            {
+                __final.Add("--show-secrets");
+            }
+
+            if (options?.ShowUrns is true)
+            {
+                __final.Add("--show-urns");
+            }
+
+            if (options?.Stack is { } __valueStack)
+            {
+                __final.Add("--stack");
+                __final.Add(__valueStack);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(id);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
+            }
+
+            return RunAsync(__final, options, cancellationToken);
+        }
+
+        /// <summary>
+        /// Runs the <c>pulumi state apply</c> command.
+        /// </summary>
+        public Task<CommandResult> StateApplyAsync(string file, PulumiStateApplyOptions? options = null, CancellationToken cancellationToken = default)
+        {
+            var __final = new List<string>
+            {
+                "state",
+                "apply"
+            };
+            __final.Add("--yes");
+            if (options?.Color is { } __valueColor)
+            {
+                __final.Add("--color");
+                __final.Add(__valueColor);
+            }
+
+            if (options?.DisableIntegrityChecking is true)
+            {
+                __final.Add("--disable-integrity-checking");
+            }
+
+            if (options?.FullyQualifyStackNames is true)
+            {
+                __final.Add("--fully-qualify-stack-names");
+            }
+
+            if (options?.Logflow is true)
+            {
+                __final.Add("--logflow");
+            }
+
+            if (options?.Logtostderr is true)
+            {
+                __final.Add("--logtostderr");
+            }
+
+            if (options?.Memprofilerate is { } __valueMemprofilerate)
+            {
+                __final.Add("--memprofilerate");
+                __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
+            if (options?.OtelTraces is { } __valueOtelTraces)
+            {
+                __final.Add("--otel-traces");
+                __final.Add(__valueOtelTraces);
+            }
+
+            if (options?.Profiling is { } __valueProfiling)
+            {
+                __final.Add("--profiling");
+                __final.Add(__valueProfiling);
+            }
+
+            if (options?.Tracing is { } __valueTracing)
+            {
+                __final.Add("--tracing");
+                __final.Add(__valueTracing);
+            }
+
+            if (options?.TracingHeader is { } __valueTracingHeader)
+            {
+                __final.Add("--tracing-header");
+                __final.Add(__valueTracingHeader);
+            }
+
+            if (options?.Verbose is { } __valueVerbose)
+            {
+                __final.Add("--verbose");
+                __final.Add(__valueVerbose.ToString(CultureInfo.InvariantCulture));
+            }
+
+            var __arguments = new List<string>();
+            __arguments.Add(file);
+            if (__arguments.Count > 0)
+            {
+                __final.Add("--");
+                __final.AddRange(__arguments);
             }
 
             return RunAsync(__final, options, cancellationToken);
@@ -19887,6 +31252,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -19938,6 +31309,8 @@ namespace Pulumi.Automation.Commands
                 "state",
                 "get"
             };
+            __final.Add("--output");
+            __final.Add("json");
             if (options?.Color is { } __valueColor)
             {
                 __final.Add("--color");
@@ -19970,16 +31343,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)
@@ -20100,6 +31473,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -20122,6 +31501,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--source");
                 __final.Add(__valueSource);
+            }
+
+            if (options?.Stage is { } __valueStage)
+            {
+                __final.Add("--stage");
+                __final.Add(__valueStage);
             }
 
             if (options?.Tracing is { } __valueTracing)
@@ -20198,6 +31583,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -20293,6 +31684,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -20402,6 +31799,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -20504,6 +31907,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -20603,6 +32012,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -20683,6 +32098,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--memprofilerate");
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -20787,6 +32208,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -20889,6 +32316,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -20986,6 +32419,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -21075,6 +32514,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueOrg);
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -21160,6 +32605,12 @@ namespace Pulumi.Automation.Commands
             {
                 __final.Add("--name");
                 __final.Add(__valueName);
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -21368,6 +32819,12 @@ namespace Pulumi.Automation.Commands
             if (options?.NeoTaskOnFailure is true)
             {
                 __final.Add("--neo-task-on-failure");
+            }
+
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
             }
 
             if (options?.OtelTraces is { } __valueOtelTraces)
@@ -21632,6 +33089,12 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
@@ -21707,16 +33170,16 @@ namespace Pulumi.Automation.Commands
                 __final.Add(__valueMemprofilerate.ToString(CultureInfo.InvariantCulture));
             }
 
+            if (options?.OtelMetrics is { } __valueOtelMetrics)
+            {
+                __final.Add("--otel-metrics");
+                __final.Add(__valueOtelMetrics);
+            }
+
             if (options?.OtelTraces is { } __valueOtelTraces)
             {
                 __final.Add("--otel-traces");
                 __final.Add(__valueOtelTraces);
-            }
-
-            if (options?.Output is { } __valueOutput)
-            {
-                __final.Add("--output");
-                __final.Add(__valueOutput);
             }
 
             if (options?.Profiling is { } __valueProfiling)

@@ -22,10 +22,34 @@ namespace Pulumi
         /// </summary>
         private class ConfigMissingException : RunException
         {
-            public ConfigMissingException(string key)
-                : base($"Missing Required configuration variable '{key}'\n" +
-                       $"\tplease set a value using the command `pulumi config set {key} <value>`")
+            public ConfigMissingException(string key, bool secret = false)
+                : base(BuildMessage(key, secret))
             {
+            }
+
+            private static string BuildMessage(string key, bool secret)
+            {
+                var secretText = secret ? " --secret" : "";
+                var stackArg = "";
+                try
+                {
+                    var deployment = Deployment.Instance;
+                    // StackName can throw if accessed before Run; the conformance
+                    // test only needs the hint when stack/project are set.
+                    var stack = deployment.StackName;
+                    var project = deployment.ProjectName;
+                    if (!string.IsNullOrEmpty(stack) && !string.IsNullOrEmpty(project))
+                    {
+                        stackArg = $" --stack {deployment.OrganizationName}/{project}/{stack}";
+                    }
+                }
+                catch
+                {
+                    // No deployment/stack available; omit the stack argument.
+                }
+
+                return $"Missing required configuration variable '{key}'\n" +
+                       $"\tplease set a value using the command `pulumi config set{secretText} {key} <value>{stackArg}`";
             }
         }
     }

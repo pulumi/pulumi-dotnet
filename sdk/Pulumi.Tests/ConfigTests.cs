@@ -35,6 +35,24 @@ namespace Pulumi.Tests
         }
 
         [Fact]
+        public void RequireMissingIncludesStackAndSecretHints()
+        {
+            deploymentInternal.Setup(x => x.GetConfig("cfg:plain")).Returns((string?)null);
+            deploymentInternal.Setup(x => x.GetConfig("cfg:secret")).Returns((string?)null);
+            deploymentInternal.Setup(x => x.OrganizationName).Returns("organization");
+            deploymentInternal.Setup(x => x.ProjectName).Returns("project");
+            deploymentInternal.Setup(x => x.StackName).Returns("stack");
+
+            var plain = Assert.ThrowsAny<RunException>(() => target.Require("plain"));
+            Assert.Contains("Missing required configuration variable 'cfg:plain'", plain.Message);
+            Assert.Contains("`pulumi config set cfg:plain <value> --stack organization/project/stack`", plain.Message);
+
+            var secret = Assert.ThrowsAny<RunException>(() => target.RequireSecret("secret"));
+            Assert.Contains("Missing required configuration variable 'cfg:secret'", secret.Message);
+            Assert.Contains("`pulumi config set --secret cfg:secret <value> --stack organization/project/stack`", secret.Message);
+        }
+
+        [Fact]
         public void GetObjectReturnsObject()
         {
             deploymentInternal.Setup(x => x.GetConfig("cfg:test")).Returns(PascalCaseJson);

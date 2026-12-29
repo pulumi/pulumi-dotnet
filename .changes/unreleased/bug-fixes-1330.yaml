@@ -1,0 +1,6 @@
+component: sdk
+kind: bug-fixes
+body: Fix missing-config errors to include `--secret` for secret values and `--stack <org>/<project>/<stack>` in the `pulumi config set` hint, matching the other SDKs.
+time: 2026-12-28T00:00:00Z
+custom:
+    PR: "1330"

@@ -86,6 +86,12 @@ func main() {
 	args := flag.Args()
 	logging.InitLogging(false, 0, false)
 
+	if !msbuildServerConfigured(os.Environ()) {
+		if err := os.Setenv(msbuildServerEnvVar, "false"); err != nil {
+			cmdutil.Exit(errors.Wrapf(err, "could not disable the MSBuild server"))
+		}
+	}
+
 	// Use OTel when the CLI provides an OTLP endpoint; fall back to
 	// OpenTracing otherwise.  Only one system should be active to avoid
 	// duplicate spans.
@@ -513,6 +519,22 @@ func DeterminePackageDependency(packageDir, packageName, packageVersion string) 
 
 	logging.V(5).Infof("GetRequiredPackages: Determining plugin dependency: %#v", result)
 	return result, nil
+}
+
+// msbuildServerEnvVar controls the MSBuild server, which .NET 11 enables by default. The server outlives the dotnet
+// command that started it and stays in this language host's process group, so it is interrupted when the engine
+// shuts the language host down, cancelling builds of other Pulumi operations that are sharing it.
+const msbuildServerEnvVar = "DOTNET_CLI_USE_MSBUILD_SERVER"
+
+// msbuildServerConfigured returns true if the user has explicitly enabled or disabled the MSBuild server in env.
+func msbuildServerConfigured(env []string) bool {
+	for _, kv := range env {
+		k, _, _ := strings.Cut(kv, "=")
+		if k == msbuildServerEnvVar || k == "MSBUILDUSESERVER" {
+			return true
+		}
+	}
+	return false
 }
 
 func (host *dotnetLanguageHost) DotnetBuild(
@@ -1122,6 +1144,11 @@ func (host *dotnetLanguageHost) RunPlugin(
 		}
 	}
 
+	env := req.Env
+	if !msbuildServerConfigured(env) {
+		env = append(env, msbuildServerEnvVar+"=false")
+	}
+
 	executable := opts.dotnetExec
 	args := []string{}
 
@@ -1148,7 +1175,7 @@ func (host *dotnetLanguageHost) RunPlugin(
 		cmd := exec.CommandContext(
 			server.Context(), executable, buildArgs...) //nolint:gas // intentionally running dynamic program name.
 		cmd.Dir = req.Pwd
-		cmd.Env = req.Env
+		cmd.Env = env
 		var buildOutput bytes.Buffer
 		cmd.Stdout, cmd.Stderr = &buildOutput, &buildOutput
 		if err = cmd.Run(); err != nil {
@@ -1186,9 +1213,9 @@ func (host *dotnetLanguageHost) RunPlugin(
 		server.Context(), executable, args...) //nolint:gas // intentionally running dynamic program name.
 	cmd.Dir = req.Pwd
 
-	cmd.Env = req.Env
+	cmd.Env = env
 	if req.GetAttachDebugger() {
-		cmd.Env = append(req.Env, "PULUMI_ATTACH_DEBUGGER=true")
+		cmd.Env = append(env, "PULUMI_ATTACH_DEBUGGER=true")
 	}
 	cmd.Stdout, cmd.Stderr = stdout, stderr
 	if err := cmd.Start(); err != nil {

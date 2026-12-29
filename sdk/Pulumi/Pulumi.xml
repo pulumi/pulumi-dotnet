@@ -8003,6 +8003,16 @@
             not to generate a `package.json`).
             </summary>
         </member>
+        <member name="F:Pulumirpc.GeneratePackageRequest.PluginChecksumsFieldNumber">
+            <summary>Field number for the "plugin_checksums" field.</summary>
+        </member>
+        <member name="P:Pulumirpc.GeneratePackageRequest.PluginChecksums">
+            <summary>
+            SHA-256 digests as 32-byte values, keyed by platform and architecture, e.g. "linux-amd64".
+            These optional checksums are embedded in the SDK's plugin metadata. For parameterized packages,
+            the checksums are for the base provider plugin.
+            </summary>
+        </member>
         <member name="T:Pulumirpc.GeneratePackageResponse">
             <summary>
             `GeneratePackageResponse` is the type of responses sent by a [](pulumirpc.LanguageRuntime.GeneratePackage) call.

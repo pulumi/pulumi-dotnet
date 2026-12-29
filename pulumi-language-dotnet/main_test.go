@@ -276,3 +276,13 @@ func TestResolveProjectPath(t *testing.T) {
 		filepath.Join(programDirectory, "Infra.csproj"),
 		resolveProjectPath(programDirectory, "Infra.csproj"))
 }
+
+func TestMSBuildServerConfigured(t *testing.T) {
+	t.Parallel()
+
+	require.False(t, msbuildServerConfigured(nil))
+	require.False(t, msbuildServerConfigured([]string{"PATH=/usr/bin", "DOTNET_ROOT=/opt/dotnet"}))
+	require.True(t, msbuildServerConfigured([]string{"DOTNET_CLI_USE_MSBUILD_SERVER=true"}))
+	require.True(t, msbuildServerConfigured([]string{"DOTNET_CLI_USE_MSBUILD_SERVER="}))
+	require.True(t, msbuildServerConfigured([]string{"MSBUILDUSESERVER=1"}))
+}

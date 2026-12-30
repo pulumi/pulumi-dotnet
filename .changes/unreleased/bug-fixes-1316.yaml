@@ -1,0 +1,6 @@
+component: runtime
+kind: bug-fixes
+body: Fix .NET SDK generation for component resources with secret outputs.
+time: 2026-12-03T18:55:11Z
+custom:
+    PR: "1316"

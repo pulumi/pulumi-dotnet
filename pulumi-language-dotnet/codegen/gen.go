@@ -1215,7 +1215,7 @@ func (mod *modContext) genResource(w io.Writer, r *schema.Resource) error {
 		}
 		fmt.Fprintf(w, "                },\n")
 	}
-	if len(secretProps) > 0 {
+	if len(secretProps) > 0 && !r.IsComponent {
 		fmt.Fprintf(w, "                AdditionalSecretOutputs =\n")
 		fmt.Fprintf(w, "                {\n")
 		for _, sp := range secretProps {
